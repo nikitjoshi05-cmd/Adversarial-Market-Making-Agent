@@ -15,8 +15,8 @@ breach hard risk limits, and generalise to unseen markets and opponents.
    baselines face identical random streams.
 3. Output: a leaderboard with CIs, paired win rates, PnL attribution and markouts.
 
-**Trade-off:** the agent buys safety with volume. It quotes wider and smaller when flow turns
-toxic, accepting fewer fills for much smaller tail losses.
+**Trade-off:** the agent buys safety with volume: wider, smaller quotes on toxic flow mean
+fewer fills, much smaller tail losses.
 
 ## 3. User Interface
 A CLI leaderboard plus Markdown, JSON and PNG reports (`docs/results/`); `mm single --strict`
@@ -25,8 +25,8 @@ replays any seed, aborting on the first invariant breach.
 ## 4. System Architecture & Technical Approach
 - **Simulator:** a deterministic event heap; a price-time LOB with post-only, IOC and STP;
   per-participant latency; a regime-switching jump-diffusion fundamental.
-- **Fair value:** microprice on the book excluding our own orders, with levels above 3× typical
-  depth capped (anti-spoofing). Plus a drift βᵀ[OFI, flow, imbalance], with β learned online by
+- **Fair value:** microprice on the ex-own book, levels above 3× typical depth capped
+  (anti-spoofing). Plus a drift βᵀ[OFI, flow, imbalance], with β learned online by
   recursive least squares starting from 0.
 - **Toxicity:** a per-side Beta posterior that a fill is toxic, graded by 1 s markouts and
   combined with VPIN, directional flow and a jump detector. Only toxicity above the prior counts.
@@ -55,7 +55,9 @@ Mean over 6 seeds × 5 scenarios × 300 s; PnL in ticks·lots with 95% bootstrap
 | Stress PnL / maxDD | −945 / 1721 | −1062 / 1197 | **−206 / 558** |
 
 - **OOS:** beats AS in all 5 scenarios (83–100% of paired seeds).
-- **Losses:** in-sample toxic (−48 vs AS); heavy spoofing, where the naive maker wins via inventory.
+- **Losses (in-sample):** *toxic*, −48 [−94,−4] vs AS: widening forfeited 115 spread capture to
+  save 72 inventory loss. *Spoofing*, −625 [−948,−238] vs fixed: ~1.9× our volume, but 11× our
+  inventory and 7× our drawdown. Both reverse out-of-sample (100% paired wins).
 - **Zero invariant violations** in 216 runs.
 - **Latency:** decision p50 ≈ 30 µs, p99 < 1 ms; matching ≈ 37k orders/s.
 
@@ -78,8 +80,8 @@ streamed to columnar storage.
 validated by tests and benchmarks.
 
 - **Incomplete state machine:** the AI-written OMS allowed REJECTED only from PENDING_NEW. The
-  first simulation raised `IllegalTransition`: an order cancelled before its ack was then
-  rejected (post-only would cross). Fix: add PENDING_CANCEL→REJECTED, plus a race test.
+  first run raised `IllegalTransition` when an order cancelled before its ack was rejected.
+  Fix: add PENDING_CANCEL→REJECTED, plus a race test.
 - **"Toxicity tax":** the score used the raw posterior (prior mean 0.2), so quotes were always
   widened. Attribution showed half the volume and a loss to plain AS. Fix: score only the excess
   over the prior; in-sample PnL rose from 220 to 290.
