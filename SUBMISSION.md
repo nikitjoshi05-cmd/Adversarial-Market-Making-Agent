@@ -2,7 +2,7 @@
 **Candidate Name:** Nikit Joshi
 **Institution & Roll Identifier:** Vellore Institute of Technology, Chennai | 23BRS1042
 **GitHub Repository Link:** https://github.com/nikitjoshi05-cmd/Adversarial-Market-Making-Agent
-**Target Commit Hash:** [COMMIT SHA]
+**Target Commit Hash:** b38c9be22b125f19bc1c3e000f819ecf18a13f70
 
 ## 1. Problem Definition
 A market maker earns the spread from uninformed flow but loses to traders who know more
