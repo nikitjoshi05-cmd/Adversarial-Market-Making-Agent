@@ -17,7 +17,7 @@ WORKDIR /app
 COPY requirements.lock .
 RUN pip install --require-hashes --no-deps -r requirements.lock
 
-COPY pyproject.toml README.md ./
+COPY pyproject.toml README.md SUBMISSION.md Dockerfile ./
 COPY configs ./configs
 COPY src ./src
 COPY tests ./tests
