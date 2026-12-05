@@ -1,6 +1,6 @@
 **Submission Header:** Problem 3 – Adversarial Market-Making Agent
-**Candidate Name:** [YOUR FULL NAME]
-**Institution & Roll Identifier:** [COLLEGE NAME] | [ROLL NUMBER]
+**Candidate Name:** Nikit Joshi
+**Institution & Roll Identifier:** Vellore Institute of Technology, Chennai | 23BRS1042
 **GitHub Repository Link:** https://github.com/nikitjoshi05-cmd/Adversarial-Market-Making-Agent
 **Target Commit Hash:** [COMMIT SHA]
 
