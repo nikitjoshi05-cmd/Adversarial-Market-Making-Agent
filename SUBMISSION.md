@@ -1,7 +1,7 @@
 **Submission Header:** Problem 3 – Adversarial Market-Making Agent
 **Candidate Name:** [YOUR FULL NAME]
 **Institution & Roll Identifier:** [COLLEGE NAME] | [ROLL NUMBER]
-**GitHub Repository Link:** [REPO URL]
+**GitHub Repository Link:** https://github.com/nikitjoshi05-cmd/Adversarial-Market-Making-Agent
 **Target Commit Hash:** [COMMIT SHA]
 
 ## 1. Problem Definition
