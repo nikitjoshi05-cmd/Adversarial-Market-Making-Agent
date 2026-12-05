@@ -54,10 +54,11 @@ Mean over 6 seeds × 5 scenarios × 300 s; PnL in ticks·lots with 95% bootstrap
 | In-sample PnL / maxDD | 162 / 842 | 58 / 335 | **317 / 127** |
 | Stress PnL / maxDD | −945 / 1721 | −1062 / 1197 | **−206 / 558** |
 
-- **OOS:** beats AS in all 5 scenarios (83–100% of paired seeds).
+- **OOS:** beats AS in all 5 scenarios (83–100% paired wins).
 - **Losses (in-sample):** *toxic*, −48 [−94,−4] vs AS: widening forfeited 115 spread capture to
   save 72 inventory loss. *Spoofing*, −625 [−948,−238] vs fixed: ~1.9× our volume, but 11× our
-  inventory and 7× our drawdown. Both reverse out-of-sample (100% paired wins).
+  inventory and 7× our drawdown. *Regime-switching*, −191 [−472,+142] vs fixed (not significant).
+  All reverse out-of-sample (83–100% paired wins).
 - **Zero invariant violations** in 216 runs.
 - **Latency:** decision p50 ≈ 30 µs, p99 < 1 ms; matching ≈ 37k orders/s.
 
