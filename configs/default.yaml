@@ -1,0 +1,107 @@
+# Default evaluation suite (in-sample: parameters were chosen on these seeds).
+# Units: prices in ticks, sizes in lots, latencies in microseconds, fees in milli-ticks per lot.
+
+run:
+  horizon_s: 300
+  workers: auto
+
+suite:
+  strategies: [fixed, as, full]
+  scenarios: [regime_switching, toxic, jumpy, spoofing, stress]
+  seeds: {start: 0, count: 6}
+
+market:
+  v0: 10000
+  fundamental_dt_ms: 100
+  sample_dt_ms: 100
+  depth: 5
+  maker_fee: -50        # 0.05 tick rebate per lot for passive fills
+  taker_fee: 150
+  regimes:
+    - {name: calm,     sigma: 0.6, jump_rate: 0.005, jump_sigma: 3.0, informed_mult: 0.5, mean_duration_s: 90}
+    - {name: volatile, sigma: 1.5, jump_rate: 0.030, jump_sigma: 5.0, informed_mult: 1.0, mean_duration_s: 45}
+    - {name: toxic,    sigma: 1.0, jump_rate: 0.020, jump_sigma: 4.0, informed_mult: 4.0, mean_duration_s: 40}
+
+population:
+  lp:        # slow institutional ladder, sees the fundamental 400 ms late
+    count: 1
+    order_latency_us: 2000
+    md_latency_us: null
+    fundamental_latency_us: 400000
+    params: {levels: 5, half_spread: 1.5, size: 4, skew_per_lot: 0.02}
+  noise:     # no streaming feed: queries the book when it decides to trade
+    count: 3
+    order_latency_us: 3000
+    md_latency_us: null
+    params: {rate: 1.0, size_mean: 2.0}
+  informed:  # sees the fundamental instantly; queries the book on each decision
+    count: 1
+    order_latency_us: 1500
+    md_latency_us: null
+    fundamental_latency_us: 0
+    params: {rate: 0.4, edge: 1.0, size_mean: 3.0}
+  sniper:    # fastest participant in the market
+    count: 1
+    order_latency_us: 200
+    md_latency_us: 200
+    fundamental_latency_us: 100
+    params: {edge: 1.5, max_clip: 8}
+  momentum:
+    count: 1
+    order_latency_us: 1500
+    md_latency_us: 1500
+    params: {threshold: 6.0, size_mean: 2.0}
+  spoofer:
+    count: 1
+    order_latency_us: 1000
+    md_latency_us: 1000
+    params: {rate: 0.15, spoof_size: 60, levels_behind: 1, trade_size: 4}
+  rival:
+    count: 1
+    order_latency_us: 1000
+    md_latency_us: 1000
+    params: {size: 2, max_position: 30}
+
+agent:
+  order_latency_us: 1000
+  md_latency_us: 1000
+  params:
+    gamma: 0.1
+    quote_size: 3
+    min_half_spread: 0.5
+    pull_threshold: 0.85
+    risk:
+      max_position: 40
+      max_msgs_per_sec: 50
+      price_band_ticks: 20
+      max_drawdown_ticks: 2000
+      max_loss_ticks: 3000
+      stale_after_us: 2000000
+  modes:               # per-strategy overrides
+    fixed: {fixed_half_spread: 1.0}
+
+scenarios:
+  regime_switching: {}
+  toxic:
+    market:
+      regimes:
+        - {name: toxic, sigma: 1.0, jump_rate: 0.02, jump_sigma: 4.0, informed_mult: 4.0, mean_duration_s: 60}
+        - {name: calm,  sigma: 0.6, jump_rate: 0.005, jump_sigma: 3.0, informed_mult: 1.0, mean_duration_s: 30}
+    population:
+      informed: {count: 2}
+  jumpy:
+    market:
+      regimes:
+        - {name: jumpy, sigma: 0.8, jump_rate: 0.08, jump_sigma: 6.0, informed_mult: 1.0, mean_duration_s: 300}
+  spoofing:
+    population:
+      spoofer: {count: 2, params: {rate: 0.6, spoof_size: 80, levels_behind: 1, trade_size: 5}}
+  stress:
+    market:
+      regimes:
+        - {name: crash, sigma: 2.5, jump_rate: 0.1, jump_sigma: 10.0, informed_mult: 3.0, mean_duration_s: 30}
+        - {name: toxic, sigma: 1.0, jump_rate: 0.02, jump_sigma: 4.0, informed_mult: 4.0, mean_duration_s: 30}
+    population:
+      informed: {count: 2}
+      sniper: {count: 2}
+      spoofer: {count: 2, params: {rate: 0.5}}

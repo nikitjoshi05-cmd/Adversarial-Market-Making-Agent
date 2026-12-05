@@ -1,0 +1,35 @@
+# OUT-OF-SAMPLE suite: unseen seeds AND a perturbed market the agent was never tuned on.
+# Different price level, volatilities, latencies (agent is slower), fees, LP width and population mix.
+extends: default.yaml
+
+suite:
+  strategies: [fixed, as, full]
+  scenarios: [regime_switching, toxic, jumpy, spoofing, stress]
+  seeds: {start: 1000, count: 6}
+
+market:
+  v0: 4000
+  maker_fee: -20
+  taker_fee: 100
+  regimes:
+    - {name: calm,     sigma: 0.9, jump_rate: 0.010, jump_sigma: 4.0, informed_mult: 0.7, mean_duration_s: 70}
+    - {name: volatile, sigma: 2.0, jump_rate: 0.040, jump_sigma: 6.0, informed_mult: 1.5, mean_duration_s: 35}
+    - {name: toxic,    sigma: 1.2, jump_rate: 0.030, jump_sigma: 5.0, informed_mult: 5.0, mean_duration_s: 50}
+
+population:
+  lp:
+    fundamental_latency_us: 600000
+    params: {levels: 4, half_spread: 2.0, size: 3, skew_per_lot: 0.03}
+  noise:
+    count: 4
+    params: {rate: 0.8, size_mean: 3.0}
+  informed:
+    params: {rate: 0.6, edge: 1.5, size_mean: 4.0}
+  sniper:
+    order_latency_us: 100
+    md_latency_us: 100
+    params: {edge: 1.0, max_clip: 12}
+
+agent:
+  order_latency_us: 2000
+  md_latency_us: 2000

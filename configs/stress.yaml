@@ -1,0 +1,28 @@
+# EXTREME stress suite: flash crashes, swarms of snipers/informed traders, heavy spoofing,
+# a thin LP. Goal is survival and limit enforcement, not profit.
+extends: default.yaml
+
+suite:
+  strategies: [fixed, as, full]
+  scenarios: [flash_crash, sniper_swarm, spoof_storm]
+  seeds: {start: 5000, count: 4}
+
+scenarios:
+  flash_crash:
+    market:
+      regimes:
+        - {name: crash, sigma: 4.0, jump_rate: 0.25, jump_sigma: 15.0, informed_mult: 4.0, mean_duration_s: 20}
+        - {name: calm,  sigma: 0.6, jump_rate: 0.0,  jump_sigma: 0.0,  informed_mult: 0.5, mean_duration_s: 20}
+    population:
+      informed: {count: 3}
+  sniper_swarm:
+    market:
+      regimes:
+        - {name: jumpy, sigma: 1.5, jump_rate: 0.15, jump_sigma: 8.0, informed_mult: 2.0, mean_duration_s: 300}
+    population:
+      sniper: {count: 4}
+      lp: {params: {levels: 3, size: 2}}
+  spoof_storm:
+    population:
+      spoofer: {count: 4, params: {rate: 1.0, spoof_size: 120, levels_behind: 0, trade_size: 6}}
+      momentum: {count: 3}

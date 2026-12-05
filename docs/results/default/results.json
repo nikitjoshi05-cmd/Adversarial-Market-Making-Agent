@@ -1,0 +1,7112 @@
+[
+ {
+  "adversary_volume_share": 0.3917525773195876,
+  "attribution": {
+   "fees": -33.949999999999974,
+   "inventory": -928.0,
+   "residual": -2.9558577807620168e-12,
+   "spread_capture": 1024.5
+  },
+  "fills": 330,
+  "final_position": 1,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 2.6104084578916766,
+   "fv_beta": [
+    -0.06251189986696119,
+    1.096195446628227,
+    -0.540700140134171
+   ],
+   "k": 0.9348917206572445,
+   "sigma": 1.9538862513647117
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -1.0239239573758034,
+    "edge": 0.4849125669246383
+   },
+   "0.5s": {
+    "adverse": -1.5094432550731935,
+    "edge": -0.0006067307727516489
+   },
+   "10s": {
+    "adverse": -1.4131075110456555,
+    "edge": 0.09572901325478646
+   },
+   "1s": {
+    "adverse": -1.5624030781012892,
+    "edge": -0.05356655380084746
+   },
+   "30s": {
+    "adverse": -1.025117450015124,
+    "edge": 0.4837190742853178
+   },
+   "5s": {
+    "adverse": -1.1920532143760312,
+    "edge": 0.31678330992441056
+   }
+  },
+  "max_abs_inventory": 21.0,
+  "max_drawdown": 176.95000000001164,
+  "max_worst_case_exposure": 24,
+  "mean_abs_inventory": 2.3345551482839055,
+  "messages": 13437,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 26.6,
+   "decision_us_p99": 1690.7039999999984,
+   "decision_us_p999": 3031.1976000000577,
+   "decisions": 16045,
+   "events": 73442,
+   "events_per_s": 22809.96592093962,
+   "wall_s": 3.2197329998016357
+  },
+  "pnl": 130.45000000000073,
+  "pnl_vs_fundamental": 131.8400817286656,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 3474,
+   "reduce_only": 0
+  },
+  "scenario": "jumpy",
+  "seed": 0,
+  "sharpe_1h": 3.6645138647693662,
+  "strategy": "as",
+  "volume": 679
+ },
+ {
+  "adversary_volume_share": 0.35570469798657717,
+  "attribution": {
+   "fees": -22.350000000000062,
+   "inventory": -744.5,
+   "residual": 5.7980287238024175e-12,
+   "spread_capture": 666.0
+  },
+  "fills": 234,
+  "final_position": -1,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 2.128713835053084,
+   "fv_beta": [
+    -0.07635455417735505,
+    0.8316624383433169,
+    -0.41399198607171583
+   ],
+   "k": 0.8886112182349947,
+   "sigma": 2.088258618105398
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -1.2629306654871308,
+    "edge": 0.2270022204189095
+   },
+   "0.5s": {
+    "adverse": -1.599552572706935,
+    "edge": -0.10961968680089486
+   },
+   "10s": {
+    "adverse": -1.4579090110636301,
+    "edge": 0.03202387484241024
+   },
+   "1s": {
+    "adverse": -1.5799921841493216,
+    "edge": -0.09005929824328128
+   },
+   "30s": {
+    "adverse": -2.3322147651006713,
+    "edge": -0.8422818791946308
+   },
+   "5s": {
+    "adverse": -1.720357941834452,
+    "edge": -0.23042505592841164
+   }
+  },
+  "max_abs_inventory": 33.0,
+  "max_drawdown": 300.54999999996653,
+  "max_worst_case_exposure": 36,
+  "mean_abs_inventory": 2.2815728090636456,
+  "messages": 13345,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 26.4,
+   "decision_us_p99": 1693.2740000000013,
+   "decision_us_p999": 3172.9,
+   "decisions": 15807,
+   "events": 73313,
+   "events_per_s": 22855.795712572995,
+   "wall_s": 3.2076328000985086
+  },
+  "pnl": -56.149999999999636,
+  "pnl_vs_fundamental": -56.06145516617471,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 3055,
+   "reduce_only": 0
+  },
+  "scenario": "jumpy",
+  "seed": 1,
+  "sharpe_1h": -0.8652613415404343,
+  "strategy": "as",
+  "volume": 447
+ },
+ {
+  "adversary_volume_share": 0.5049627791563276,
+  "attribution": {
+   "fees": -40.29999999999993,
+   "inventory": -1672.0,
+   "residual": -1.0982148523908108e-10,
+   "spread_capture": 1199.0
+  },
+  "fills": 381,
+  "final_position": 0,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 2.1786901093811033,
+   "fv_beta": [
+    -1.0433250522755513,
+    1.5514760238814351,
+    -1.196699581813074
+   ],
+   "k": 0.6598631216321893,
+   "sigma": 2.545281234962276
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -1.4196142701989347,
+    "edge": 0.06797878191024644
+   },
+   "0.5s": {
+    "adverse": -2.1309900393491947,
+    "edge": -0.6433969872400136
+   },
+   "10s": {
+    "adverse": -2.194234645971368,
+    "edge": -0.706641593862187
+   },
+   "1s": {
+    "adverse": -2.252604213884868,
+    "edge": -0.7650111617756866
+   },
+   "30s": {
+    "adverse": -2.328338930061684,
+    "edge": -0.8407458779525028
+   },
+   "5s": {
+    "adverse": -2.3436988588060315,
+    "edge": -0.8561058066968503
+   }
+  },
+  "max_abs_inventory": 25.0,
+  "max_drawdown": 579.2500000001091,
+  "max_worst_case_exposure": 28,
+  "mean_abs_inventory": 2.753748750416528,
+  "messages": 15029,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 27.5,
+   "decision_us_p99": 1676.715999999999,
+   "decision_us_p999": 3350.7328000000143,
+   "decisions": 17585,
+   "events": 82389,
+   "events_per_s": 22535.085987657603,
+   "wall_s": 3.656032199971378
+  },
+  "pnl": -432.7,
+  "pnl_vs_fundamental": -432.7,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 3880,
+   "reduce_only": 0
+  },
+  "scenario": "jumpy",
+  "seed": 2,
+  "sharpe_1h": -6.527907324814949,
+  "strategy": "as",
+  "volume": 806
+ },
+ {
+  "adversary_volume_share": 0.40681362725450904,
+  "attribution": {
+   "fees": -24.950000000000028,
+   "inventory": -921.0,
+   "residual": -3.9335645851679146e-11,
+   "spread_capture": 776.5
+  },
+  "fills": 242,
+  "final_position": 1,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 2.1492517893690777,
+   "fv_beta": [
+    -0.18313982854558233,
+    0.3629132453420359,
+    -0.3823783524807251
+   ],
+   "k": 0.8740818907770574,
+   "sigma": 1.983838580610701
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -1.3311224710307619,
+    "edge": 0.22498975341813585
+   },
+   "0.5s": {
+    "adverse": -1.8663083635954878,
+    "edge": -0.31019613914659
+   },
+   "10s": {
+    "adverse": -1.8134251255103404,
+    "edge": -0.25731290106144267
+   },
+   "1s": {
+    "adverse": -1.8907815631262526,
+    "edge": -0.3346693386773547
+   },
+   "30s": {
+    "adverse": -1.5509137905718342,
+    "edge": 0.00519843387706361
+   },
+   "5s": {
+    "adverse": -1.90744614774474,
+    "edge": -0.3513339232958423
+   }
+  },
+  "max_abs_inventory": 16.0,
+  "max_drawdown": 252.50000000002183,
+  "max_worst_case_exposure": 19,
+  "mean_abs_inventory": 1.866377874041986,
+  "messages": 13363,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 26.4,
+   "decision_us_p99": 1869.8859999999997,
+   "decision_us_p999": 3325.3472000000957,
+   "decisions": 15720,
+   "events": 73990,
+   "events_per_s": 22943.91340280164,
+   "wall_s": 3.224820400122553
+  },
+  "pnl": -119.54999999999927,
+  "pnl_vs_fundamental": -119.28435433127561,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 3063,
+   "reduce_only": 0
+  },
+  "scenario": "jumpy",
+  "seed": 3,
+  "sharpe_1h": -1.936151548216932,
+  "strategy": "as",
+  "volume": 499
+ },
+ {
+  "adversary_volume_share": 0.3202846975088968,
+  "attribution": {
+   "fees": -28.100000000000044,
+   "inventory": -595.5,
+   "residual": -4.8771653382573277e-11,
+   "spread_capture": 825.5
+  },
+  "fills": 291,
+  "final_position": 0,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 2.5457394973652905,
+   "fv_beta": [
+    0.3049203501580013,
+    0.05853335978785161,
+    -0.06236679274818441
+   ],
+   "k": 1.0000123387813373,
+   "sigma": 2.054529142501981
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.5596085409252669,
+    "edge": 0.9092526690391459
+   },
+   "0.5s": {
+    "adverse": -0.8816725978647687,
+    "edge": 0.5871886120996441
+   },
+   "10s": {
+    "adverse": -1.1218861209964412,
+    "edge": 0.3469750889679715
+   },
+   "1s": {
+    "adverse": -1.0355871886120998,
+    "edge": 0.4332740213523132
+   },
+   "30s": {
+    "adverse": -1.0480427046263345,
+    "edge": 0.4208185053380783
+   },
+   "5s": {
+    "adverse": -1.0934163701067616,
+    "edge": 0.37544483985765126
+   }
+  },
+  "max_abs_inventory": 20.0,
+  "max_drawdown": 126.0,
+  "max_worst_case_exposure": 23,
+  "mean_abs_inventory": 2.439853382205931,
+  "messages": 13604,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 26.8,
+   "decision_us_p99": 1711.638,
+   "decision_us_p999": 3299.77780000016,
+   "decisions": 16382,
+   "events": 75453,
+   "events_per_s": 22787.458934759452,
+   "wall_s": 3.311163399834186
+  },
+  "pnl": 258.1,
+  "pnl_vs_fundamental": 258.1,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 3066,
+   "reduce_only": 0
+  },
+  "scenario": "jumpy",
+  "seed": 4,
+  "sharpe_1h": 5.936685358744583,
+  "strategy": "as",
+  "volume": 562
+ },
+ {
+  "adversary_volume_share": 0.4666666666666667,
+  "attribution": {
+   "fees": -31.50000000000001,
+   "inventory": -1365.2778141634917,
+   "residual": -8.731149137020111e-11,
+   "spread_capture": 949.0
+  },
+  "fills": 310,
+  "final_position": -8,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 2.049820395768457,
+   "fv_beta": [
+    -0.19167086910850512,
+    1.9595221854372606,
+    0.04311485028993904
+   ],
+   "k": 0.7035625623094546,
+   "sigma": 2.2453377949993336
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -1.48170531655078,
+    "edge": 0.024643889798426244
+   },
+   "0.5s": {
+    "adverse": -1.9209797722612354,
+    "edge": -0.41463056591202896
+   },
+   "10s": {
+    "adverse": -2.254332889902397,
+    "edge": -0.7479836835531907
+   },
+   "1s": {
+    "adverse": -2.130763119138141,
+    "edge": -0.6244139127889347
+   },
+   "30s": {
+    "adverse": -2.0638227946390773,
+    "edge": -0.557473588289871
+   },
+   "5s": {
+    "adverse": -2.1729809355144813,
+    "edge": -0.6666317291652751
+   }
+  },
+  "max_abs_inventory": 22.0,
+  "max_drawdown": 459.3778141635703,
+  "max_worst_case_exposure": 25,
+  "mean_abs_inventory": 2.5611462845718096,
+  "messages": 14416,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 26.7,
+   "decision_us_p99": 1623.377999999994,
+   "decision_us_p999": 3058.4548000000023,
+   "decisions": 17034,
+   "events": 78523,
+   "events_per_s": 22884.36757010442,
+   "wall_s": 3.431294299894944
+  },
+  "pnl": -384.7778141634917,
+  "pnl_vs_fundamental": -384.7778141634917,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 3573,
+   "reduce_only": 0
+  },
+  "scenario": "jumpy",
+  "seed": 5,
+  "sharpe_1h": -5.043537335616598,
+  "strategy": "as",
+  "volume": 630
+ },
+ {
+  "adversary_volume_share": 0.463960231980116,
+  "attribution": {
+   "fees": -60.34999999999971,
+   "inventory": -2443.5,
+   "residual": -2.525894160498865e-09,
+   "spread_capture": 1461.0
+  },
+  "fills": 590,
+  "final_position": -37,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 2.2763155286286523,
+   "fv_beta": [
+    0.016547494874285525,
+    0.8573005810216497,
+    -0.4651721675876888
+   ],
+   "k": 0.6508618351029078,
+   "sigma": 1.712513794995354
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.7417817623766955,
+    "edge": 0.46865734284285715
+   },
+   "0.5s": {
+    "adverse": -1.4593529156676461,
+    "edge": -0.24891381044809352
+   },
+   "10s": {
+    "adverse": -1.2096508811669342,
+    "edge": 0.0007882240526183928
+   },
+   "1s": {
+    "adverse": -1.6017193165533499,
+    "edge": -0.39128021133379726
+   },
+   "30s": {
+    "adverse": -0.9991000055385644,
+    "edge": 0.21133909968098827
+   },
+   "5s": {
+    "adverse": -1.6767066209818482,
+    "edge": -0.46626751576229547
+   }
+  },
+  "max_abs_inventory": 40.0,
+  "max_drawdown": 1343.900000001886,
+  "max_worst_case_exposure": 40,
+  "mean_abs_inventory": 32.06264578473842,
+  "messages": 13062,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 32.6,
+   "decision_us_p99": 1817.3809999999837,
+   "decision_us_p999": 3406.661300000027,
+   "decisions": 17284,
+   "events": 79803,
+   "events_per_s": 22538.099606405758,
+   "wall_s": 3.540804299991578
+  },
+  "pnl": -922.1500000000233,
+  "pnl_vs_fundamental": -936.5830239606439,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 4841,
+   "rate": 3363,
+   "reduce_only": 0
+  },
+  "scenario": "jumpy",
+  "seed": 0,
+  "sharpe_1h": -3.431434596143324,
+  "strategy": "fixed",
+  "volume": 1207
+ },
+ {
+  "adversary_volume_share": 0.3866943866943867,
+  "attribution": {
+   "fees": -48.099999999999746,
+   "inventory": -1213.5,
+   "residual": -8.378719940083101e-10,
+   "spread_capture": 1153.5
+  },
+  "fills": 487,
+  "final_position": 30,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 1.3354074798363553,
+   "fv_beta": [
+    -0.14069561706116576,
+    0.529058829736311,
+    -0.5943856765568499
+   ],
+   "k": 0.37847938097956374,
+   "sigma": 1.8786627722431053
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.7194015615538496,
+    "edge": 0.47966288751059943
+   },
+   "0.5s": {
+    "adverse": -1.3102910602910602,
+    "edge": -0.11122661122661123
+   },
+   "10s": {
+    "adverse": -1.6527444601194499,
+    "edge": -0.4536800110550009
+   },
+   "1s": {
+    "adverse": -1.5863503572008106,
+    "edge": -0.38728590813636155
+   },
+   "30s": {
+    "adverse": -1.8316008316008316,
+    "edge": -0.6325363825363826
+   },
+   "5s": {
+    "adverse": -1.5070351416135375,
+    "edge": -0.3079706925490883
+   }
+  },
+  "max_abs_inventory": 40.0,
+  "max_drawdown": 456.79999999993015,
+  "max_worst_case_exposure": 40,
+  "mean_abs_inventory": 15.988670443185605,
+  "messages": 12579,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 26.2,
+   "decision_us_p99": 1656.9080000000004,
+   "decision_us_p999": 3361.7153000000326,
+   "decisions": 15700,
+   "events": 74706,
+   "events_per_s": 22936.933993316452,
+   "wall_s": 3.2570177000015974
+  },
+  "pnl": -11.900000000023283,
+  "pnl_vs_fundamental": 15.443654985225294,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 1537,
+   "rate": 3093,
+   "reduce_only": 0
+  },
+  "scenario": "jumpy",
+  "seed": 1,
+  "sharpe_1h": -0.08465917297849626,
+  "strategy": "fixed",
+  "volume": 962
+ },
+ {
+  "adversary_volume_share": 0.6309593878752208,
+  "attribution": {
+   "fees": -84.95000000000003,
+   "inventory": -1391.0,
+   "residual": -9.777068044058979e-10,
+   "spread_capture": 2027.0
+  },
+  "fills": 748,
+  "final_position": 37,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 2.697981314270421,
+   "fv_beta": [
+    -0.500967332085118,
+    1.6956919615550436,
+    0.06449724706825802
+   ],
+   "k": 0.571750598802742,
+   "sigma": 2.605391920812097
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.8691038580736874,
+    "edge": 0.3239508800075368
+   },
+   "0.5s": {
+    "adverse": -1.7043688938402133,
+    "edge": -0.5113141557589891
+   },
+   "10s": {
+    "adverse": -1.4191480358090225,
+    "edge": -0.22609329772779824
+   },
+   "1s": {
+    "adverse": -1.8884991899029602,
+    "edge": -0.695444451821736
+   },
+   "30s": {
+    "adverse": -1.9906418701477053,
+    "edge": -0.797587132066481
+   },
+   "5s": {
+    "adverse": -1.884932313125368,
+    "edge": -0.6918775750441436
+   }
+  },
+  "max_abs_inventory": 40.0,
+  "max_drawdown": 1601.1000000006752,
+  "max_worst_case_exposure": 40,
+  "mean_abs_inventory": 25.955014995001665,
+  "messages": 14951,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 32.5,
+   "decision_us_p99": 1749.9620000000011,
+   "decision_us_p999": 3303.8636000000115,
+   "decisions": 19008,
+   "events": 89194,
+   "events_per_s": 22158.865906058276,
+   "wall_s": 4.0252060000784695
+  },
+  "pnl": 720.9500000000116,
+  "pnl_vs_fundamental": 608.3410024182522,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 4108,
+   "rate": 4132,
+   "reduce_only": 0
+  },
+  "scenario": "jumpy",
+  "seed": 2,
+  "sharpe_1h": 1.8767935122677077,
+  "strategy": "fixed",
+  "volume": 1699
+ },
+ {
+  "adversary_volume_share": 0.47269763651181745,
+  "attribution": {
+   "fees": -61.3499999999997,
+   "inventory": -1464.0,
+   "residual": -2.40947883867193e-09,
+   "spread_capture": 1462.5
+  },
+  "fills": 612,
+  "final_position": 35,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 1.883946150500027,
+   "fv_beta": [
+    -0.4206161238876727,
+    1.0167984505191248,
+    0.22838473380773308
+   ],
+   "k": 0.4545204702878517,
+   "sigma": 1.8580259322029289
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.7724143889320984,
+    "edge": 0.41951715141019996
+   },
+   "0.5s": {
+    "adverse": -1.221790722261611,
+    "edge": -0.029859181919312503
+   },
+   "10s": {
+    "adverse": -1.901900131169239,
+    "edge": -0.7099685908269407
+   },
+   "1s": {
+    "adverse": -1.68168936479244,
+    "edge": -0.48975782445014177
+   },
+   "30s": {
+    "adverse": -2.051644632274258,
+    "edge": -0.8597130919319594
+   },
+   "5s": {
+    "adverse": -1.772795669259836,
+    "edge": -0.5808641289175376
+   }
+  },
+  "max_abs_inventory": 40.0,
+  "max_drawdown": 1086.6594025167688,
+  "max_worst_case_exposure": 40,
+  "mean_abs_inventory": 26.463512162612464,
+  "messages": 13082,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 29.8,
+   "decision_us_p99": 1777.5799999999908,
+   "decision_us_p999": 3213.667200000023,
+   "decisions": 16505,
+   "events": 78731,
+   "events_per_s": 22711.840683469123,
+   "wall_s": 3.466517799999565
+  },
+  "pnl": 59.84999999997672,
+  "pnl_vs_fundamental": 69.14759840531042,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 2899,
+   "rate": 3284,
+   "reduce_only": 0
+  },
+  "scenario": "jumpy",
+  "seed": 3,
+  "sharpe_1h": 0.22037568395807075,
+  "strategy": "fixed",
+  "volume": 1227
+ },
+ {
+  "adversary_volume_share": 0.44781931464174457,
+  "attribution": {
+   "fees": -64.19999999999956,
+   "inventory": -1945.5,
+   "residual": -1.8505943444324657e-09,
+   "spread_capture": 1485.5
+  },
+  "fills": 629,
+  "final_position": 40,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 1.6734116279938576,
+   "fv_beta": [
+    0.3842001131847045,
+    0.02655590351821834,
+    -0.26632497172073694
+   ],
+   "k": 0.37796849572755387,
+   "sigma": 1.7460633103997492
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.4688473520249221,
+    "edge": 0.6880841121495327
+   },
+   "0.5s": {
+    "adverse": -1.139018691588785,
+    "edge": 0.01791277258566978
+   },
+   "10s": {
+    "adverse": -1.4602803738317758,
+    "edge": -0.30334890965732086
+   },
+   "1s": {
+    "adverse": -1.1974299065420562,
+    "edge": -0.040498442367601244
+   },
+   "30s": {
+    "adverse": -0.7336448598130841,
+    "edge": 0.4232866043613707
+   },
+   "5s": {
+    "adverse": -1.4579439252336448,
+    "edge": -0.30101246105919005
+   }
+  },
+  "max_abs_inventory": 40.0,
+  "max_drawdown": 770.7500000005239,
+  "max_worst_case_exposure": 40,
+  "mean_abs_inventory": 25.537487504165277,
+  "messages": 12226,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 27.2,
+   "decision_us_p99": 1839.9000000000021,
+   "decision_us_p999": 3327.736300000027,
+   "decisions": 15600,
+   "events": 74186,
+   "events_per_s": 23018.540993116367,
+   "wall_s": 3.2228802000172436
+  },
+  "pnl": -395.79999999998836,
+  "pnl_vs_fundamental": -450.54215229378315,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 2083,
+   "rate": 2236,
+   "reduce_only": 0
+  },
+  "scenario": "jumpy",
+  "seed": 4,
+  "sharpe_1h": -2.065125755672325,
+  "strategy": "fixed",
+  "volume": 1284
+ },
+ {
+  "adversary_volume_share": 0.6108597285067874,
+  "attribution": {
+   "fees": -88.39999999999968,
+   "inventory": -2401.8890708174586,
+   "residual": -8.349161362275481e-10,
+   "spread_capture": 2074.5
+  },
+  "fills": 779,
+  "final_position": -40,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 2.1919613429415197,
+   "fv_beta": [
+    -0.5593975192607216,
+    1.5758127452321045,
+    -0.6155557612707684
+   ],
+   "k": 0.3358536350260122,
+   "sigma": 2.093593042488731
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.78178888556615,
+    "edge": 0.39157084294063726
+   },
+   "0.5s": {
+    "adverse": -1.727288442857395,
+    "edge": -0.5539287143506075
+   },
+   "10s": {
+    "adverse": -0.9534294460550055,
+    "edge": 0.21993028245178187
+   },
+   "1s": {
+    "adverse": -1.9105608787786164,
+    "edge": -0.7372011502718291
+   },
+   "30s": {
+    "adverse": -1.7030542986425339,
+    "edge": -0.5296945701357466
+   },
+   "5s": {
+    "adverse": -1.2880263559155933,
+    "edge": -0.11466662740880611
+   }
+  },
+  "max_abs_inventory": 40.0,
+  "max_drawdown": 788.8500000002969,
+  "max_worst_case_exposure": 40,
+  "mean_abs_inventory": 25.940686437854048,
+  "messages": 13464,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 32.7,
+   "decision_us_p99": 1779.9639999999856,
+   "decision_us_p999": 4014.644800000214,
+   "decisions": 17525,
+   "events": 82143,
+   "events_per_s": 22351.188398625713,
+   "wall_s": 3.6751065999269485
+  },
+  "pnl": -238.98907081742072,
+  "pnl_vs_fundamental": -238.98907081742072,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 4135,
+   "rate": 3474,
+   "reduce_only": 0
+  },
+  "scenario": "jumpy",
+  "seed": 5,
+  "sharpe_1h": -0.8741929864034708,
+  "strategy": "fixed",
+  "volume": 1768
+ },
+ {
+  "adversary_volume_share": 0.34798534798534797,
+  "attribution": {
+   "fees": -13.650000000000006,
+   "inventory": -285.5,
+   "residual": -5.67297320230864e-11,
+   "spread_capture": 468.5
+  },
+  "fills": 145,
+  "final_position": -3,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 2.1564277364906363,
+   "fv_beta": [
+    -0.29232552045418003,
+    0.7054298216837704,
+    -0.9924612426743408
+   ],
+   "k": 0.8962633324052788,
+   "sigma": 1.4581674393490505
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -1.3388980048561339,
+    "edge": 0.37721921126108215
+   },
+   "0.5s": {
+    "adverse": -1.835164835164835,
+    "edge": -0.11904761904761904
+   },
+   "10s": {
+    "adverse": -1.8424908424908424,
+    "edge": -0.12637362637362637
+   },
+   "1s": {
+    "adverse": -1.9902926028756025,
+    "edge": -0.27417538675838643
+   },
+   "30s": {
+    "adverse": -1.210606544716852,
+    "edge": 0.5055106714003642
+   },
+   "5s": {
+    "adverse": -1.5842490842490842,
+    "edge": 0.13186813186813187
+   }
+  },
+  "max_abs_inventory": 20.0,
+  "max_drawdown": 185.29999999999563,
+  "max_worst_case_exposure": 22,
+  "mean_abs_inventory": 5.189270243252249,
+  "messages": 11804,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 29.3,
+   "decision_us_p99": 1882.432000000002,
+   "decision_us_p999": 3918.647000000088,
+   "decisions": 13283,
+   "events": 66872,
+   "events_per_s": 21187.709380598266,
+   "wall_s": 3.156169399851933
+  },
+  "pnl": 196.65000000000146,
+  "pnl_vs_fundamental": 190.979754814005,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 1135,
+   "reduce_only": 0
+  },
+  "scenario": "jumpy",
+  "seed": 0,
+  "sharpe_1h": 3.561783206810883,
+  "strategy": "full",
+  "volume": 273
+ },
+ {
+  "adversary_volume_share": 0.34,
+  "attribution": {
+   "fees": -20.000000000000036,
+   "inventory": -628.0,
+   "residual": -2.1827872842550278e-11,
+   "spread_capture": 599.0
+  },
+  "fills": 229,
+  "final_position": -2,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 3.8609145368290356,
+   "fv_beta": [
+    -0.2369826230409137,
+    0.7335486637752862,
+    -0.4332365102909541
+   ],
+   "k": 1.3464799953786482,
+   "sigma": 1.9102988623286208
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.8434051399094096,
+    "edge": 0.6540948600905904
+   },
+   "0.5s": {
+    "adverse": -1.27125,
+    "edge": 0.22625
+   },
+   "10s": {
+    "adverse": -1.2947779900199885,
+    "edge": 0.20272200998001152
+   },
+   "1s": {
+    "adverse": -1.0943912657868669,
+    "edge": 0.4031087342131332
+   },
+   "30s": {
+    "adverse": -1.6,
+    "edge": -0.1025
+   },
+   "5s": {
+    "adverse": -1.1875,
+    "edge": 0.31
+   }
+  },
+  "max_abs_inventory": 12.0,
+  "max_drawdown": 224.84999999999127,
+  "max_worst_case_exposure": 14,
+  "mean_abs_inventory": 2.744418527157614,
+  "messages": 11890,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 29.5,
+   "decision_us_p99": 1860.3340000000003,
+   "decision_us_p999": 4192.671000000461,
+   "decisions": 13923,
+   "events": 68398,
+   "events_per_s": 21145.69292137383,
+   "wall_s": 3.2346067000180483
+  },
+  "pnl": -9.0,
+  "pnl_vs_fundamental": -9.822910332350148,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 1416,
+   "reduce_only": 0
+  },
+  "scenario": "jumpy",
+  "seed": 1,
+  "sharpe_1h": -0.24619989514575502,
+  "strategy": "full",
+  "volume": 400
+ },
+ {
+  "adversary_volume_share": 0.3981042654028436,
+  "attribution": {
+   "fees": -10.549999999999995,
+   "inventory": -425.0,
+   "residual": -5.894662535865791e-11,
+   "spread_capture": 421.0
+  },
+  "fills": 124,
+  "final_position": -1,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 1.0826504436236057,
+   "fv_beta": [
+    -0.6323388542420532,
+    1.3983188084111282,
+    -0.9921342271011425
+   ],
+   "k": 0.6101043775266874,
+   "sigma": 2.3948516805377986
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -1.55817140029697,
+    "edge": 0.43708926321013897
+   },
+   "0.5s": {
+    "adverse": -2.024066216660905,
+    "edge": -0.02880555315379614
+   },
+   "10s": {
+    "adverse": -1.7965606826327578,
+    "edge": 0.19869998087435126
+   },
+   "1s": {
+    "adverse": -1.995260663507109,
+    "edge": 0.0
+   },
+   "30s": {
+    "adverse": -2.0639810426540284,
+    "edge": -0.06872037914691943
+   },
+   "5s": {
+    "adverse": -2.220379146919431,
+    "edge": -0.22511848341232227
+   }
+  },
+  "max_abs_inventory": 9.0,
+  "max_drawdown": 107.1000000000131,
+  "max_worst_case_exposure": 11,
+  "mean_abs_inventory": 1.6971009663445518,
+  "messages": 12021,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 29.5,
+   "decision_us_p99": 1853.1609999999964,
+   "decision_us_p999": 3650.4990000001667,
+   "decisions": 13338,
+   "events": 69801,
+   "events_per_s": 21957.140212781465,
+   "wall_s": 3.178965900093317
+  },
+  "pnl": 6.549999999999272,
+  "pnl_vs_fundamental": 9.593486421128546,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 1070,
+   "reduce_only": 0
+  },
+  "scenario": "jumpy",
+  "seed": 2,
+  "sharpe_1h": 0.2742405101085179,
+  "strategy": "full",
+  "volume": 211
+ },
+ {
+  "adversary_volume_share": 0.671875,
+  "attribution": {
+   "fees": -3.200000000000001,
+   "inventory": -256.0,
+   "residual": -1.745092959026806e-11,
+   "spread_capture": 175.0
+  },
+  "fills": 33,
+  "final_position": -4,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 0.8273305525764096,
+   "fv_beta": [
+    0.38031261663626464,
+    -0.15482114078191433,
+    -0.7542284706922396
+   ],
+   "k": 0.6751073286291738,
+   "sigma": 1.5429141377269924
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -4.176790736831521,
+    "edge": -1.4424157368315207
+   },
+   "0.5s": {
+    "adverse": -5.484375,
+    "edge": -2.75
+   },
+   "10s": {
+    "adverse": -5.7109375,
+    "edge": -2.9765625
+   },
+   "1s": {
+    "adverse": -5.078125,
+    "edge": -2.34375
+   },
+   "30s": {
+    "adverse": -3.5390625,
+    "edge": -0.8046875
+   },
+   "5s": {
+    "adverse": -4.95130621144159,
+    "edge": -2.21693121144159
+   }
+  },
+  "max_abs_inventory": 6.0,
+  "max_drawdown": 164.80000000002474,
+  "max_worst_case_exposure": 8,
+  "mean_abs_inventory": 3.1032989003665445,
+  "messages": 10396,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 29.1,
+   "decision_us_p99": 1884.5600000000002,
+   "decision_us_p999": 3545.1050000000905,
+   "decisions": 11291,
+   "events": 62154,
+   "events_per_s": 22342.1732177008,
+   "wall_s": 2.781913800165057
+  },
+  "pnl": -77.80000000000291,
+  "pnl_vs_fundamental": -78.86258267489757,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 359,
+   "reduce_only": 0
+  },
+  "scenario": "jumpy",
+  "seed": 3,
+  "sharpe_1h": -2.563279437526283,
+  "strategy": "full",
+  "volume": 64
+ },
+ {
+  "adversary_volume_share": 0.3854166666666667,
+  "attribution": {
+   "fees": -19.200000000000042,
+   "inventory": -460.5,
+   "residual": -1.5575096767861396e-10,
+   "spread_capture": 605.5
+  },
+  "fills": 231,
+  "final_position": 2,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 2.9227018571663805,
+   "fv_beta": [
+    0.22898291937573767,
+    0.15606167766985773,
+    -0.6903558413824107
+   ],
+   "k": 1.1087279831204622,
+   "sigma": 1.5813772239526094
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.5755208333333334,
+    "edge": 1.0013020833333333
+   },
+   "0.5s": {
+    "adverse": -1.2747395833333333,
+    "edge": 0.3020833333333333
+   },
+   "10s": {
+    "adverse": -1.2122395833333333,
+    "edge": 0.3645833333333333
+   },
+   "1s": {
+    "adverse": -1.3528645833333333,
+    "edge": 0.22395833333333334
+   },
+   "30s": {
+    "adverse": -1.1744791666666667,
+    "edge": 0.40234375
+   },
+   "5s": {
+    "adverse": -1.23046875,
+    "edge": 0.3463541666666667
+   }
+  },
+  "max_abs_inventory": 19.0,
+  "max_drawdown": 142.5,
+  "max_worst_case_exposure": 20,
+  "mean_abs_inventory": 2.3162279240253247,
+  "messages": 10862,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 29.8,
+   "decision_us_p99": 2014.580000000001,
+   "decision_us_p999": 3913.5760000000096,
+   "decisions": 12641,
+   "events": 64567,
+   "events_per_s": 21360.65807233868,
+   "wall_s": 3.022706500021741
+  },
+  "pnl": 164.20000000000073,
+  "pnl_vs_fundamental": 163.46289238531244,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 994,
+   "reduce_only": 0
+  },
+  "scenario": "jumpy",
+  "seed": 4,
+  "sharpe_1h": 4.553567205070886,
+  "strategy": "full",
+  "volume": 384
+ },
+ {
+  "adversary_volume_share": 0.4642857142857143,
+  "attribution": {
+   "fees": -9.799999999999988,
+   "inventory": -637.7083606226188,
+   "residual": -6.622258297284134e-11,
+   "spread_capture": 393.5
+  },
+  "fills": 117,
+  "final_position": -6,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 1.244794290634452,
+   "fv_beta": [
+    -0.23012983266665535,
+    1.4701187159325237,
+    -1.3353554667913508
+   ],
+   "k": 0.7172758262379907,
+   "sigma": 1.8332947932673531
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -1.5880950365402136,
+    "edge": 0.41955802468427633
+   },
+   "0.5s": {
+    "adverse": -2.528106611744691,
+    "edge": -0.5204535505202014
+   },
+   "10s": {
+    "adverse": -3.135867403978502,
+    "edge": -1.1282143427540121
+   },
+   "1s": {
+    "adverse": -2.691680885412617,
+    "edge": -0.6840278241881271
+   },
+   "30s": {
+    "adverse": -2.566680885412617,
+    "edge": -0.5590278241881271
+   },
+   "5s": {
+    "adverse": -2.2069870078615965,
+    "edge": -0.19933394663710677
+   }
+  },
+  "max_abs_inventory": 13.0,
+  "max_drawdown": 253.15836062267772,
+  "max_worst_case_exposure": 14,
+  "mean_abs_inventory": 2.04865044985005,
+  "messages": 11123,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 29.1,
+   "decision_us_p99": 1980.1149999999993,
+   "decision_us_p999": 3836.9413000001173,
+   "decisions": 12552,
+   "events": 65450,
+   "events_per_s": 21008.07024407864,
+   "wall_s": 3.1154694000724703
+  },
+  "pnl": -234.4083606226195,
+  "pnl_vs_fundamental": -234.4083606226195,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 835,
+   "reduce_only": 0
+  },
+  "scenario": "jumpy",
+  "seed": 5,
+  "sharpe_1h": -5.958987413036898,
+  "strategy": "full",
+  "volume": 196
+ },
+ {
+  "adversary_volume_share": 0.12452107279693486,
+  "attribution": {
+   "fees": -26.100000000000065,
+   "inventory": -202.5,
+   "residual": -7.787548383930698e-11,
+   "spread_capture": 695.5
+  },
+  "fills": 290,
+  "final_position": 0,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 2.3593536262459907,
+   "fv_beta": [
+    -0.09599806659589132,
+    -0.29963157297326093,
+    -0.44362732137396926
+   ],
+   "k": 1.0495033405596677,
+   "sigma": 1.7334222037775204
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.4454022988505747,
+    "edge": 0.8869731800766284
+   },
+   "0.5s": {
+    "adverse": -0.5402298850574713,
+    "edge": 0.7921455938697318
+   },
+   "10s": {
+    "adverse": -0.23850574712643677,
+    "edge": 1.0938697318007662
+   },
+   "1s": {
+    "adverse": -0.5890804597701149,
+    "edge": 0.7432950191570882
+   },
+   "30s": {
+    "adverse": -0.2681992337164751,
+    "edge": 1.064176245210728
+   },
+   "5s": {
+    "adverse": -0.5526819923371648,
+    "edge": 0.7796934865900383
+   }
+  },
+  "max_abs_inventory": 8.0,
+  "max_drawdown": 21.950000000004366,
+  "max_worst_case_exposure": 11,
+  "mean_abs_inventory": 1.8330556481172942,
+  "messages": 10553,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 20.3,
+   "decision_us_p99": 143.33600000000007,
+   "decision_us_p999": 211.04360000000014,
+   "decisions": 13565,
+   "events": 62533,
+   "events_per_s": 58935.494891748414,
+   "wall_s": 1.0610413998365402
+  },
+  "pnl": 519.1,
+  "pnl_vs_fundamental": 519.1,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 1904,
+   "reduce_only": 0
+  },
+  "scenario": "regime_switching",
+  "seed": 0,
+  "sharpe_1h": 34.69341116059412,
+  "strategy": "as",
+  "volume": 522
+ },
+ {
+  "adversary_volume_share": 0.17634854771784234,
+  "attribution": {
+   "fees": -24.100000000000044,
+   "inventory": -191.0,
+   "residual": -5.115907697472721e-12,
+   "spread_capture": 654.0
+  },
+  "fills": 265,
+  "final_position": -2,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 2.5969198900711494,
+   "fv_beta": [
+    0.1267339252502172,
+    -0.6643614107153129,
+    -0.43526822579478774
+   ],
+   "k": 1.1622121336881215,
+   "sigma": 1.9604383555295368
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.5394190871369294,
+    "edge": 0.8174273858921162
+   },
+   "0.5s": {
+    "adverse": -0.5674273858921162,
+    "edge": 0.7894190871369294
+   },
+   "10s": {
+    "adverse": -0.3993775933609959,
+    "edge": 0.9574688796680498
+   },
+   "1s": {
+    "adverse": -0.5300829875518672,
+    "edge": 0.8267634854771784
+   },
+   "30s": {
+    "adverse": -0.3755186721991701,
+    "edge": 0.9813278008298755
+   },
+   "5s": {
+    "adverse": -0.39522821576763484,
+    "edge": 0.9616182572614108
+   }
+  },
+  "max_abs_inventory": 7.0,
+  "max_drawdown": 13.349999999991269,
+  "max_worst_case_exposure": 10,
+  "mean_abs_inventory": 1.968343885371543,
+  "messages": 12132,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 15.8,
+   "decision_us_p99": 124.5880000000001,
+   "decision_us_p999": 213.6114000000269,
+   "decisions": 15107,
+   "events": 69513,
+   "events_per_s": 74382.08872449503,
+   "wall_s": 0.9345394999254495
+  },
+  "pnl": 487.09999999999854,
+  "pnl_vs_fundamental": 489.9628602503617,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 2354,
+   "reduce_only": 0
+  },
+  "scenario": "regime_switching",
+  "seed": 1,
+  "sharpe_1h": 52.630841379168366,
+  "strategy": "as",
+  "volume": 482
+ },
+ {
+  "adversary_volume_share": 0.26151560178306094,
+  "attribution": {
+   "fees": -33.65000000000004,
+   "inventory": -586.5,
+   "residual": -1.07775122160092e-10,
+   "spread_capture": 900.5
+  },
+  "fills": 353,
+  "final_position": -3,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 2.867106362147167,
+   "fv_beta": [
+    -0.08001041550498168,
+    1.1488315219357246,
+    -0.5691339353737593
+   ],
+   "k": 1.064778194242745,
+   "sigma": 2.4557810745893947
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.6695136950268413,
+    "edge": 0.6685249379597857
+   },
+   "0.5s": {
+    "adverse": -0.8684992570579495,
+    "edge": 0.46953937592867756
+   },
+   "10s": {
+    "adverse": -1.0304606240713223,
+    "edge": 0.3075780089153046
+   },
+   "1s": {
+    "adverse": -0.9175334323922734,
+    "edge": 0.42050520059435365
+   },
+   "30s": {
+    "adverse": -0.7644873699851411,
+    "edge": 0.5735512630014858
+   },
+   "5s": {
+    "adverse": -0.9398216939078752,
+    "edge": 0.39821693907875183
+   }
+  },
+  "max_abs_inventory": 15.0,
+  "max_drawdown": 135.55000000002474,
+  "max_worst_case_exposure": 18,
+  "mean_abs_inventory": 2.0076641119626792,
+  "messages": 12686,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 20.4,
+   "decision_us_p99": 146.0919999999998,
+   "decision_us_p999": 203.85680000000139,
+   "decisions": 15305,
+   "events": 70938,
+   "events_per_s": 60715.485498320064,
+   "wall_s": 1.1683674999512732
+  },
+  "pnl": 347.65000000000146,
+  "pnl_vs_fundamental": 354.1825026838342,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 2084,
+   "reduce_only": 0
+  },
+  "scenario": "regime_switching",
+  "seed": 2,
+  "sharpe_1h": 7.88713701425081,
+  "strategy": "as",
+  "volume": 673
+ },
+ {
+  "adversary_volume_share": 0.286634460547504,
+  "attribution": {
+   "fees": -31.050000000000075,
+   "inventory": -530.0,
+   "residual": -3.353761712787673e-11,
+   "spread_capture": 815.5
+  },
+  "fills": 324,
+  "final_position": -3,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 2.6074286293885534,
+   "fv_beta": [
+    -0.18830142157436439,
+    0.1321873766878282,
+    -0.3251007470604424
+   ],
+   "k": 1.0544624982123865,
+   "sigma": 2.026502712541698
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.628917188833808,
+    "edge": 0.6842873200228747
+   },
+   "0.5s": {
+    "adverse": -0.8658387408834111,
+    "edge": 0.4473657679732717
+   },
+   "10s": {
+    "adverse": -0.6948470209339774,
+    "edge": 0.6183574879227053
+   },
+   "1s": {
+    "adverse": -0.8961352657004831,
+    "edge": 0.4170692431561997
+   },
+   "30s": {
+    "adverse": -0.9546768188517055,
+    "edge": 0.3585276900049773
+   },
+   "5s": {
+    "adverse": -0.9838969404186796,
+    "edge": 0.32930756843800324
+   }
+  },
+  "max_abs_inventory": 13.0,
+  "max_drawdown": 87.15000000001237,
+  "max_worst_case_exposure": 16,
+  "mean_abs_inventory": 2.594801732755748,
+  "messages": 12466,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 19.8,
+   "decision_us_p99": 140.54799999999994,
+   "decision_us_p999": 202.79600000000428,
+   "decisions": 15053,
+   "events": 70110,
+   "events_per_s": 63456.7328839963,
+   "wall_s": 1.104847300099209
+  },
+  "pnl": 316.5499999999993,
+  "pnl_vs_fundamental": 317.91534426941143,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 2218,
+   "reduce_only": 0
+  },
+  "scenario": "regime_switching",
+  "seed": 3,
+  "sharpe_1h": 9.928756121145268,
+  "strategy": "as",
+  "volume": 621
+ },
+ {
+  "adversary_volume_share": 0.16166666666666665,
+  "attribution": {
+   "fees": -30.000000000000078,
+   "inventory": -265.5,
+   "residual": -3.6493474908638746e-11,
+   "spread_capture": 800.5
+  },
+  "fills": 330,
+  "final_position": 2,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 2.710322155878741,
+   "fv_beta": [
+    -0.19328579744429444,
+    -0.11211740695851265,
+    -0.21462746962141196
+   ],
+   "k": 1.1113562088404478,
+   "sigma": 1.7591235368068496
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.4216666666666667,
+    "edge": 0.9125
+   },
+   "0.5s": {
+    "adverse": -0.5408333333333334,
+    "edge": 0.7933333333333333
+   },
+   "10s": {
+    "adverse": -0.38333333333333336,
+    "edge": 0.9508333333333333
+   },
+   "1s": {
+    "adverse": -0.5425,
+    "edge": 0.7916666666666666
+   },
+   "30s": {
+    "adverse": -0.36333333333333334,
+    "edge": 0.9708333333333333
+   },
+   "5s": {
+    "adverse": -0.6208333333333333,
+    "edge": 0.7133333333333334
+   }
+  },
+  "max_abs_inventory": 8.0,
+  "max_drawdown": 14.94999999999709,
+  "max_worst_case_exposure": 11,
+  "mean_abs_inventory": 2.250249916694435,
+  "messages": 10438,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 19.1,
+   "decision_us_p99": 142.53600000000006,
+   "decision_us_p999": 224.27760000000708,
+   "decisions": 13383,
+   "events": 61719,
+   "events_per_s": 66958.25586283534,
+   "wall_s": 0.9217534000054002
+  },
+  "pnl": 565.0,
+  "pnl_vs_fundamental": 566.4673237105053,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 2026,
+   "reduce_only": 0
+  },
+  "scenario": "regime_switching",
+  "seed": 4,
+  "sharpe_1h": 45.13366594300732,
+  "strategy": "as",
+  "volume": 600
+ },
+ {
+  "adversary_volume_share": 0.16,
+  "attribution": {
+   "fees": -30.00000000000006,
+   "inventory": -255.5,
+   "residual": -3.6493474908638746e-11,
+   "spread_capture": 802.5
+  },
+  "fills": 324,
+  "final_position": 2,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 2.8846521435153734,
+   "fv_beta": [
+    -0.2222310765579097,
+    -0.05611444341798959,
+    -0.5108775272043939
+   ],
+   "k": 1.1354979842947628,
+   "sigma": 1.9192620105790281
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.44333333333333336,
+    "edge": 0.8941666666666667
+   },
+   "0.5s": {
+    "adverse": -0.525,
+    "edge": 0.8125
+   },
+   "10s": {
+    "adverse": -0.39166666666666666,
+    "edge": 0.9458333333333333
+   },
+   "1s": {
+    "adverse": -0.5891666666666666,
+    "edge": 0.7483333333333333
+   },
+   "30s": {
+    "adverse": -0.44166666666666665,
+    "edge": 0.8958333333333334
+   },
+   "5s": {
+    "adverse": -0.4633333333333333,
+    "edge": 0.8741666666666666
+   }
+  },
+  "max_abs_inventory": 7.0,
+  "max_drawdown": 20.500000000007276,
+  "max_worst_case_exposure": 10,
+  "mean_abs_inventory": 1.9043652115961347,
+  "messages": 11771,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 18.8,
+   "decision_us_p99": 139.8,
+   "decision_us_p999": 211.44960000000063,
+   "decisions": 14377,
+   "events": 67147,
+   "events_per_s": 69548.19309763958,
+   "wall_s": 0.9654743999708444
+  },
+  "pnl": 577.0,
+  "pnl_vs_fundamental": 577.7873996124072,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 1777,
+   "reduce_only": 0
+  },
+  "scenario": "regime_switching",
+  "seed": 5,
+  "sharpe_1h": 33.939320475292504,
+  "strategy": "as",
+  "volume": 600
+ },
+ {
+  "adversary_volume_share": 0.14769647696476965,
+  "attribution": {
+   "fees": -36.90000000000003,
+   "inventory": 73.0,
+   "residual": -7.042899596854113e-10,
+   "spread_capture": 865.0
+  },
+  "fills": 405,
+  "final_position": 24,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 1.1225860469419033,
+   "fv_beta": [
+    -0.05575819660472042,
+    0.14114015731656562,
+    -0.3278633325214253
+   ],
+   "k": 0.41434749435677276,
+   "sigma": 1.4022622421885487
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.2981029810298103,
+    "edge": 0.8739837398373984
+   },
+   "0.5s": {
+    "adverse": -0.26287262872628725,
+    "edge": 0.9092140921409214
+   },
+   "10s": {
+    "adverse": -0.07113821138211382,
+    "edge": 1.1009485094850948
+   },
+   "1s": {
+    "adverse": -0.2405149051490515,
+    "edge": 0.9315718157181572
+   },
+   "30s": {
+    "adverse": -0.08739837398373984,
+    "edge": 1.084688346883469
+   },
+   "5s": {
+    "adverse": -0.23170731707317074,
+    "edge": 0.940379403794038
+   }
+  },
+  "max_abs_inventory": 40.0,
+  "max_drawdown": 159.10000000009313,
+  "max_worst_case_exposure": 40,
+  "mean_abs_inventory": 15.218927024325225,
+  "messages": 9090,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 16.5,
+   "decision_us_p99": 148.1,
+   "decision_us_p999": 267.18400000002146,
+   "decisions": 12519,
+   "events": 59730,
+   "events_per_s": 68742.69686580887,
+   "wall_s": 0.8688923001755029
+  },
+  "pnl": 974.8999999999942,
+  "pnl_vs_fundamental": 995.346749100805,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 973,
+   "rate": 1314,
+   "reduce_only": 0
+  },
+  "scenario": "regime_switching",
+  "seed": 0,
+  "sharpe_1h": 17.278877467047746,
+  "strategy": "fixed",
+  "volume": 738
+ },
+ {
+  "adversary_volume_share": 0.15413070283600494,
+  "attribution": {
+   "fees": -40.54999999999998,
+   "inventory": -550.0,
+   "residual": -1.9324488675920293e-09,
+   "spread_capture": 957.0
+  },
+  "fills": 459,
+  "final_position": -5,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 1.3413484924916559,
+   "fv_beta": [
+    0.05504597963179848,
+    -0.19445805684591166,
+    -0.4859475773020884
+   ],
+   "k": 0.4599351421370212,
+   "sigma": 1.7576874410925791
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.29901356350184954,
+    "edge": 0.8810110974106042
+   },
+   "0.5s": {
+    "adverse": -0.35758323057953145,
+    "edge": 0.8224414303329223
+   },
+   "10s": {
+    "adverse": -0.3372379778051788,
+    "edge": 0.842786683107275
+   },
+   "1s": {
+    "adverse": -0.4309494451294698,
+    "edge": 0.749075215782984
+   },
+   "30s": {
+    "adverse": -0.0012330456226880395,
+    "edge": 1.1787916152897657
+   },
+   "5s": {
+    "adverse": -0.279901356350185,
+    "edge": 0.9001233045622689
+   }
+  },
+  "max_abs_inventory": 40.0,
+  "max_drawdown": 279.8499999999767,
+  "max_worst_case_exposure": 40,
+  "mean_abs_inventory": 19.096634455181608,
+  "messages": 11099,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 15.9,
+   "decision_us_p99": 136.266,
+   "decision_us_p999": 270.0695000000827,
+   "decisions": 14768,
+   "events": 68828,
+   "events_per_s": 73019.78083929303,
+   "wall_s": 0.9425939000211656
+  },
+  "pnl": 447.5500000000029,
+  "pnl_vs_fundamental": 454.707150625909,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 1089,
+   "rate": 2162,
+   "reduce_only": 0
+  },
+  "scenario": "regime_switching",
+  "seed": 1,
+  "sharpe_1h": 6.401362349306726,
+  "strategy": "fixed",
+  "volume": 811
+ },
+ {
+  "adversary_volume_share": 0.3097713097713098,
+  "attribution": {
+   "fees": -48.09999999999987,
+   "inventory": -1168.0,
+   "residual": -8.380993676837534e-10,
+   "spread_capture": 1121.0
+  },
+  "fills": 495,
+  "final_position": 34,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 1.758235690696866,
+   "fv_beta": [
+    -0.24928659829909167,
+    0.9680883202383908,
+    -0.66375936122642
+   ],
+   "k": 0.5851998935006082,
+   "sigma": 1.7690310608056634
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.525174067267687,
+    "edge": 0.6401065980129783
+   },
+   "0.5s": {
+    "adverse": -0.9152806652806653,
+    "edge": 0.25
+   },
+   "10s": {
+    "adverse": -1.1725571725571726,
+    "edge": -0.007276507276507277
+   },
+   "1s": {
+    "adverse": -0.8918918918918919,
+    "edge": 0.2733887733887734
+   },
+   "30s": {
+    "adverse": -1.1086278586278586,
+    "edge": 0.056652806652806656
+   },
+   "5s": {
+    "adverse": -0.8513513513513513,
+    "edge": 0.31392931392931395
+   }
+  },
+  "max_abs_inventory": 40.0,
+  "max_drawdown": 814.7500000001455,
+  "max_worst_case_exposure": 40,
+  "mean_abs_inventory": 18.925691436187936,
+  "messages": 12401,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 18.1,
+   "decision_us_p99": 133.8,
+   "decision_us_p999": 234.66450000000114,
+   "decisions": 16446,
+   "events": 76557,
+   "events_per_s": 68093.06594073253,
+   "wall_s": 1.1242995001375675
+  },
+  "pnl": 1.099999999976717,
+  "pnl_vs_fundamental": -55.935030416818336,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 3138,
+   "rate": 3096,
+   "reduce_only": 0
+  },
+  "scenario": "regime_switching",
+  "seed": 2,
+  "sharpe_1h": 0.005969706767255329,
+  "strategy": "fixed",
+  "volume": 962
+ },
+ {
+  "adversary_volume_share": 0.40397350993377484,
+  "attribution": {
+   "fees": -52.84999999999972,
+   "inventory": -349.0,
+   "residual": -1.6236754163401201e-09,
+   "spread_capture": 1257.0
+  },
+  "fills": 535,
+  "final_position": -23,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 1.9128499221975517,
+   "fv_beta": [
+    0.08263091324384704,
+    -0.09143524419004931,
+    -0.5124423509706787
+   ],
+   "k": 0.6101227504740142,
+   "sigma": 1.6127273869635697
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.5870426005436911,
+    "edge": 0.6021721582074915
+   },
+   "0.5s": {
+    "adverse": -1.1648331309014817,
+    "edge": 0.024381627849700962
+   },
+   "10s": {
+    "adverse": -0.6537369914853358,
+    "edge": 0.5354777672658467
+   },
+   "1s": {
+    "adverse": -1.487228003784295,
+    "edge": -0.2980132450331126
+   },
+   "30s": {
+    "adverse": -0.6744532315810567,
+    "edge": 0.5147615271701259
+   },
+   "5s": {
+    "adverse": -1.4210028382213813,
+    "edge": -0.23178807947019867
+   }
+  },
+  "max_abs_inventory": 40.0,
+  "max_drawdown": 596.6499999998487,
+  "max_worst_case_exposure": 40,
+  "mean_abs_inventory": 29.16227924025325,
+  "messages": 12613,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 18.5,
+   "decision_us_p99": 135.7119999999997,
+   "decision_us_p999": 210.8520000000004,
+   "decisions": 16497,
+   "events": 77157,
+   "events_per_s": 65320.202075699366,
+   "wall_s": 1.1812118999660015
+  },
+  "pnl": 960.8500000000058,
+  "pnl_vs_fundamental": 959.8176393988251,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 3811,
+   "rate": 2843,
+   "reduce_only": 0
+  },
+  "scenario": "regime_switching",
+  "seed": 3,
+  "sharpe_1h": 5.307409324943749,
+  "strategy": "fixed",
+  "volume": 1057
+ },
+ {
+  "adversary_volume_share": 0.12849872773536897,
+  "attribution": {
+   "fees": -39.29999999999997,
+   "inventory": -187.0,
+   "residual": -1.4376837498275563e-09,
+   "spread_capture": 920.0
+  },
+  "fills": 439,
+  "final_position": 14,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 0.9824523101821485,
+   "fv_beta": [
+    -0.11067834350102412,
+    -0.22694851544482716,
+    -0.6388171352740618
+   ],
+   "k": 0.22661678175103103,
+   "sigma": 1.667471466068204
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.22455470737913485,
+    "edge": 0.9459287531806616
+   },
+   "0.5s": {
+    "adverse": -0.19974554707379136,
+    "edge": 0.9707379134860051
+   },
+   "10s": {
+    "adverse": -0.08078880407124682,
+    "edge": 1.0896946564885497
+   },
+   "1s": {
+    "adverse": -0.22455470737913485,
+    "edge": 0.9459287531806616
+   },
+   "30s": {
+    "adverse": 0.007633587786259542,
+    "edge": 1.178117048346056
+   },
+   "5s": {
+    "adverse": -0.08269720101781171,
+    "edge": 1.0877862595419847
+   }
+  },
+  "max_abs_inventory": 40.0,
+  "max_drawdown": 154.35000000015134,
+  "max_worst_case_exposure": 40,
+  "mean_abs_inventory": 17.928023992002664,
+  "messages": 10353,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 17.7,
+   "decision_us_p99": 148.3,
+   "decision_us_p999": 231.69200000000092,
+   "decisions": 13721,
+   "events": 64888,
+   "events_per_s": 63330.382901588746,
+   "wall_s": 1.024595099966973
+  },
+  "pnl": 772.2999999999884,
+  "pnl_vs_fundamental": 761.5712659735291,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 497,
+   "rate": 1673,
+   "reduce_only": 0
+  },
+  "scenario": "regime_switching",
+  "seed": 4,
+  "sharpe_1h": 12.338756243238112,
+  "strategy": "fixed",
+  "volume": 786
+ },
+ {
+  "adversary_volume_share": 0.20659340659340658,
+  "attribution": {
+   "fees": -45.49999999999991,
+   "inventory": -359.5,
+   "residual": -1.7462298274040222e-09,
+   "spread_capture": 1059.5
+  },
+  "fills": 500,
+  "final_position": 30,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 1.5719811005147233,
+   "fv_beta": [
+    -0.11892510979330581,
+    0.19565244706994217,
+    -0.4603395055292103
+   ],
+   "k": 0.5096964943047416,
+   "sigma": 1.6884515783067056
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.30054945054945054,
+    "edge": 0.8637362637362638
+   },
+   "0.5s": {
+    "adverse": -0.432967032967033,
+    "edge": 0.7313186813186813
+   },
+   "10s": {
+    "adverse": -0.44945054945054946,
+    "edge": 0.7148351648351648
+   },
+   "1s": {
+    "adverse": -0.37362637362637363,
+    "edge": 0.7906593406593406
+   },
+   "30s": {
+    "adverse": -0.6076923076923076,
+    "edge": 0.5565934065934066
+   },
+   "5s": {
+    "adverse": -0.3637362637362637,
+    "edge": 0.8005494505494506
+   }
+  },
+  "max_abs_inventory": 40.0,
+  "max_drawdown": 216.0500000003667,
+  "max_worst_case_exposure": 40,
+  "mean_abs_inventory": 21.271909363545486,
+  "messages": 10766,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 16.3,
+   "decision_us_p99": 133.7789999999999,
+   "decision_us_p999": 240.86010000000223,
+   "decisions": 14022,
+   "events": 67210,
+   "events_per_s": 72523.14730281096,
+   "wall_s": 0.9267386000137776
+  },
+  "pnl": 745.5,
+  "pnl_vs_fundamental": 772.3109941860894,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 906,
+   "rate": 1868,
+   "reduce_only": 0
+  },
+  "scenario": "regime_switching",
+  "seed": 5,
+  "sharpe_1h": 7.64189878990754,
+  "strategy": "fixed",
+  "volume": 910
+ },
+ {
+  "adversary_volume_share": 0.09339407744874716,
+  "attribution": {
+   "fees": -21.95000000000004,
+   "inventory": -133.5,
+   "residual": -9.390532795805484e-11,
+   "spread_capture": 670.5
+  },
+  "fills": 248,
+  "final_position": -1,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 2.208906046377146,
+   "fv_beta": [
+    -0.07234924647233668,
+    -0.31713007453965203,
+    -0.7802907323669069
+   ],
+   "k": 1.0399961220523357,
+   "sigma": 1.2356396001099357
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.3792710706150342,
+    "edge": 1.1480637813211845
+   },
+   "0.5s": {
+    "adverse": -0.3678815489749431,
+    "edge": 1.1594533029612757
+   },
+   "10s": {
+    "adverse": -0.13211845102505695,
+    "edge": 1.3952164009111618
+   },
+   "1s": {
+    "adverse": -0.4123006833712984,
+    "edge": 1.1150341685649203
+   },
+   "30s": {
+    "adverse": -0.25626423690205014,
+    "edge": 1.2710706150341686
+   },
+   "5s": {
+    "adverse": -0.4806378132118451,
+    "edge": 1.0466970387243735
+   }
+  },
+  "max_abs_inventory": 10.0,
+  "max_drawdown": 18.249999999992724,
+  "max_worst_case_exposure": 13,
+  "mean_abs_inventory": 1.9696767744085304,
+  "messages": 8875,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 22.3,
+   "decision_us_p99": 188.1,
+   "decision_us_p999": 712.98260000001,
+   "decisions": 11383,
+   "events": 56495,
+   "events_per_s": 59553.162073859225,
+   "wall_s": 0.94864819990471
+  },
+  "pnl": 558.9500000000007,
+  "pnl_vs_fundamental": 557.5980521208003,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 682,
+   "reduce_only": 0
+  },
+  "scenario": "regime_switching",
+  "seed": 0,
+  "sharpe_1h": 34.27713143436903,
+  "strategy": "full",
+  "volume": 439
+ },
+ {
+  "adversary_volume_share": 0.1337579617834395,
+  "attribution": {
+   "fees": -23.550000000000068,
+   "inventory": -171.0,
+   "residual": -1.099351720768027e-10,
+   "spread_capture": 694.0
+  },
+  "fills": 265,
+  "final_position": 1,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 2.9031864234208844,
+   "fv_beta": [
+    0.056510678270866574,
+    -0.4635046204197043,
+    -0.6481231735582039
+   ],
+   "k": 1.1673866246054319,
+   "sigma": 1.730630135406711
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.43630573248407645,
+    "edge": 1.0371549893842889
+   },
+   "0.5s": {
+    "adverse": -0.42250530785562634,
+    "edge": 1.0509554140127388
+   },
+   "10s": {
+    "adverse": -0.5031847133757962,
+    "edge": 0.970276008492569
+   },
+   "1s": {
+    "adverse": -0.5477707006369427,
+    "edge": 0.9256900212314225
+   },
+   "30s": {
+    "adverse": -0.24097664543524416,
+    "edge": 1.232484076433121
+   },
+   "5s": {
+    "adverse": -0.46709129511677283,
+    "edge": 1.0063694267515924
+   }
+  },
+  "max_abs_inventory": 8.0,
+  "max_drawdown": 15.94999999999709,
+  "max_worst_case_exposure": 11,
+  "mean_abs_inventory": 1.9963345551482838,
+  "messages": 9766,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 24.8,
+   "decision_us_p99": 288.40500000000014,
+   "decision_us_p999": 2477.045500000038,
+   "decisions": 11766,
+   "events": 60078,
+   "events_per_s": 45264.06676474728,
+   "wall_s": 1.3272779998369515
+  },
+  "pnl": 546.5499999999993,
+  "pnl_vs_fundamental": 545.1185698748177,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 527,
+   "reduce_only": 0
+  },
+  "scenario": "regime_switching",
+  "seed": 1,
+  "sharpe_1h": 39.64427289289355,
+  "strategy": "full",
+  "volume": 471
+ },
+ {
+  "adversary_volume_share": 0.16699410609037327,
+  "attribution": {
+   "fees": -25.45000000000006,
+   "inventory": -342.0,
+   "residual": -6.843947630841285e-11,
+   "spread_capture": 773.0
+  },
+  "fills": 276,
+  "final_position": -1,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 2.4616707114620873,
+   "fv_beta": [
+    -0.37959147843356733,
+    1.0501935402684885,
+    -0.9393402793641552
+   ],
+   "k": 1.0023787319493505,
+   "sigma": 1.7737270014806468
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.5367883676144111,
+    "edge": 0.9818756795368659
+   },
+   "0.5s": {
+    "adverse": -0.5432220039292731,
+    "edge": 0.9754420432220039
+   },
+   "10s": {
+    "adverse": -0.6984282907662083,
+    "edge": 0.8202357563850687
+   },
+   "1s": {
+    "adverse": -0.6168958742632613,
+    "edge": 0.9017681728880157
+   },
+   "30s": {
+    "adverse": -0.7465618860510805,
+    "edge": 0.7721021611001965
+   },
+   "5s": {
+    "adverse": -0.7092337917485265,
+    "edge": 0.8094302554027505
+   }
+  },
+  "max_abs_inventory": 10.0,
+  "max_drawdown": 78.44999999998981,
+  "max_worst_case_exposure": 12,
+  "mean_abs_inventory": 1.9570143285571475,
+  "messages": 11130,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 23.6,
+   "decision_us_p99": 266.5719999999994,
+   "decision_us_p999": 2299.8556000002895,
+   "decisions": 13445,
+   "events": 66120,
+   "events_per_s": 44048.737144210936,
+   "wall_s": 1.5010645999573171
+  },
+  "pnl": 456.4500000000007,
+  "pnl_vs_fundamental": 458.62750089461224,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 1419,
+   "reduce_only": 0
+  },
+  "scenario": "regime_switching",
+  "seed": 2,
+  "sharpe_1h": 13.984514531401278,
+  "strategy": "full",
+  "volume": 509
+ },
+ {
+  "adversary_volume_share": 0.26296296296296295,
+  "attribution": {
+   "fees": -13.500000000000005,
+   "inventory": -234.0,
+   "residual": -8.731149137020111e-11,
+   "spread_capture": 469.0
+  },
+  "fills": 158,
+  "final_position": 0,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 1.971168817332103,
+   "fv_beta": [
+    -0.1232182088918684,
+    -0.05549158756689257,
+    -0.7036227716479706
+   ],
+   "k": 1.024651480074946,
+   "sigma": 1.4060403466860183
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.7161915413970241,
+    "edge": 1.020845495640013
+   },
+   "0.5s": {
+    "adverse": -1.0101059976402447,
+    "edge": 0.7269310393967923
+   },
+   "10s": {
+    "adverse": -0.7296296296296296,
+    "edge": 1.0074074074074073
+   },
+   "1s": {
+    "adverse": -1.0888888888888888,
+    "edge": 0.6481481481481481
+   },
+   "30s": {
+    "adverse": -0.9894846769502624,
+    "edge": 0.7475523600867746
+   },
+   "5s": {
+    "adverse": -1.0444444444444445,
+    "edge": 0.6925925925925925
+   }
+  },
+  "max_abs_inventory": 10.0,
+  "max_drawdown": 45.74999999998545,
+  "max_worst_case_exposure": 13,
+  "mean_abs_inventory": 1.7067644118627123,
+  "messages": 10169,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 26.4,
+   "decision_us_p99": 1091.3880000000129,
+   "decision_us_p999": 3350.6959000002303,
+   "decisions": 11698,
+   "events": 61796,
+   "events_per_s": 36442.668142636576,
+   "wall_s": 1.6957045998424292
+  },
+  "pnl": 248.5,
+  "pnl_vs_fundamental": 248.5,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 821,
+   "reduce_only": 0
+  },
+  "scenario": "regime_switching",
+  "seed": 3,
+  "sharpe_1h": 14.682264674536986,
+  "strategy": "full",
+  "volume": 270
+ },
+ {
+  "adversary_volume_share": 0.14666666666666667,
+  "attribution": {
+   "fees": -26.250000000000057,
+   "inventory": -160.0,
+   "residual": -1.0550138540565968e-10,
+   "spread_capture": 719.0
+  },
+  "fills": 294,
+  "final_position": 1,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 2.252467994758603,
+   "fv_beta": [
+    -0.2310721307426532,
+    0.09744066066277395,
+    -0.716035285936253
+   ],
+   "k": 1.0458106596153869,
+   "sigma": 1.3436298888803544
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.40095238095238095,
+    "edge": 0.9685714285714285
+   },
+   "0.5s": {
+    "adverse": -0.44857142857142857,
+    "edge": 0.920952380952381
+   },
+   "10s": {
+    "adverse": -0.24095238095238095,
+    "edge": 1.1285714285714286
+   },
+   "1s": {
+    "adverse": -0.4685714285714286,
+    "edge": 0.900952380952381
+   },
+   "30s": {
+    "adverse": -0.09333333333333334,
+    "edge": 1.276190476190476
+   },
+   "5s": {
+    "adverse": -0.42095238095238097,
+    "edge": 0.9485714285714286
+   }
+  },
+  "max_abs_inventory": 9.0,
+  "max_drawdown": 13.94999999999709,
+  "max_worst_case_exposure": 12,
+  "mean_abs_inventory": 2.247250916361213,
+  "messages": 9584,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 26.4,
+   "decision_us_p99": 913.6659999999996,
+   "decision_us_p999": 2584.673500000063,
+   "decisions": 12210,
+   "events": 59216,
+   "events_per_s": 33487.996271681055,
+   "wall_s": 1.7682753999251872
+  },
+  "pnl": 585.25,
+  "pnl_vs_fundamental": 584.9836618552526,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 1103,
+   "reduce_only": 0
+  },
+  "scenario": "regime_switching",
+  "seed": 4,
+  "sharpe_1h": 43.975035893896326,
+  "strategy": "full",
+  "volume": 525
+ },
+ {
+  "adversary_volume_share": 0.18209876543209877,
+  "attribution": {
+   "fees": -16.200000000000014,
+   "inventory": -168.0,
+   "residual": -1.0118128557223827e-10,
+   "spread_capture": 510.0
+  },
+  "fills": 182,
+  "final_position": 2,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 2.6224163208676896,
+   "fv_beta": [
+    -0.17680769970510457,
+    -0.23980667633280747,
+    -0.8138139093189611
+   ],
+   "k": 1.1788988862154748,
+   "sigma": 1.5013804419768286
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.4691358024691358,
+    "edge": 1.1049382716049383
+   },
+   "0.5s": {
+    "adverse": -0.5725308641975309,
+    "edge": 1.001543209876543
+   },
+   "10s": {
+    "adverse": -0.4861111111111111,
+    "edge": 1.087962962962963
+   },
+   "1s": {
+    "adverse": -0.6003086419753086,
+    "edge": 0.9737654320987654
+   },
+   "30s": {
+    "adverse": -0.5385802469135802,
+    "edge": 1.0354938271604939
+   },
+   "5s": {
+    "adverse": -0.5077160493827161,
+    "edge": 1.066358024691358
+   }
+  },
+  "max_abs_inventory": 13.0,
+  "max_drawdown": 78.0,
+  "max_worst_case_exposure": 16,
+  "mean_abs_inventory": 1.8250583138953682,
+  "messages": 9923,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 26.4,
+   "decision_us_p99": 960.0819999999989,
+   "decision_us_p999": 2277.20580000007,
+   "decisions": 11938,
+   "events": 61020,
+   "events_per_s": 35662.36472297968,
+   "wall_s": 1.7110474999062717
+  },
+  "pnl": 358.2000000000007,
+  "pnl_vs_fundamental": 357.9873996124079,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 668,
+   "reduce_only": 0
+  },
+  "scenario": "regime_switching",
+  "seed": 5,
+  "sharpe_1h": 17.61637242391953,
+  "strategy": "full",
+  "volume": 324
+ },
+ {
+  "adversary_volume_share": 0.4934725848563969,
+  "attribution": {
+   "fees": -38.29999999999994,
+   "inventory": -367.5,
+   "residual": 1.0845724318642169e-10,
+   "spread_capture": 959.5
+  },
+  "fills": 367,
+  "final_position": 0,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 2.8499469547193113,
+   "fv_beta": [
+    -0.25335949974390515,
+    -0.32509360748692595,
+    -1.062923180926106
+   ],
+   "k": 0.9690790439521436,
+   "sigma": 2.03333217179535
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.4007832898172324,
+    "edge": 0.8518276762402088
+   },
+   "0.5s": {
+    "adverse": -0.5091383812010444,
+    "edge": 0.7434725848563969
+   },
+   "10s": {
+    "adverse": -0.4321148825065274,
+    "edge": 0.8204960835509139
+   },
+   "1s": {
+    "adverse": -0.5704960835509139,
+    "edge": 0.6821148825065274
+   },
+   "30s": {
+    "adverse": -0.47323759791122716,
+    "edge": 0.779373368146214
+   },
+   "5s": {
+    "adverse": -0.5848563968668408,
+    "edge": 0.6677545691906005
+   }
+  },
+  "max_abs_inventory": 12.0,
+  "max_drawdown": 19.35000000000582,
+  "max_worst_case_exposure": 15,
+  "mean_abs_inventory": 2.130289903365545,
+  "messages": 14624,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 28.4,
+   "decision_us_p99": 2090.552000000003,
+   "decision_us_p999": 8034.269600000247,
+   "decisions": 18513,
+   "events": 89344,
+   "events_per_s": 19318.391433927187,
+   "wall_s": 4.624815699877217
+  },
+  "pnl": 630.3,
+  "pnl_vs_fundamental": 630.3,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 4911,
+   "reduce_only": 0
+  },
+  "scenario": "spoofing",
+  "seed": 0,
+  "sharpe_1h": 41.18449265489112,
+  "strategy": "as",
+  "volume": 766
+ },
+ {
+  "adversary_volume_share": 0.4830393487109905,
+  "attribution": {
+   "fees": -36.84999999999994,
+   "inventory": -341.0,
+   "residual": 3.501554601825774e-11,
+   "spread_capture": 972.0
+  },
+  "fills": 362,
+  "final_position": -1,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 3.3679898043751164,
+   "fv_beta": [
+    -0.04883637526902661,
+    -0.9548656070928383,
+    -0.6606387318843288
+   ],
+   "k": 1.0170036756314684,
+   "sigma": 2.311668593424425
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.35956580732700133,
+    "edge": 0.9592944369063772
+   },
+   "0.5s": {
+    "adverse": -0.5027137042062415,
+    "edge": 0.816146540027137
+   },
+   "10s": {
+    "adverse": -0.4993215739484396,
+    "edge": 0.819538670284939
+   },
+   "1s": {
+    "adverse": -0.6112618724559024,
+    "edge": 0.7075983717774763
+   },
+   "30s": {
+    "adverse": -0.41994572591587515,
+    "edge": 0.8989145183175034
+   },
+   "5s": {
+    "adverse": -0.4131614654002714,
+    "edge": 0.9056987788331072
+   }
+  },
+  "max_abs_inventory": 9.0,
+  "max_drawdown": 24.649999999986903,
+  "max_worst_case_exposure": 12,
+  "mean_abs_inventory": 1.8290569810063313,
+  "messages": 16015,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 28.5,
+   "decision_us_p99": 2117.3569999999995,
+   "decision_us_p999": 5546.424700000025,
+   "decisions": 20028,
+   "events": 96609,
+   "events_per_s": 19560.714963538998,
+   "wall_s": 4.938929900061339
+  },
+  "pnl": 667.8500000000004,
+  "pnl_vs_fundamental": 669.2814301251819,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 5654,
+   "reduce_only": 0
+  },
+  "scenario": "spoofing",
+  "seed": 1,
+  "sharpe_1h": 44.19655205604022,
+  "strategy": "as",
+  "volume": 737
+ },
+ {
+  "adversary_volume_share": 0.5206508135168961,
+  "attribution": {
+   "fees": -39.94999999999991,
+   "inventory": -513.0,
+   "residual": 1.2096279533579946e-10,
+   "spread_capture": 994.0
+  },
+  "fills": 379,
+  "final_position": 1,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 3.456778436136535,
+   "fv_beta": [
+    0.03912658621053607,
+    0.8564589245797838,
+    -0.5958958690240289
+   ],
+   "k": 1.0440937147421143,
+   "sigma": 2.3730628803710903
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.5009109593899777,
+    "edge": 0.7431441094460675
+   },
+   "0.5s": {
+    "adverse": -0.581361898122092,
+    "edge": 0.6626931707139531
+   },
+   "10s": {
+    "adverse": -0.6715382564815557,
+    "edge": 0.5725168123544893
+   },
+   "1s": {
+    "adverse": -0.6576971214017522,
+    "edge": 0.5863579474342928
+   },
+   "30s": {
+    "adverse": -0.5851063829787234,
+    "edge": 0.6589486858573217
+   },
+   "5s": {
+    "adverse": -0.595118898623279,
+    "edge": 0.648936170212766
+   }
+  },
+  "max_abs_inventory": 11.0,
+  "max_drawdown": 71.40000000000146,
+  "max_worst_case_exposure": 14,
+  "mean_abs_inventory": 2.2632455848050648,
+  "messages": 16412,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 28.8,
+   "decision_us_p99": 2002.7240000000004,
+   "decision_us_p999": 6657.256400000203,
+   "decisions": 20170,
+   "events": 98437,
+   "events_per_s": 20034.230596991,
+   "wall_s": 4.913440499920398
+  },
+  "pnl": 520.9500000000007,
+  "pnl_vs_fundamental": 519.7724991053892,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 4985,
+   "reduce_only": 0
+  },
+  "scenario": "spoofing",
+  "seed": 2,
+  "sharpe_1h": 15.713040297003642,
+  "strategy": "as",
+  "volume": 799
+ },
+ {
+  "adversary_volume_share": 0.5565312843029637,
+  "attribution": {
+   "fees": -45.54999999999978,
+   "inventory": -462.0,
+   "residual": 9.049472282640636e-11,
+   "spread_capture": 1106.5
+  },
+  "fills": 426,
+  "final_position": -1,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 3.2409991034916867,
+   "fv_beta": [
+    -0.05415623770215136,
+    -0.6027152313493843,
+    -0.8337433368764751
+   ],
+   "k": 0.9376836220542962,
+   "sigma": 2.17289501236762
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.433589462129528,
+    "edge": 0.7810098792535675
+   },
+   "0.5s": {
+    "adverse": -0.6481888035126235,
+    "edge": 0.566410537870472
+   },
+   "10s": {
+    "adverse": -0.3888349279504567,
+    "edge": 0.8257644134326387
+   },
+   "1s": {
+    "adverse": -0.6273326015367727,
+    "edge": 0.5872667398463227
+   },
+   "30s": {
+    "adverse": -0.5657487000891075,
+    "edge": 0.648850641293988
+   },
+   "5s": {
+    "adverse": -0.450858190069217,
+    "edge": 0.7637411513138785
+   }
+  },
+  "max_abs_inventory": 11.0,
+  "max_drawdown": 49.5,
+  "max_worst_case_exposure": 14,
+  "mean_abs_inventory": 2.4195268243918693,
+  "messages": 16923,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 29.0,
+   "decision_us_p99": 1880.4450000000002,
+   "decision_us_p999": 5589.543500000023,
+   "decisions": 20692,
+   "events": 101221,
+   "events_per_s": 20077.258001111164,
+   "wall_s": 5.04157490003854
+  },
+  "pnl": 690.0499999999993,
+  "pnl_vs_fundamental": 690.50511475647,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 5944,
+   "reduce_only": 0
+  },
+  "scenario": "spoofing",
+  "seed": 3,
+  "sharpe_1h": 29.65207893134495,
+  "strategy": "as",
+  "volume": 911
+ },
+ {
+  "adversary_volume_share": 0.4822190611664296,
+  "attribution": {
+   "fees": -35.14999999999994,
+   "inventory": -321.0,
+   "residual": -2.7625901566352695e-11,
+   "spread_capture": 886.5
+  },
+  "fills": 348,
+  "final_position": 1,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 2.6903812950758597,
+   "fv_beta": [
+    0.0827158984208075,
+    -0.3107912510263399,
+    -1.026794016514361
+   ],
+   "k": 0.9637671913719273,
+   "sigma": 2.011091962099668
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.3229018492176387,
+    "edge": 0.938122332859175
+   },
+   "0.5s": {
+    "adverse": -0.4388335704125178,
+    "edge": 0.8221906116642959
+   },
+   "10s": {
+    "adverse": -0.4950213371266003,
+    "edge": 0.7660028449502134
+   },
+   "1s": {
+    "adverse": -0.5014224751066856,
+    "edge": 0.7596017069701281
+   },
+   "30s": {
+    "adverse": -0.36984352773826457,
+    "edge": 0.8911806543385491
+   },
+   "5s": {
+    "adverse": -0.5071123755334281,
+    "edge": 0.7539118065433855
+   }
+  },
+  "max_abs_inventory": 9.0,
+  "max_drawdown": 18.39999999999418,
+  "max_worst_case_exposure": 12,
+  "mean_abs_inventory": 2.258913695434855,
+  "messages": 14899,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 27.9,
+   "decision_us_p99": 2015.2809999999854,
+   "decision_us_p999": 7516.8401000002705,
+   "decisions": 18698,
+   "events": 90285,
+   "events_per_s": 19830.535624617263,
+   "wall_s": 4.552827100036666
+  },
+  "pnl": 600.6499999999996,
+  "pnl_vs_fundamental": 601.8836618552523,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 4636,
+   "reduce_only": 0
+  },
+  "scenario": "spoofing",
+  "seed": 4,
+  "sharpe_1h": 32.99038835209978,
+  "strategy": "as",
+  "volume": 703
+ },
+ {
+  "adversary_volume_share": 0.5391766268260292,
+  "attribution": {
+   "fees": -37.65,
+   "inventory": -474.0,
+   "residual": -3.490185918053612e-11,
+   "spread_capture": 978.0
+  },
+  "fills": 385,
+  "final_position": 1,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 3.276047727980352,
+   "fv_beta": [
+    -0.058494811991149184,
+    -0.09562282808447149,
+    -1.0306705067185702
+   ],
+   "k": 0.9445945633944403,
+   "sigma": 2.231218945153575
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.4150066401062417,
+    "edge": 0.8837981407702523
+   },
+   "0.5s": {
+    "adverse": -0.651394422310757,
+    "edge": 0.647410358565737
+   },
+   "10s": {
+    "adverse": -0.5524568393094289,
+    "edge": 0.7463479415670651
+   },
+   "1s": {
+    "adverse": -0.7270916334661355,
+    "edge": 0.5717131474103586
+   },
+   "30s": {
+    "adverse": -0.7536520584329349,
+    "edge": 0.5451527224435591
+   },
+   "5s": {
+    "adverse": -0.7084993359893759,
+    "edge": 0.5903054448871182
+   }
+  },
+  "max_abs_inventory": 12.0,
+  "max_drawdown": 61.04999999998836,
+  "max_worst_case_exposure": 15,
+  "mean_abs_inventory": 2.242585804731756,
+  "messages": 16618,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 28.8,
+   "decision_us_p99": 2062.4789999999975,
+   "decision_us_p999": 5388.411400000044,
+   "decisions": 20494,
+   "events": 100251,
+   "events_per_s": 20747.352969527983,
+   "wall_s": 4.831989899976179
+  },
+  "pnl": 541.6499999999996,
+  "pnl_vs_fundamental": 541.0436998062032,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 5961,
+   "reduce_only": 0
+  },
+  "scenario": "spoofing",
+  "seed": 5,
+  "sharpe_1h": 26.95013125128489,
+  "strategy": "as",
+  "volume": 753
+ },
+ {
+  "adversary_volume_share": 0.4906621392190153,
+  "attribution": {
+   "fees": -58.89999999999967,
+   "inventory": -440.0,
+   "residual": -7.621565600857139e-10,
+   "spread_capture": 1426.0
+  },
+  "fills": 576,
+  "final_position": 26,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 1.7042145217650835,
+   "fv_beta": [
+    0.007941596063994603,
+    -0.4633866258062105,
+    -1.1407037779322722
+   ],
+   "k": 0.435273301968106,
+   "sigma": 1.6783829136186539
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.3280984719864177,
+    "edge": 0.8824278438030561
+   },
+   "0.5s": {
+    "adverse": -0.39431239388794564,
+    "edge": 0.816213921901528
+   },
+   "10s": {
+    "adverse": -0.3132427843803056,
+    "edge": 0.8972835314091681
+   },
+   "1s": {
+    "adverse": -0.40195246179966043,
+    "edge": 0.8085738539898133
+   },
+   "30s": {
+    "adverse": -0.2597623089983022,
+    "edge": 0.9507640067911715
+   },
+   "5s": {
+    "adverse": -0.31833616298811546,
+    "edge": 0.8921901528013583
+   }
+  },
+  "max_abs_inventory": 40.0,
+  "max_drawdown": 225.80000000010477,
+  "max_worst_case_exposure": 40,
+  "mean_abs_inventory": 26.498167277574144,
+  "messages": 12982,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 29.8,
+   "decision_us_p99": 1677.0680000000004,
+   "decision_us_p999": 2918.075200000098,
+   "decisions": 17345,
+   "events": 87904,
+   "events_per_s": 24005.503263212337,
+   "wall_s": 3.6618270000908524
+  },
+  "pnl": 1044.8999999999942,
+  "pnl_vs_fundamental": 1067.050644859206,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 2272,
+   "rate": 3467,
+   "reduce_only": 0
+  },
+  "scenario": "spoofing",
+  "seed": 0,
+  "sharpe_1h": 9.771593271201388,
+  "strategy": "fixed",
+  "volume": 1178
+ },
+ {
+  "adversary_volume_share": 0.5127245508982036,
+  "attribution": {
+   "fees": -66.79999999999964,
+   "inventory": 167.5,
+   "residual": -2.1068444766569883e-09,
+   "spread_capture": 1595.5
+  },
+  "fills": 664,
+  "final_position": 30,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 1.7328381754369193,
+   "fv_beta": [
+    -0.012436860922173817,
+    -0.719216307699256,
+    -0.5989008260051999
+   ],
+   "k": 0.32890705718916374,
+   "sigma": 1.9637806457767475
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.3285928143712575,
+    "edge": 0.8656437125748503
+   },
+   "0.5s": {
+    "adverse": -0.3372005988023952,
+    "edge": 0.8570359281437125
+   },
+   "10s": {
+    "adverse": -0.22604790419161677,
+    "edge": 0.968188622754491
+   },
+   "1s": {
+    "adverse": -0.3787425149700599,
+    "edge": 0.8154940119760479
+   },
+   "30s": {
+    "adverse": -0.1092814371257485,
+    "edge": 1.0849550898203593
+   },
+   "5s": {
+    "adverse": -0.24550898203592814,
+    "edge": 0.9487275449101796
+   }
+  },
+  "max_abs_inventory": 40.0,
+  "max_drawdown": 158.05000000010477,
+  "max_worst_case_exposure": 40,
+  "mean_abs_inventory": 24.784405198267244,
+  "messages": 13726,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 30.8,
+   "decision_us_p99": 1653.4199999999996,
+   "decision_us_p999": 3611.6501000000653,
+   "decisions": 18260,
+   "events": 92768,
+   "events_per_s": 23745.41418454463,
+   "wall_s": 3.906775400042534
+  },
+  "pnl": 1829.7999999999884,
+  "pnl_vs_fundamental": 1801.8570962445228,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 2341,
+   "rate": 3304,
+   "reduce_only": 0
+  },
+  "scenario": "spoofing",
+  "seed": 1,
+  "sharpe_1h": 17.45677559728415,
+  "strategy": "fixed",
+  "volume": 1336
+ },
+ {
+  "adversary_volume_share": 0.5570291777188329,
+  "attribution": {
+   "fees": -75.39999999999962,
+   "inventory": -1281.5,
+   "residual": -1.431544660590589e-09,
+   "spread_capture": 1769.5
+  },
+  "fills": 719,
+  "final_position": 36,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 2.061443962474555,
+   "fv_beta": [
+    0.03998422683038528,
+    1.2322761145553331,
+    -0.20904795775553126
+   ],
+   "k": 0.35404542231006003,
+   "sigma": 1.9980200628705524
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.43298937718475705,
+    "edge": 0.7404191108789034
+   },
+   "0.5s": {
+    "adverse": -0.7092175066312998,
+    "edge": 0.46419098143236076
+   },
+   "10s": {
+    "adverse": -1.1021220159151193,
+    "edge": 0.07128647214854111
+   },
+   "1s": {
+    "adverse": -0.7755305039787799,
+    "edge": 0.3978779840848806
+   },
+   "30s": {
+    "adverse": -1.0606763925729443,
+    "edge": 0.11273209549071618
+   },
+   "5s": {
+    "adverse": -0.8156498673740054,
+    "edge": 0.3577586206896552
+   }
+  },
+  "max_abs_inventory": 40.0,
+  "max_drawdown": 659.7500000002328,
+  "max_worst_case_exposure": 40,
+  "mean_abs_inventory": 28.646117960679774,
+  "messages": 14829,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 33.9,
+   "decision_us_p99": 1837.0279999999964,
+   "decision_us_p999": 3553.6700000000064,
+   "decisions": 19453,
+   "events": 99302,
+   "events_per_s": 23254.090857866202,
+   "wall_s": 4.270302399992943
+  },
+  "pnl": 563.4000000000233,
+  "pnl_vs_fundamental": 521.0099677940016,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 4266,
+   "rate": 4030,
+   "reduce_only": 0
+  },
+  "scenario": "spoofing",
+  "seed": 2,
+  "sharpe_1h": 3.340474716684718,
+  "strategy": "fixed",
+  "volume": 1508
+ },
+ {
+  "adversary_volume_share": 0.5736914600550964,
+  "attribution": {
+   "fees": -72.59999999999958,
+   "inventory": -165.0,
+   "residual": -6.050413503544405e-10,
+   "spread_capture": 1740.0
+  },
+  "fills": 685,
+  "final_position": -22,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 1.6841876201888735,
+   "fv_beta": [
+    -0.13535104690611846,
+    -0.3458299354722939,
+    -0.8844501841166995
+   ],
+   "k": 0.25542674520573727,
+   "sigma": 1.856300289785883
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.4328034004214484,
+    "edge": 0.7655437070165682
+   },
+   "0.5s": {
+    "adverse": -0.662612132902035,
+    "edge": 0.5357349745359815
+   },
+   "10s": {
+    "adverse": -0.5659806884234857,
+    "edge": 0.6323664190145308
+   },
+   "1s": {
+    "adverse": -0.6305096418732782,
+    "edge": 0.5678374655647382
+   },
+   "30s": {
+    "adverse": -0.47722606295709696,
+    "edge": 0.7211210444809196
+   },
+   "5s": {
+    "adverse": -0.5577924819740349,
+    "edge": 0.6405546254639817
+   }
+  },
+  "max_abs_inventory": 40.0,
+  "max_drawdown": 469.5499999997555,
+  "max_worst_case_exposure": 40,
+  "mean_abs_inventory": 25.636454515161613,
+  "messages": 14487,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 31.75,
+   "decision_us_p99": 1865.5950000000005,
+   "decision_us_p999": 3759.1390000000015,
+   "decisions": 18436,
+   "events": 96173,
+   "events_per_s": 23454.96088032523,
+   "wall_s": 4.100326600018889
+  },
+  "pnl": 1647.6000000000058,
+  "pnl_vs_fundamental": 1624.6125246423471,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 2555,
+   "rate": 3438,
+   "reduce_only": 0
+  },
+  "scenario": "spoofing",
+  "seed": 3,
+  "sharpe_1h": 10.044855290625613,
+  "strategy": "fixed",
+  "volume": 1452
+ },
+ {
+  "adversary_volume_share": 0.4707259953161593,
+  "attribution": {
+   "fees": -64.04999999999966,
+   "inventory": 170.0,
+   "residual": -1.8630998965818435e-09,
+   "spread_capture": 1544.5
+  },
+  "fills": 657,
+  "final_position": 3,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 1.489318268306128,
+   "fv_beta": [
+    0.07295707468520095,
+    -0.46059824612038053,
+    -0.904458767244656
+   ],
+   "k": 0.21601142581925217,
+   "sigma": 1.8579495722323442
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.2927400468384075,
+    "edge": 0.9129586260733802
+   },
+   "0.5s": {
+    "adverse": -0.20608899297423888,
+    "edge": 0.9996096799375488
+   },
+   "10s": {
+    "adverse": -0.141295862607338,
+    "edge": 1.0644028103044496
+   },
+   "1s": {
+    "adverse": -0.15339578454332553,
+    "edge": 1.0523028883684622
+   },
+   "30s": {
+    "adverse": 0.01795472287275566,
+    "edge": 1.2236533957845432
+   },
+   "5s": {
+    "adverse": -0.1721311475409836,
+    "edge": 1.033567525370804
+   }
+  },
+  "max_abs_inventory": 40.0,
+  "max_drawdown": 186.10000000003492,
+  "max_worst_case_exposure": 40,
+  "mean_abs_inventory": 21.965678107297567,
+  "messages": 13227,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 28.3,
+   "decision_us_p99": 1885.13,
+   "decision_us_p999": 3624.6665000000003,
+   "decisions": 17786,
+   "events": 89825,
+   "events_per_s": 23321.552476995636,
+   "wall_s": 3.8515874999575317
+  },
+  "pnl": 1778.5499999999993,
+  "pnl_vs_fundamental": 1782.250985565759,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 1352,
+   "rate": 3118,
+   "reduce_only": 0
+  },
+  "scenario": "spoofing",
+  "seed": 4,
+  "sharpe_1h": 20.658323588107198,
+  "strategy": "fixed",
+  "volume": 1281
+ },
+ {
+  "adversary_volume_share": 0.5116279069767442,
+  "attribution": {
+   "fees": -68.79999999999956,
+   "inventory": -285.0,
+   "residual": -7.969447324285284e-10,
+   "spread_capture": 1642.0
+  },
+  "fills": 679,
+  "final_position": 14,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 1.6810901902601922,
+   "fv_beta": [
+    0.008228826062482836,
+    -0.19188788091015285,
+    -1.107270324936634
+   ],
+   "k": 0.29342014474452005,
+   "sigma": 1.963078516201331
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.33103197674418605,
+    "edge": 0.862281976744186
+   },
+   "0.5s": {
+    "adverse": -0.389171511627907,
+    "edge": 0.8041424418604651
+   },
+   "10s": {
+    "adverse": -0.3077761627906977,
+    "edge": 0.8855377906976745
+   },
+   "1s": {
+    "adverse": -0.3815406976744186,
+    "edge": 0.8117732558139535
+   },
+   "30s": {
+    "adverse": -0.30305232558139533,
+    "edge": 0.8902616279069767
+   },
+   "5s": {
+    "adverse": -0.296875,
+    "edge": 0.8964389534883721
+   }
+  },
+  "max_abs_inventory": 40.0,
+  "max_drawdown": 280.7500000000582,
+  "max_worst_case_exposure": 40,
+  "mean_abs_inventory": 15.040319893368878,
+  "messages": 14630,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 28.0,
+   "decision_us_p99": 1673.5599999999997,
+   "decision_us_p999": 3630.050000000042,
+   "decisions": 19141,
+   "events": 96833,
+   "events_per_s": 23150.866026233165,
+   "wall_s": 4.1826945000793785
+  },
+  "pnl": 1425.7999999999884,
+  "pnl_vs_fundamental": 1403.3117972868495,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 1115,
+   "rate": 3599,
+   "reduce_only": 0
+  },
+  "scenario": "spoofing",
+  "seed": 5,
+  "sharpe_1h": 15.409266892877795,
+  "strategy": "fixed",
+  "volume": 1376
+ },
+ {
+  "adversary_volume_share": 0.5201342281879194,
+  "attribution": {
+   "fees": -29.800000000000033,
+   "inventory": -255.0,
+   "residual": -2.6261659513693303e-11,
+   "spread_capture": 917.0
+  },
+  "fills": 301,
+  "final_position": 0,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 2.6587905783813213,
+   "fv_beta": [
+    -0.06672813574077716,
+    0.02802453705703586,
+    -0.9975392642821471
+   ],
+   "k": 0.9520377981136267,
+   "sigma": 1.491087391463491
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.34060402684563756,
+    "edge": 1.1979865771812082
+   },
+   "0.5s": {
+    "adverse": -0.39429530201342283,
+    "edge": 1.1442953020134228
+   },
+   "10s": {
+    "adverse": -0.4874161073825503,
+    "edge": 1.0511744966442953
+   },
+   "1s": {
+    "adverse": -0.473993288590604,
+    "edge": 1.0645973154362416
+   },
+   "30s": {
+    "adverse": -0.42197986577181207,
+    "edge": 1.1166107382550337
+   },
+   "5s": {
+    "adverse": -0.4697986577181208,
+    "edge": 1.0687919463087248
+   }
+  },
+  "max_abs_inventory": 7.0,
+  "max_drawdown": 28.0,
+  "max_worst_case_exposure": 10,
+  "mean_abs_inventory": 1.9783405531489504,
+  "messages": 11585,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 30.4,
+   "decision_us_p99": 1865.061000000001,
+   "decision_us_p999": 3881.674300000238,
+   "decisions": 14182,
+   "events": 76686,
+   "events_per_s": 22495.74321603543,
+   "wall_s": 3.4089116000104696
+  },
+  "pnl": 691.8,
+  "pnl_vs_fundamental": 691.8,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 1033,
+   "reduce_only": 0
+  },
+  "scenario": "spoofing",
+  "seed": 0,
+  "sharpe_1h": 32.7738308522205,
+  "strategy": "full",
+  "volume": 596
+ },
+ {
+  "adversary_volume_share": 0.46677215189873417,
+  "attribution": {
+   "fees": -31.60000000000001,
+   "inventory": -254.5,
+   "residual": 5.7980287238024175e-12,
+   "spread_capture": 977.5
+  },
+  "fills": 315,
+  "final_position": -8,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 3.035663849689586,
+   "fv_beta": [
+    0.10040168550323252,
+    -1.2387026495134332,
+    -1.0050529896466591
+   ],
+   "k": 1.0195813511112848,
+   "sigma": 1.597207013764972
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.36313291139240506,
+    "edge": 1.1835443037974684
+   },
+   "0.5s": {
+    "adverse": -0.46598101265822783,
+    "edge": 1.0806962025316456
+   },
+   "10s": {
+    "adverse": -0.3852848101265823,
+    "edge": 1.1613924050632911
+   },
+   "1s": {
+    "adverse": -0.46360759493670883,
+    "edge": 1.0830696202531647
+   },
+   "30s": {
+    "adverse": -0.4129746835443038,
+    "edge": 1.1337025316455696
+   },
+   "5s": {
+    "adverse": -0.44936708860759494,
+    "edge": 1.0973101265822784
+   }
+  },
+  "max_abs_inventory": 8.0,
+  "max_drawdown": 13.85000000000582,
+  "max_worst_case_exposure": 11,
+  "mean_abs_inventory": 1.9993335554815062,
+  "messages": 12069,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 30.6,
+   "decision_us_p99": 1822.858,
+   "decision_us_p999": 3891.6924000001154,
+   "decisions": 14643,
+   "events": 79872,
+   "events_per_s": 22278.168053800106,
+   "wall_s": 3.585213999962434
+  },
+  "pnl": 754.6000000000058,
+  "pnl_vs_fundamental": 758.0514410014584,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 1345,
+   "reduce_only": 0
+  },
+  "scenario": "spoofing",
+  "seed": 1,
+  "sharpe_1h": 35.79295610658333,
+  "strategy": "full",
+  "volume": 632
+ },
+ {
+  "adversary_volume_share": 0.5458715596330275,
+  "attribution": {
+   "fees": -43.59999999999992,
+   "inventory": -548.0,
+   "residual": 3.1377567211166024e-11,
+   "spread_capture": 1211.0
+  },
+  "fills": 425,
+  "final_position": 2,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 4.028565510531996,
+   "fv_beta": [
+    -0.01289717885549344,
+    0.9300505370302508,
+    -1.2270558530666906
+   ],
+   "k": 1.105235507756865,
+   "sigma": 1.9153029241124024
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.49080182605257505,
+    "edge": 0.8979596418373332
+   },
+   "0.5s": {
+    "adverse": -0.5784873085679323,
+    "edge": 0.810274159321976
+   },
+   "10s": {
+    "adverse": -0.599197247706422,
+    "edge": 0.7895642201834863
+   },
+   "1s": {
+    "adverse": -0.599197247706422,
+    "edge": 0.7895642201834863
+   },
+   "30s": {
+    "adverse": -0.5980504587155964,
+    "edge": 0.7907110091743119
+   },
+   "5s": {
+    "adverse": -0.5923165137614679,
+    "edge": 0.7964449541284404
+   }
+  },
+  "max_abs_inventory": 9.0,
+  "max_drawdown": 85.69999999999709,
+  "max_worst_case_exposure": 12,
+  "mean_abs_inventory": 2.291569476841053,
+  "messages": 12465,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 31.1,
+   "decision_us_p99": 2199.479999999998,
+   "decision_us_p999": 4237.7631000000265,
+   "decisions": 14572,
+   "events": 80631,
+   "events_per_s": 20878.417648724346,
+   "wall_s": 3.861930600134656
+  },
+  "pnl": 706.5999999999985,
+  "pnl_vs_fundamental": 702.2449982107755,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 1047,
+   "reduce_only": 0
+  },
+  "scenario": "spoofing",
+  "seed": 2,
+  "sharpe_1h": 17.357825755321542,
+  "strategy": "full",
+  "volume": 872
+ },
+ {
+  "adversary_volume_share": 0.5789473684210527,
+  "attribution": {
+   "fees": -33.25000000000001,
+   "inventory": -364.5,
+   "residual": 0.0,
+   "spread_capture": 1014.5
+  },
+  "fills": 337,
+  "final_position": -1,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 3.480914037043921,
+   "fv_beta": [
+    -0.04458726235877771,
+    -0.33494475824045755,
+    -1.031339785817248
+   ],
+   "k": 1.040054642563262,
+   "sigma": 1.624312239841997
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.4539424303416489,
+    "edge": 1.0716214794327872
+   },
+   "0.5s": {
+    "adverse": -0.744017113740051,
+    "edge": 0.781546796034385
+   },
+   "10s": {
+    "adverse": -0.4380569942775272,
+    "edge": 1.0875069154969088
+   },
+   "1s": {
+    "adverse": -0.7864661654135339,
+    "edge": 0.7390977443609023
+   },
+   "30s": {
+    "adverse": -0.6396305330930964,
+    "edge": 0.8859333766813396
+   },
+   "5s": {
+    "adverse": -0.6547223681450162,
+    "edge": 0.87084154162942
+   }
+  },
+  "max_abs_inventory": 11.0,
+  "max_drawdown": 56.70000000000073,
+  "max_worst_case_exposure": 13,
+  "mean_abs_inventory": 2.353215594801733,
+  "messages": 13724,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 31.9,
+   "decision_us_p99": 2213.935,
+   "decision_us_p999": 4938.834000000107,
+   "decisions": 16266,
+   "events": 87741,
+   "events_per_s": 20216.17932020213,
+   "wall_s": 4.340137600200251
+  },
+  "pnl": 683.25,
+  "pnl_vs_fundamental": 683.2051147564707,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 2209,
+   "reduce_only": 0
+  },
+  "scenario": "spoofing",
+  "seed": 3,
+  "sharpe_1h": 22.525833454026262,
+  "strategy": "full",
+  "volume": 665
+ },
+ {
+  "adversary_volume_share": 0.4889466840052016,
+  "attribution": {
+   "fees": -38.4499999999999,
+   "inventory": -316.0,
+   "residual": -1.7280399333685637e-11,
+   "spread_capture": 1088.5
+  },
+  "fills": 389,
+  "final_position": -1,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 3.1823020727691005,
+   "fv_beta": [
+    0.023545338916784075,
+    -0.11270185856630245,
+    -0.9409536560383814
+   ],
+   "k": 1.0155448025194231,
+   "sigma": 1.5758846952316652
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.36866059817945385,
+    "edge": 1.046814044213264
+   },
+   "0.5s": {
+    "adverse": -0.39011703511053314,
+    "edge": 1.0253576072821846
+   },
+   "10s": {
+    "adverse": -0.4375812743823147,
+    "edge": 0.9778933680104032
+   },
+   "1s": {
+    "adverse": -0.4434330299089727,
+    "edge": 0.9720416124837451
+   },
+   "30s": {
+    "adverse": -0.3250975292587776,
+    "edge": 1.0903771131339401
+   },
+   "5s": {
+    "adverse": -0.3647594278283485,
+    "edge": 1.0507152145643692
+   }
+  },
+  "max_abs_inventory": 9.0,
+  "max_drawdown": 21.0,
+  "max_worst_case_exposure": 12,
+  "mean_abs_inventory": 2.311896034655115,
+  "messages": 11231,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 30.9,
+   "decision_us_p99": 2262.7669999999994,
+   "decision_us_p999": 4922.722200000547,
+   "decisions": 13838,
+   "events": 75431,
+   "events_per_s": 20149.05993136211,
+   "wall_s": 3.74364859983325
+  },
+  "pnl": 810.9500000000007,
+  "pnl_vs_fundamental": 809.7163381447481,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 1089,
+   "reduce_only": 0
+  },
+  "scenario": "spoofing",
+  "seed": 4,
+  "sharpe_1h": 41.13744027290504,
+  "strategy": "full",
+  "volume": 769
+ },
+ {
+  "adversary_volume_share": 0.5143570536828964,
+  "attribution": {
+   "fees": -40.049999999999955,
+   "inventory": -302.5,
+   "residual": 1.0231815394945443e-11,
+   "spread_capture": 1152.5
+  },
+  "fills": 401,
+  "final_position": -3,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 3.3715958023423416,
+   "fv_beta": [
+    0.019236661886346276,
+    -0.03402522574949143,
+    -1.0558293321786363
+   ],
+   "k": 1.0095467554791437,
+   "sigma": 1.6150080258930792
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.3439450686641698,
+    "edge": 1.0948813982521848
+   },
+   "0.5s": {
+    "adverse": -0.42384519350811484,
+    "edge": 1.0149812734082397
+   },
+   "10s": {
+    "adverse": -0.3052434456928839,
+    "edge": 1.1335830212234708
+   },
+   "1s": {
+    "adverse": -0.4712858926342072,
+    "edge": 0.9675405742821473
+   },
+   "30s": {
+    "adverse": -0.35830212234706615,
+    "edge": 1.0805243445692885
+   },
+   "5s": {
+    "adverse": -0.40074906367041196,
+    "edge": 1.0380774032459426
+   }
+  },
+  "max_abs_inventory": 16.0,
+  "max_drawdown": 68.89999999999418,
+  "max_worst_case_exposure": 18,
+  "mean_abs_inventory": 2.3652115961346216,
+  "messages": 12716,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 31.3,
+   "decision_us_p99": 2172.976,
+   "decision_us_p999": 5094.941600000136,
+   "decisions": 15217,
+   "events": 83243,
+   "events_per_s": 20341.710334726544,
+   "wall_s": 4.092232099967077
+  },
+  "pnl": 890.0499999999993,
+  "pnl_vs_fundamental": 891.8689005813903,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 1159,
+   "reduce_only": 0
+  },
+  "scenario": "spoofing",
+  "seed": 5,
+  "sharpe_1h": 33.61896251282214,
+  "strategy": "full",
+  "volume": 801
+ },
+ {
+  "adversary_volume_share": 0.6729857819905213,
+  "attribution": {
+   "fees": -52.74999999999975,
+   "inventory": -2271.0,
+   "residual": 5.1159076974727213e-11,
+   "spread_capture": 1390.0
+  },
+  "fills": 468,
+  "final_position": -1,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 4.140248299385316,
+   "fv_beta": [
+    0.08435998422631513,
+    1.2307466492891619,
+    -0.7198556687242492
+   ],
+   "k": 1.0208648664813564,
+   "sigma": 2.5715400696599056
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.9596067667549816,
+    "edge": 0.3579287782687151
+   },
+   "0.5s": {
+    "adverse": -1.8000953919005258,
+    "edge": -0.48255984687682907
+   },
+   "10s": {
+    "adverse": -2.0751910796846746,
+    "edge": -0.7576555346609781
+   },
+   "1s": {
+    "adverse": -2.343681431629956,
+    "edge": -1.0261458866062592
+   },
+   "30s": {
+    "adverse": -1.9625060318271768,
+    "edge": -0.64497048680348
+   },
+   "5s": {
+    "adverse": -2.216514090474184,
+    "edge": -0.898978545450487
+   }
+  },
+  "max_abs_inventory": 18.0,
+  "max_drawdown": 855.4499999999534,
+  "max_worst_case_exposure": 21,
+  "mean_abs_inventory": 2.8153948683772074,
+  "messages": 21823,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 31.0,
+   "decision_us_p99": 1888.8169999999998,
+   "decision_us_p999": 4593.10680000047,
+   "decisions": 22562,
+   "events": 134545,
+   "events_per_s": 24087.84334873083,
+   "wall_s": 5.585597600089386
+  },
+  "pnl": -828.25,
+  "pnl_vs_fundamental": -830.4925580861309,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 7159,
+   "reduce_only": 0
+  },
+  "scenario": "stress",
+  "seed": 0,
+  "sharpe_1h": -8.012642173714863,
+  "strategy": "as",
+  "volume": 1055
+ },
+ {
+  "adversary_volume_share": 0.6935376415722851,
+  "attribution": {
+   "fees": -75.04999999999973,
+   "inventory": -2433.0,
+   "residual": 3.524291969370097e-10,
+   "spread_capture": 1829.5
+  },
+  "fills": 650,
+  "final_position": -3,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 5.306950079768232,
+   "fv_beta": [
+    -0.35030938903388914,
+    -0.0779853875329877,
+    -0.6668335568290474
+   ],
+   "k": 1.0762335193598866,
+   "sigma": 2.682980419849095
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.6852602810134744,
+    "edge": 0.5335938162550132
+   },
+   "0.5s": {
+    "adverse": -1.693574385211271,
+    "edge": -0.47472028794278337
+   },
+   "10s": {
+    "adverse": -1.630246502331779,
+    "edge": -0.41139240506329117
+   },
+   "1s": {
+    "adverse": -1.8700866089273818,
+    "edge": -0.6512325116588941
+   },
+   "30s": {
+    "adverse": -1.519653564290473,
+    "edge": -0.30079946702198535
+   },
+   "5s": {
+    "adverse": -1.7648234510326448,
+    "edge": -0.5459693537641572
+   }
+  },
+  "max_abs_inventory": 16.0,
+  "max_drawdown": 601.9999999996508,
+  "max_worst_case_exposure": 19,
+  "mean_abs_inventory": 3.226924358547151,
+  "messages": 21440,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 29.9,
+   "decision_us_p99": 1834.5439999999974,
+   "decision_us_p999": 3830.0366000000686,
+   "decisions": 21844,
+   "events": 130366,
+   "events_per_s": 23803.8217148404,
+   "wall_s": 5.476683599874377
+  },
+  "pnl": -528.4500000000007,
+  "pnl_vs_fundamental": -526.9830543353419,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 5923,
+   "reduce_only": 0
+  },
+  "scenario": "stress",
+  "seed": 1,
+  "sharpe_1h": -6.990363012877144,
+  "strategy": "as",
+  "volume": 1501
+ },
+ {
+  "adversary_volume_share": 0.6477382098171318,
+  "attribution": {
+   "fees": -51.94999999999977,
+   "inventory": -1925.5,
+   "residual": 1.2823875294998288e-10,
+   "spread_capture": 1443.0
+  },
+  "fills": 458,
+  "final_position": -9,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 3.6108816676611184,
+   "fv_beta": [
+    -0.3152661837735308,
+    1.6835945732227655,
+    -0.5102348991353943
+   ],
+   "k": 0.9130010697127713,
+   "sigma": 2.737942810180437
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -1.0039369066967123,
+    "edge": 0.38489851197508756
+   },
+   "0.5s": {
+    "adverse": -1.7055358776906517,
+    "edge": -0.3167004590188519
+   },
+   "10s": {
+    "adverse": -2.1596491012385353,
+    "edge": -0.7708136825667355
+   },
+   "1s": {
+    "adverse": -1.9270213163393772,
+    "edge": -0.5381858976675775
+   },
+   "30s": {
+    "adverse": -1.7133793884636428,
+    "edge": -0.3245439697918429
+   },
+   "5s": {
+    "adverse": -1.8104101742428682,
+    "edge": -0.42157475557106827
+   }
+  },
+  "max_abs_inventory": 17.0,
+  "max_drawdown": 464.4999999998836,
+  "max_worst_case_exposure": 20,
+  "mean_abs_inventory": 2.401532822392536,
+  "messages": 20609,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 30.4,
+   "decision_us_p99": 2150.254999999992,
+   "decision_us_p999": 5692.113500000474,
+   "decisions": 21696,
+   "events": 129795,
+   "events_per_s": 22086.38214711451,
+   "wall_s": 5.8766981000080705
+  },
+  "pnl": -430.5500000000029,
+  "pnl_vs_fundamental": -427.4433130874677,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 6543,
+   "reduce_only": 0
+  },
+  "scenario": "stress",
+  "seed": 2,
+  "sharpe_1h": -4.366258405233075,
+  "strategy": "as",
+  "volume": 1039
+ },
+ {
+  "adversary_volume_share": 0.7733860342555995,
+  "attribution": {
+   "fees": -75.89999999999979,
+   "inventory": -4094.0,
+   "residual": 1.6370904631912708e-11,
+   "spread_capture": 2097.0
+  },
+  "fills": 646,
+  "final_position": -2,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 4.678440844442612,
+   "fv_beta": [
+    0.21450033149664702,
+    2.399320603142052,
+    -0.9580175423574377
+   ],
+   "k": 0.8523836094135218,
+   "sigma": 2.977114732933907
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -1.4228396832075363,
+    "edge": -0.04141675830635045
+   },
+   "0.5s": {
+    "adverse": -2.53095469530885,
+    "edge": -1.1495317704076644
+   },
+   "10s": {
+    "adverse": -2.7838452291044895,
+    "edge": -1.402422304203304
+   },
+   "1s": {
+    "adverse": -2.8515028131423126,
+    "edge": -1.4700798882411268
+   },
+   "30s": {
+    "adverse": -2.6408802168599923,
+    "edge": -1.2594572919588065
+   },
+   "5s": {
+    "adverse": -2.7541236537531337,
+    "edge": -1.372700728851948
+   }
+  },
+  "max_abs_inventory": 29.0,
+  "max_drawdown": 1987.1499999999796,
+  "max_worst_case_exposure": 32,
+  "mean_abs_inventory": 3.3012329223592136,
+  "messages": 24195,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 32.7,
+   "decision_us_p99": 2223.2300000000005,
+   "decision_us_p999": 6366.7262000009405,
+   "decisions": 23767,
+   "events": 145077,
+   "events_per_s": 21283.057178746283,
+   "wall_s": 6.816548899980262
+  },
+  "pnl": -1921.0999999999985,
+  "pnl_vs_fundamental": -1925.217258759807,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 8415,
+   "reduce_only": 0
+  },
+  "scenario": "stress",
+  "seed": 3,
+  "sharpe_1h": -11.91833817240881,
+  "strategy": "as",
+  "volume": 1518
+ },
+ {
+  "adversary_volume_share": 0.7056213017751479,
+  "attribution": {
+   "fees": -67.59999999999954,
+   "inventory": -2962.5,
+   "residual": -2.0099832909181714e-10,
+   "spread_capture": 1815.5
+  },
+  "fills": 577,
+  "final_position": 0,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 4.631603825248638,
+   "fv_beta": [
+    -0.20236894720747553,
+    0.39494231289857845,
+    -0.6363158355039578
+   ],
+   "k": 0.9409380695854274,
+   "sigma": 2.246960426064888
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -1.0771488476498112,
+    "edge": 0.26567659613717093
+   },
+   "0.5s": {
+    "adverse": -2.1653676776189346,
+    "edge": -0.8225422338319521
+   },
+   "10s": {
+    "adverse": -2.4155180006880297,
+    "edge": -1.0726925569010477
+   },
+   "1s": {
+    "adverse": -2.658925252886048,
+    "edge": -1.3160998090990659
+   },
+   "30s": {
+    "adverse": -2.2979056777336133,
+    "edge": -0.955080233946631
+   },
+   "5s": {
+    "adverse": -1.8898159802583527,
+    "edge": -0.5469905364713705
+   }
+  },
+  "max_abs_inventory": 21.0,
+  "max_drawdown": 1248.400000000198,
+  "max_worst_case_exposure": 24,
+  "mean_abs_inventory": 3.314895034988337,
+  "messages": 22432,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 31.3,
+   "decision_us_p99": 2230.4759999999997,
+   "decision_us_p999": 6254.3502000002645,
+   "decisions": 22755,
+   "events": 137223,
+   "events_per_s": 20790.61706409479,
+   "wall_s": 6.600237000035122
+  },
+  "pnl": -1079.4,
+  "pnl_vs_fundamental": -1079.4,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 6883,
+   "reduce_only": 0
+  },
+  "scenario": "stress",
+  "seed": 4,
+  "sharpe_1h": -8.565052095795382,
+  "strategy": "as",
+  "volume": 1352
+ },
+ {
+  "adversary_volume_share": 0.7207142857142858,
+  "attribution": {
+   "fees": -67.39999999999975,
+   "inventory": -3929.5,
+   "residual": -9.094947017729282e-11,
+   "spread_capture": 1790.5
+  },
+  "fills": 593,
+  "final_position": 0,
+  "invariant_violations": 0,
+  "kill_switch": "drawdown 2053 > 2000",
+  "learned": {
+   "A": 3.913890401440168,
+   "fv_beta": [
+    -1.246720515226552,
+    3.938822116835878,
+    -0.5972896266221666
+   ],
+   "k": 0.8367153885415799,
+   "sigma": 2.969976379454141
+  },
+  "maker_share": 0.9907142857142858,
+  "markouts": {
+   "0.1s": {
+    "adverse": -1.4671210144228826,
+    "edge": -0.18819244299431115
+   },
+   "0.5s": {
+    "adverse": -2.237089503771315,
+    "edge": -0.9581609323427438
+   },
+   "10s": {
+    "adverse": -3.013652260545232,
+    "edge": -1.7347236891166604
+   },
+   "1s": {
+    "adverse": -2.5182142857142855,
+    "edge": -1.2392857142857143
+   },
+   "30s": {
+    "adverse": -2.7901722355405036,
+    "edge": -1.5112436641119322
+   },
+   "5s": {
+    "adverse": -2.675196772237566,
+    "edge": -1.3962682008089944
+   }
+  },
+  "max_abs_inventory": 23.0,
+  "max_drawdown": 2097.1000000000986,
+  "max_worst_case_exposure": 26,
+  "mean_abs_inventory": 3.177607464178607,
+  "messages": 21434,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 31.4,
+   "decision_us_p99": 2282.904000000002,
+   "decision_us_p999": 6612.614400001051,
+   "decisions": 22267,
+   "events": 134625,
+   "events_per_s": 20815.65033830506,
+   "wall_s": 6.467489500064403
+  },
+  "pnl": -2071.6,
+  "pnl_vs_fundamental": -2071.6,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 7112,
+   "reduce_only": 0
+  },
+  "scenario": "stress",
+  "seed": 5,
+  "sharpe_1h": -8.3469827913016,
+  "strategy": "as",
+  "volume": 1400
+ },
+ {
+  "adversary_volume_share": 0.8009793634137811,
+  "attribution": {
+   "fees": -142.9500000000009,
+   "inventory": -5025.5,
+   "residual": -4.729372449219227e-11,
+   "spread_capture": 3199.0
+  },
+  "fills": 1160,
+  "final_position": -39,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 3.515514881340755,
+   "fv_beta": [
+    0.2193762696724879,
+    1.232009020435079,
+    -0.6232852298265905
+   ],
+   "k": 0.4051874926294162,
+   "sigma": 2.126499071976336
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.5686758950062226,
+    "edge": 0.5502468052386182
+   },
+   "0.5s": {
+    "adverse": -1.790879434818099,
+    "edge": -0.6719567345732582
+   },
+   "10s": {
+    "adverse": -1.6037272935281122,
+    "edge": -0.4848045932832714
+   },
+   "1s": {
+    "adverse": -2.3826932947349593,
+    "edge": -1.2637705944901183
+   },
+   "30s": {
+    "adverse": -1.6974578485746057,
+    "edge": -0.5785351483297649
+   },
+   "5s": {
+    "adverse": -1.632591028595996,
+    "edge": -0.5136683283511551
+   }
+  },
+  "max_abs_inventory": 40.0,
+  "max_drawdown": 1960.3000000000502,
+  "max_worst_case_exposure": 40,
+  "mean_abs_inventory": 24.82805731422859,
+  "messages": 20388,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 36.5,
+   "decision_us_p99": 2087.7199999999966,
+   "decision_us_p999": 4782.02600000026,
+   "decisions": 21896,
+   "events": 137874,
+   "events_per_s": 23540.522680850583,
+   "wall_s": 5.856879299972206
+  },
+  "pnl": -1683.5499999999884,
+  "pnl_vs_fundamental": -1712.5097653591074,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 4192,
+   "rate": 4105,
+   "reduce_only": 0
+  },
+  "scenario": "stress",
+  "seed": 0,
+  "sharpe_1h": -4.718972916878355,
+  "strategy": "fixed",
+  "volume": 2859
+ },
+ {
+  "adversary_volume_share": 0.8269285510959294,
+  "attribution": {
+   "fees": -175.6500000000029,
+   "inventory": -5047.0,
+   "residual": 3.1104718800634146e-10,
+   "spread_capture": 3990.0
+  },
+  "fills": 1396,
+  "final_position": -33,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 4.685347266971117,
+   "fv_beta": [
+    -0.38667628389123054,
+    -0.11074445190277371,
+    -0.5952626555986809
+   ],
+   "k": 0.48057225574501444,
+   "sigma": 2.474248471853105
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.5844085658598569,
+    "edge": 0.5513728175731063
+   },
+   "0.5s": {
+    "adverse": -1.8881493711484194,
+    "edge": -0.7523679877154561
+   },
+   "10s": {
+    "adverse": -1.0235963596781141,
+    "edge": 0.11218502375484911
+   },
+   "1s": {
+    "adverse": -2.1622544833475663,
+    "edge": -1.026473099914603
+   },
+   "30s": {
+    "adverse": -1.5614954902261793,
+    "edge": -0.4257141067932159
+   },
+   "5s": {
+    "adverse": -1.3822982500351493,
+    "edge": -0.24651686660218597
+   }
+  },
+  "max_abs_inventory": 40.0,
+  "max_drawdown": 1840.0499999997264,
+  "max_worst_case_exposure": 40,
+  "mean_abs_inventory": 26.607130956347884,
+  "messages": 21096,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 37.4,
+   "decision_us_p99": 1946.2799999999988,
+   "decision_us_p999": 4385.176000000134,
+   "decisions": 23221,
+   "events": 143987,
+   "events_per_s": 24027.0498255684,
+   "wall_s": 5.992704099975526
+  },
+  "pnl": -881.3499999999767,
+  "pnl_vs_fundamental": -914.7135976887075,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 3737,
+   "rate": 4841,
+   "reduce_only": 0
+  },
+  "scenario": "stress",
+  "seed": 1,
+  "sharpe_1h": -2.9437696139607765,
+  "strategy": "fixed",
+  "volume": 3513
+ },
+ {
+  "adversary_volume_share": 0.7704545454545455,
+  "attribution": {
+   "fees": -14.599999999999987,
+   "inventory": -2420.0,
+   "residual": 2.8967406251467764e-10,
+   "spread_capture": 399.0
+  },
+  "fills": 172,
+  "final_position": 0,
+  "invariant_violations": 0,
+  "kill_switch": "drawdown 2008 > 2000",
+  "learned": {
+   "A": 3.6181491095278826,
+   "fv_beta": [
+    0.21616314502320494,
+    0.25956340709637865,
+    -1.326529960479266
+   ],
+   "k": 0.5149722261543813,
+   "sigma": 1.996530479286114
+  },
+  "maker_share": 0.9159090909090909,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.7273503108654453,
+    "edge": 0.17946787095273645
+   },
+   "0.5s": {
+    "adverse": -1.571590909090909,
+    "edge": -0.6647727272727273
+   },
+   "10s": {
+    "adverse": -5.8511326765124725,
+    "edge": -4.944314494694291
+   },
+   "1s": {
+    "adverse": -1.924613174493718,
+    "edge": -1.0177949926755363
+   },
+   "30s": {
+    "adverse": -3.815680752177617,
+    "edge": -2.9088625703594353
+   },
+   "5s": {
+    "adverse": -2.5550544325248006,
+    "edge": -1.6482362507066186
+   }
+  },
+  "max_abs_inventory": 40.0,
+  "max_drawdown": 2038.4999999997235,
+  "max_worst_case_exposure": 40,
+  "mean_abs_inventory": 3.607797400866378,
+  "messages": 11579,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 49.4,
+   "decision_us_p99": 1937.6179999999972,
+   "decision_us_p999": 5840.296400000001,
+   "decisions": 9760,
+   "events": 92438,
+   "events_per_s": 29469.962145042282,
+   "wall_s": 3.136685400037095
+  },
+  "pnl": -2006.4,
+  "pnl_vs_fundamental": -2006.4,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 1025,
+   "rate": 653,
+   "reduce_only": 0
+  },
+  "scenario": "stress",
+  "seed": 2,
+  "sharpe_1h": -7.672173926047382,
+  "strategy": "fixed",
+  "volume": 440
+ },
+ {
+  "adversary_volume_share": 0.7875297855440826,
+  "attribution": {
+   "fees": -117.90000000000101,
+   "inventory": -4449.5,
+   "residual": 1.0959411156363785e-10,
+   "spread_capture": 2801.5
+  },
+  "fills": 1022,
+  "final_position": 0,
+  "invariant_violations": 0,
+  "kill_switch": "drawdown 2491 > 2000",
+  "learned": {
+   "A": 3.5504794457170408,
+   "fv_beta": [
+    0.4990679264517877,
+    2.1944681269937596,
+    -1.3630217021916053
+   ],
+   "k": 0.32317051913205697,
+   "sigma": 2.8193429519357696
+  },
+  "maker_share": 0.9841143764892772,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.8465195337667223,
+    "edge": 0.26606982286552555
+   },
+   "0.5s": {
+    "adverse": -2.340649117488629,
+    "edge": -1.2280597608563812
+   },
+   "10s": {
+    "adverse": -2.30021080354775,
+    "edge": -1.1876214469155022
+   },
+   "1s": {
+    "adverse": -2.5072705324846307,
+    "edge": -1.394681175852383
+   },
+   "30s": {
+    "adverse": -0.5731556815017795,
+    "edge": 0.5394336751304684
+   },
+   "5s": {
+    "adverse": -3.499936664850869,
+    "edge": -2.387347308218621
+   }
+  },
+  "max_abs_inventory": 40.0,
+  "max_drawdown": 2588.59999999954,
+  "max_worst_case_exposure": 40,
+  "mean_abs_inventory": 23.75974675108297,
+  "messages": 21326,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 39.2,
+   "decision_us_p99": 1679.95,
+   "decision_us_p999": 3104.780000000266,
+   "decisions": 20976,
+   "events": 142186,
+   "events_per_s": 27182.365770264627,
+   "wall_s": 5.230817700037733
+  },
+  "pnl": -1530.1,
+  "pnl_vs_fundamental": -1530.1,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 4243,
+   "rate": 4355,
+   "reduce_only": 0
+  },
+  "scenario": "stress",
+  "seed": 3,
+  "sharpe_1h": -2.2985291824100065,
+  "strategy": "fixed",
+  "volume": 2518
+ },
+ {
+  "adversary_volume_share": 0.8220946915351507,
+  "attribution": {
+   "fees": -61.699999999999676,
+   "inventory": -3338.0,
+   "residual": 2.2305357560981065e-10,
+   "spread_capture": 1419.0
+  },
+  "fills": 545,
+  "final_position": 0,
+  "invariant_violations": 0,
+  "kill_switch": "drawdown 2005 > 2000",
+  "learned": {
+   "A": 3.6051384979426544,
+   "fv_beta": [
+    0.12679652013304574,
+    0.6372795804597977,
+    -0.8798945573152919
+   ],
+   "k": 0.1867614634140336,
+   "sigma": 1.4965589923711258
+  },
+  "maker_share": 0.9713055954088953,
+  "markouts": {
+   "0.1s": {
+    "adverse": -1.0170917536783146,
+    "edge": 0.0008422491911257476
+   },
+   "0.5s": {
+    "adverse": -2.233401169684958,
+    "edge": -1.2154671668155175
+   },
+   "10s": {
+    "adverse": -2.1887356660412274,
+    "edge": -1.1708016631717868
+   },
+   "1s": {
+    "adverse": -3.0951843864268436,
+    "edge": -2.0772503835574034
+   },
+   "30s": {
+    "adverse": -2.7479615510714424,
+    "edge": -1.7300275482020018
+   },
+   "5s": {
+    "adverse": -1.6437429771328596,
+    "edge": -0.6258089742634191
+   }
+  },
+  "max_abs_inventory": 40.0,
+  "max_drawdown": 2129.8999999998996,
+  "max_worst_case_exposure": 40,
+  "mean_abs_inventory": 11.264911696101299,
+  "messages": 16004,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 47.0,
+   "decision_us_p99": 1748.5949999999928,
+   "decision_us_p999": 5352.144500002432,
+   "decisions": 14636,
+   "events": 114595,
+   "events_per_s": 28589.04463884984,
+   "wall_s": 4.008353600045666
+  },
+  "pnl": -1857.3,
+  "pnl_vs_fundamental": -1857.3,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 2928,
+   "rate": 2436,
+   "reduce_only": 0
+  },
+  "scenario": "stress",
+  "seed": 4,
+  "sharpe_1h": -5.9885150754232,
+  "strategy": "fixed",
+  "volume": 1394
+ },
+ {
+  "adversary_volume_share": 0.7657342657342657,
+  "attribution": {
+   "fees": -77.79999999999957,
+   "inventory": -4173.0,
+   "residual": -2.4374458007514477e-10,
+   "spread_capture": 1870.0
+  },
+  "fills": 716,
+  "final_position": 0,
+  "invariant_violations": 0,
+  "kill_switch": "drawdown 2121 > 2000",
+  "learned": {
+   "A": 3.5124513337846386,
+   "fv_beta": [
+    -0.07895441537724866,
+    1.5227989650600355,
+    -0.7508155889109263
+   ],
+   "k": 0.5157049018635502,
+   "sigma": 3.0200460642265017
+  },
+  "maker_share": 0.9766899766899767,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.8649790570436554,
+    "edge": 0.22476453269993435
+   },
+   "0.5s": {
+    "adverse": -1.7753909179325913,
+    "edge": -0.6856473281890015
+   },
+   "10s": {
+    "adverse": -1.627601618569843,
+    "edge": -0.5378580288262533
+   },
+   "1s": {
+    "adverse": -2.096470897046655,
+    "edge": -1.0067273073030654
+   },
+   "30s": {
+    "adverse": -1.3488904640345496,
+    "edge": -0.2591468742909598
+   },
+   "5s": {
+    "adverse": -1.2576790554180948,
+    "edge": -0.167935465674505
+   }
+  },
+  "max_abs_inventory": 40.0,
+  "max_drawdown": 2267.450000000128,
+  "max_worst_case_exposure": 40,
+  "mean_abs_inventory": 16.753082305898033,
+  "messages": 17319,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 35.8,
+   "decision_us_p99": 1738.7800000000025,
+   "decision_us_p999": 3910.2120000000787,
+   "decisions": 17233,
+   "events": 121636,
+   "events_per_s": 27394.012269252926,
+   "wall_s": 4.44024040014483
+  },
+  "pnl": -2225.2,
+  "pnl_vs_fundamental": -2225.2,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 2057,
+   "rate": 2841,
+   "reduce_only": 0
+  },
+  "scenario": "stress",
+  "seed": 5,
+  "sharpe_1h": -4.089289679510518,
+  "strategy": "fixed",
+  "volume": 1716
+ },
+ {
+  "adversary_volume_share": 0.7407407407407407,
+  "attribution": {
+   "fees": -2.7,
+   "inventory": -320.0,
+   "residual": -3.200284481863491e-11,
+   "spread_capture": 131.0
+  },
+  "fills": 38,
+  "final_position": -4,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 1.2000806849235888,
+   "fv_beta": [
+    0.25456273252770506,
+    0.24709524070424166,
+    -1.1008875995954444
+   ],
+   "k": 0.6520925565466047,
+   "sigma": 1.8591533350386993
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -2.96496810740798,
+    "edge": -0.5390421814820541
+   },
+   "0.5s": {
+    "adverse": -4.203703703703703,
+    "edge": -1.7777777777777777
+   },
+   "10s": {
+    "adverse": -7.231481481481482,
+    "edge": -4.805555555555555
+   },
+   "1s": {
+    "adverse": -4.416666666666667,
+    "edge": -1.9907407407407407
+   },
+   "30s": {
+    "adverse": -4.398148148148148,
+    "edge": -1.9722222222222223
+   },
+   "5s": {
+    "adverse": -5.111111111111111,
+    "edge": -2.685185185185185
+   }
+  },
+  "max_abs_inventory": 6.0,
+  "max_drawdown": 284.100000000024,
+  "max_worst_case_exposure": 7,
+  "mean_abs_inventory": 1.8690436521159612,
+  "messages": 16745,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 31.45,
+   "decision_us_p99": 2202.125,
+   "decision_us_p999": 5888.402000000187,
+   "decisions": 15268,
+   "events": 107475,
+   "events_per_s": 21896.530696728016,
+   "wall_s": 4.908311800099909
+  },
+  "pnl": -186.3000000000029,
+  "pnl_vs_fundamental": -201.27023234452645,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 448,
+   "reduce_only": 0
+  },
+  "scenario": "stress",
+  "seed": 0,
+  "sharpe_1h": -4.543129341522345,
+  "strategy": "full",
+  "volume": 54
+ },
+ {
+  "adversary_volume_share": 0.6236559139784946,
+  "attribution": {
+   "fees": -9.299999999999985,
+   "inventory": -148.5,
+   "residual": -2.1537971406360157e-10,
+   "spread_capture": 328.5
+  },
+  "fills": 132,
+  "final_position": -12,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 11.812497427126019,
+   "fv_beta": [
+    -0.5460728485221684,
+    0.6590100465698872,
+    0.028167100122297242
+   ],
+   "k": 1.702438782939872,
+   "sigma": 2.0388109949090403
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -1.1240647644992487,
+    "edge": 0.6420642677588158
+   },
+   "0.5s": {
+    "adverse": -2.10752688172043,
+    "edge": -0.34139784946236557
+   },
+   "10s": {
+    "adverse": -1.6209677419354838,
+    "edge": 0.14516129032258066
+   },
+   "1s": {
+    "adverse": -2.2882521389690798,
+    "edge": -0.522123106711015
+   },
+   "30s": {
+    "adverse": -1.7123655913978495,
+    "edge": 0.053763440860215055
+   },
+   "5s": {
+    "adverse": -2.2488603392388717,
+    "edge": -0.48273130698080713
+   }
+  },
+  "max_abs_inventory": 31.0,
+  "max_drawdown": 278.20000000009895,
+  "max_worst_case_exposure": 33,
+  "mean_abs_inventory": 6.643785404865045,
+  "messages": 17080,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 32.0,
+   "decision_us_p99": 2423.881999999992,
+   "decision_us_p999": 6420.568200000152,
+   "decisions": 16147,
+   "events": 111080,
+   "events_per_s": 21802.986891880595,
+   "wall_s": 5.094714799895883
+  },
+  "pnl": 189.3000000000029,
+  "pnl_vs_fundamental": 195.16778265863832,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 1325,
+   "reduce_only": 0
+  },
+  "scenario": "stress",
+  "seed": 1,
+  "sharpe_1h": 3.898475186229894,
+  "strategy": "full",
+  "volume": 186
+ },
+ {
+  "adversary_volume_share": 0.5278688524590164,
+  "attribution": {
+   "fees": -15.250000000000005,
+   "inventory": -434.0,
+   "residual": -1.127773430198431e-10,
+   "spread_capture": 538.5
+  },
+  "fills": 180,
+  "final_position": 1,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 3.056335833550066,
+   "fv_beta": [
+    0.14587793191280443,
+    1.2495214348076382,
+    -1.1693603116730638
+   ],
+   "k": 0.9868488092355658,
+   "sigma": 2.13835538845994
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -1.0986229832812495,
+    "edge": 0.6669507872105538
+   },
+   "0.5s": {
+    "adverse": -1.6114754098360655,
+    "edge": 0.1540983606557377
+   },
+   "10s": {
+    "adverse": -0.8858382890044595,
+    "edge": 0.8797354814873438
+   },
+   "1s": {
+    "adverse": -1.6359767176189768,
+    "edge": 0.12959705287282647
+   },
+   "30s": {
+    "adverse": -1.3698054167858364,
+    "edge": 0.3957683537059669
+   },
+   "5s": {
+    "adverse": -1.080327868852459,
+    "edge": 0.6852459016393443
+   }
+  },
+  "max_abs_inventory": 8.0,
+  "max_drawdown": 172.35000000004948,
+  "max_worst_case_exposure": 9,
+  "mean_abs_inventory": 2.106297900699767,
+  "messages": 17280,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 31.7,
+   "decision_us_p99": 2132.023999999996,
+   "decision_us_p999": 5022.993600000113,
+   "decisions": 16805,
+   "events": 113068,
+   "events_per_s": 24397.137093047866,
+   "wall_s": 4.6344781999941915
+  },
+  "pnl": 119.75,
+  "pnl_vs_fundamental": 116.40481256527346,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 1578,
+   "reduce_only": 0
+  },
+  "scenario": "stress",
+  "seed": 2,
+  "sharpe_1h": 2.610333279383389,
+  "strategy": "full",
+  "volume": 305
+ },
+ {
+  "adversary_volume_share": 0.6446700507614214,
+  "attribution": {
+   "fees": -9.850000000000001,
+   "inventory": -537.5,
+   "residual": -8.878942026058212e-11,
+   "spread_capture": 333.5
+  },
+  "fills": 117,
+  "final_position": 1,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 2.009843489345548,
+   "fv_beta": [
+    1.037338509578155,
+    1.4955320831509522,
+    -1.6075668026625238
+   ],
+   "k": 0.8082753581677335,
+   "sigma": 2.7758957720130337
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -1.9970877613871976,
+    "edge": -0.3041943603719691
+   },
+   "0.5s": {
+    "adverse": -2.411096125407741,
+    "edge": -0.7182027243925126
+   },
+   "10s": {
+    "adverse": -1.3154849657256988,
+    "edge": 0.3774084352895295
+   },
+   "1s": {
+    "adverse": -2.5759885253786714,
+    "edge": -0.8830951243634431
+   },
+   "30s": {
+    "adverse": -2.424468443829037,
+    "edge": -0.7315750428138086
+   },
+   "5s": {
+    "adverse": -1.728647200666075,
+    "edge": -0.03575379965084648
+   }
+  },
+  "max_abs_inventory": 8.0,
+  "max_drawdown": 334.7500000000291,
+  "max_worst_case_exposure": 11,
+  "mean_abs_inventory": 1.9536821059646785,
+  "messages": 20592,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 31.5,
+   "decision_us_p99": 1339.2409999999993,
+   "decision_us_p999": 3478.9396000001725,
+   "decisions": 18510,
+   "events": 125435,
+   "events_per_s": 29637.963189199854,
+   "wall_s": 4.232240899931639
+  },
+  "pnl": -194.14999999999964,
+  "pnl_vs_fundamental": -192.0913706200954,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 1979,
+   "reduce_only": 0
+  },
+  "scenario": "stress",
+  "seed": 3,
+  "sharpe_1h": -3.350101638007467,
+  "strategy": "full",
+  "volume": 197
+ },
+ {
+  "adversary_volume_share": 0.8,
+  "attribution": {
+   "fees": -2.7499999999999982,
+   "inventory": -430.5,
+   "residual": -1.0913936421275139e-11,
+   "spread_capture": 87.0
+  },
+  "fills": 44,
+  "final_position": -3,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 1.4105610161214972,
+   "fv_beta": [
+    -0.07339625926481867,
+    0.725230544109774,
+    -0.9609853412163624
+   ],
+   "k": 0.4303571762777378,
+   "sigma": 1.465095265976635
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -2.205949984202479,
+    "edge": -0.6241318023842971
+   },
+   "0.5s": {
+    "adverse": -6.878335357314262,
+    "edge": -5.29651717549608
+   },
+   "10s": {
+    "adverse": -6.474475992562657,
+    "edge": -4.892657810744475
+   },
+   "1s": {
+    "adverse": -6.863636363636363,
+    "edge": -5.281818181818182
+   },
+   "30s": {
+    "adverse": -5.7272727272727275,
+    "edge": -4.1454545454545455
+   },
+   "5s": {
+    "adverse": -4.341465744695167,
+    "edge": -2.759647562876985
+   }
+  },
+  "max_abs_inventory": 9.0,
+  "max_drawdown": 354.40000000000146,
+  "max_worst_case_exposure": 10,
+  "mean_abs_inventory": 2.6044651782739088,
+  "messages": 17748,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 30.9,
+   "decision_us_p99": 1431.220000000003,
+   "decision_us_p999": 3734.911000000043,
+   "decisions": 15991,
+   "events": 113439,
+   "events_per_s": 30258.206615693292,
+   "wall_s": 3.7490325001999736
+  },
+  "pnl": -340.75,
+  "pnl_vs_fundamental": -337.6672157067551,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 739,
+   "reduce_only": 0
+  },
+  "scenario": "stress",
+  "seed": 4,
+  "sharpe_1h": -4.797086058997255,
+  "strategy": "full",
+  "volume": 55
+ },
+ {
+  "adversary_volume_share": 0.7154471544715447,
+  "attribution": {
+   "fees": -6.149999999999993,
+   "inventory": -136.5,
+   "residual": -9.43600753089413e-12,
+   "spread_capture": 274.5
+  },
+  "fills": 76,
+  "final_position": -3,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 2.0300795820149946,
+   "fv_beta": [
+    -0.4525190651391886,
+    1.768568046078217,
+    -0.6563881308999941
+   ],
+   "k": 0.6719825271009086,
+   "sigma": 2.856208976160434
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -3.0394440484408887,
+    "edge": -0.8077367313677181
+   },
+   "0.5s": {
+    "adverse": -4.647406288169198,
+    "edge": -2.4156989710960275
+   },
+   "10s": {
+    "adverse": -4.5966409368835395,
+    "edge": -2.3649336198103685
+   },
+   "1s": {
+    "adverse": -4.587661900151485,
+    "edge": -2.3559545830783137
+   },
+   "30s": {
+    "adverse": -4.866206783073544,
+    "edge": -2.6344994660003733
+   },
+   "5s": {
+    "adverse": -5.482005511543143,
+    "edge": -3.2502981944699725
+   }
+  },
+  "max_abs_inventory": 11.0,
+  "max_drawdown": 480.4500000000262,
+  "max_worst_case_exposure": 13,
+  "mean_abs_inventory": 6.3102299233588806,
+  "messages": 17379,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 30.9,
+   "decision_us_p99": 1455.1460000000006,
+   "decision_us_p999": 3886.6853000000183,
+   "decisions": 16158,
+   "events": 113440,
+   "events_per_s": 30818.70219336269,
+   "wall_s": 3.680881799897179
+  },
+  "pnl": 144.15000000000146,
+  "pnl_vs_fundamental": 141.86153715496766,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 884,
+   "reduce_only": 0
+  },
+  "scenario": "stress",
+  "seed": 5,
+  "sharpe_1h": 1.088004903874827,
+  "strategy": "full",
+  "volume": 123
+ },
+ {
+  "adversary_volume_share": 0.22467771639042358,
+  "attribution": {
+   "fees": -27.15000000000006,
+   "inventory": -268.5,
+   "residual": -6.048139766789973e-11,
+   "spread_capture": 700.5
+  },
+  "fills": 285,
+  "final_position": -1,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 2.4613878917168686,
+   "fv_beta": [
+    -0.06137892755518056,
+    0.5277299222083226,
+    -0.08856285237503016
+   ],
+   "k": 1.0876550330074115,
+   "sigma": 1.7944542214822805
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.4134438305709024,
+    "edge": 0.8766114180478821
+   },
+   "0.5s": {
+    "adverse": -0.570902394106814,
+    "edge": 0.7191528545119705
+   },
+   "10s": {
+    "adverse": -0.509208103130755,
+    "edge": 0.7808471454880295
+   },
+   "1s": {
+    "adverse": -0.6427255985267035,
+    "edge": 0.647329650092081
+   },
+   "30s": {
+    "adverse": -0.5082872928176796,
+    "edge": 0.7817679558011049
+   },
+   "5s": {
+    "adverse": -0.5755064456721916,
+    "edge": 0.714548802946593
+   }
+  },
+  "max_abs_inventory": 8.0,
+  "max_drawdown": 20.30000000000291,
+  "max_worst_case_exposure": 11,
+  "mean_abs_inventory": 1.5444851716094634,
+  "messages": 12628,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 26.2,
+   "decision_us_p99": 1695.643999999987,
+   "decision_us_p999": 3977.253200000388,
+   "decisions": 14972,
+   "events": 75263,
+   "events_per_s": 23458.16626018617,
+   "wall_s": 3.208392299944535
+  },
+  "pnl": 459.14999999999964,
+  "pnl_vs_fundamental": 459.63813178979944,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 2230,
+   "reduce_only": 0
+  },
+  "scenario": "toxic",
+  "seed": 0,
+  "sharpe_1h": 24.23045961840945,
+  "strategy": "as",
+  "volume": 543
+ },
+ {
+  "adversary_volume_share": 0.21207177814029363,
+  "attribution": {
+   "fees": -30.65000000000005,
+   "inventory": -362.0,
+   "residual": 3.0468072509393096e-11,
+   "spread_capture": 805.5
+  },
+  "fills": 322,
+  "final_position": -1,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 3.0307990226049997,
+   "fv_beta": [
+    -0.08692306834555606,
+    -0.2964994600848926,
+    -0.4734857538278772
+   ],
+   "k": 1.1582423927242385,
+   "sigma": 2.03282000176081
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.4967373572593801,
+    "edge": 0.8172920065252854
+   },
+   "0.5s": {
+    "adverse": -0.6256117455138662,
+    "edge": 0.6884176182707994
+   },
+   "10s": {
+    "adverse": -0.7373572593800979,
+    "edge": 0.5766721044045677
+   },
+   "1s": {
+    "adverse": -0.6207177814029364,
+    "edge": 0.6933115823817292
+   },
+   "30s": {
+    "adverse": -0.48858075040783033,
+    "edge": 0.8254486133768353
+   },
+   "5s": {
+    "adverse": -0.6557911908646004,
+    "edge": 0.6582381729200653
+   }
+  },
+  "max_abs_inventory": 13.0,
+  "max_drawdown": 21.34999999999127,
+  "max_worst_case_exposure": 16,
+  "mean_abs_inventory": 2.323558813728757,
+  "messages": 12726,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 26.1,
+   "decision_us_p99": 1672.0849999999996,
+   "decision_us_p999": 3862.875400000065,
+   "decisions": 15204,
+   "events": 75228,
+   "events_per_s": 23173.788100822057,
+   "wall_s": 3.2462538999971002
+  },
+  "pnl": 474.14999999999964,
+  "pnl_vs_fundamental": 476.3259561740615,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 1971,
+   "reduce_only": 0
+  },
+  "scenario": "toxic",
+  "seed": 1,
+  "sharpe_1h": 26.2241441106296,
+  "strategy": "as",
+  "volume": 613
+ },
+ {
+  "adversary_volume_share": 0.218475073313783,
+  "attribution": {
+   "fees": -34.100000000000044,
+   "inventory": -575.5,
+   "residual": -1.1789325071731582e-10,
+   "spread_capture": 954.5
+  },
+  "fills": 364,
+  "final_position": 4,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 2.031514770818107,
+   "fv_beta": [
+    -0.07444632539915844,
+    0.7604126852834773,
+    -0.2564226706777513
+   ],
+   "k": 0.77317370198569,
+   "sigma": 2.134296130443148
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.7070708748908594,
+    "edge": 0.6924892424111934
+   },
+   "0.5s": {
+    "adverse": -0.841642228739003,
+    "edge": 0.5579178885630498
+   },
+   "10s": {
+    "adverse": -0.9366692662989992,
+    "edge": 0.4628908510030536
+   },
+   "1s": {
+    "adverse": -0.9831201285653173,
+    "edge": 0.41643998873673554
+   },
+   "30s": {
+    "adverse": -0.7977070629844002,
+    "edge": 0.6018530543176526
+   },
+   "5s": {
+    "adverse": -0.7390029325513197,
+    "edge": 0.6605571847507331
+   }
+  },
+  "max_abs_inventory": 25.0,
+  "max_drawdown": 192.3500000000313,
+  "max_worst_case_exposure": 28,
+  "mean_abs_inventory": 1.9016994335221593,
+  "messages": 13129,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 26.3,
+   "decision_us_p99": 1879.8879999999997,
+   "decision_us_p999": 3405.5940000000164,
+   "decisions": 15077,
+   "events": 76473,
+   "events_per_s": 23609.784199822563,
+   "wall_s": 3.2390385000035167
+  },
+  "pnl": 413.09999999999854,
+  "pnl_vs_fundamental": 422.58278550252,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 2187,
+   "reduce_only": 0
+  },
+  "scenario": "toxic",
+  "seed": 2,
+  "sharpe_1h": 7.117817981805541,
+  "strategy": "as",
+  "volume": 682
+ },
+ {
+  "adversary_volume_share": 0.3381389252948886,
+  "attribution": {
+   "fees": -38.14999999999997,
+   "inventory": -617.5,
+   "residual": -1.2948930816492066e-10,
+   "spread_capture": 958.5
+  },
+  "fills": 394,
+  "final_position": -1,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 3.4369156900541094,
+   "fv_beta": [
+    0.008921464799810423,
+    -0.40514245648905106,
+    -0.5286653428470628
+   ],
+   "k": 1.1710754475525658,
+   "sigma": 2.114304307255662
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.5091743119266054,
+    "edge": 0.747051114023591
+   },
+   "0.5s": {
+    "adverse": -0.8289646133682831,
+    "edge": 0.4272608125819135
+   },
+   "10s": {
+    "adverse": -0.7483617300131061,
+    "edge": 0.5078636959370905
+   },
+   "1s": {
+    "adverse": -0.9338138925294889,
+    "edge": 0.3224115334207077
+   },
+   "30s": {
+    "adverse": -0.8872870249017037,
+    "edge": 0.3689384010484928
+   },
+   "5s": {
+    "adverse": -0.7680209698558322,
+    "edge": 0.48820445609436436
+   }
+  },
+  "max_abs_inventory": 19.0,
+  "max_drawdown": 79.10000000002765,
+  "max_worst_case_exposure": 22,
+  "mean_abs_inventory": 2.1959346884371875,
+  "messages": 13739,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 26.8,
+   "decision_us_p99": 1919.0309999999995,
+   "decision_us_p999": 3728.502700000011,
+   "decisions": 15952,
+   "events": 79378,
+   "events_per_s": 22871.33343433438,
+   "wall_s": 3.470632800133899
+  },
+  "pnl": 379.14999999999964,
+  "pnl_vs_fundamental": 379.455775424949,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 2774,
+   "reduce_only": 0
+  },
+  "scenario": "toxic",
+  "seed": 3,
+  "sharpe_1h": 11.995211836720927,
+  "strategy": "as",
+  "volume": 763
+ },
+ {
+  "adversary_volume_share": 0.16236162361623616,
+  "attribution": {
+   "fees": -27.100000000000065,
+   "inventory": -198.0,
+   "residual": -9.606537787476555e-11,
+   "spread_capture": 712.0
+  },
+  "fills": 307,
+  "final_position": 0,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 2.8065491102895463,
+   "fv_beta": [
+    0.11461258007777664,
+    -0.16870990584872336,
+    -0.5086047286067289
+   ],
+   "k": 1.1031109278792532,
+   "sigma": 1.7726886609440136
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.40682656826568264,
+    "edge": 0.9068265682656826
+   },
+   "0.5s": {
+    "adverse": -0.4584870848708487,
+    "edge": 0.8551660516605166
+   },
+   "10s": {
+    "adverse": -0.3726937269372694,
+    "edge": 0.940959409594096
+   },
+   "1s": {
+    "adverse": -0.544280442804428,
+    "edge": 0.7693726937269373
+   },
+   "30s": {
+    "adverse": -0.3404059040590406,
+    "edge": 0.9732472324723247
+   },
+   "5s": {
+    "adverse": -0.34686346863468637,
+    "edge": 0.966789667896679
+   }
+  },
+  "max_abs_inventory": 6.0,
+  "max_drawdown": 14.450000000000728,
+  "max_worst_case_exposure": 9,
+  "mean_abs_inventory": 1.6147950683105632,
+  "messages": 13003,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 26.5,
+   "decision_us_p99": 1939.1099999999817,
+   "decision_us_p999": 3412.2841000000044,
+   "decisions": 15580,
+   "events": 78172,
+   "events_per_s": 23071.059258101104,
+   "wall_s": 3.3883142999839038
+  },
+  "pnl": 541.1,
+  "pnl_vs_fundamental": 541.1,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 2431,
+   "reduce_only": 0
+  },
+  "scenario": "toxic",
+  "seed": 4,
+  "sharpe_1h": 38.388883683751054,
+  "strategy": "as",
+  "volume": 542
+ },
+ {
+  "adversary_volume_share": 0.145748987854251,
+  "attribution": {
+   "fees": -24.700000000000067,
+   "inventory": -249.0,
+   "residual": -1.3028511602897197e-10,
+   "spread_capture": 702.0
+  },
+  "fills": 283,
+  "final_position": 0,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 2.763036947068187,
+   "fv_beta": [
+    -0.11235754430021197,
+    -0.45605972200845374,
+    -0.3377531002330106
+   ],
+   "k": 1.071376823603144,
+   "sigma": 2.019408614067068
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.4564777327935223,
+    "edge": 0.9645748987854251
+   },
+   "0.5s": {
+    "adverse": -0.4392712550607287,
+    "edge": 0.9817813765182186
+   },
+   "10s": {
+    "adverse": -0.39979757085020245,
+    "edge": 1.021255060728745
+   },
+   "1s": {
+    "adverse": -0.4797570850202429,
+    "edge": 0.9412955465587044
+   },
+   "30s": {
+    "adverse": -0.47874493927125505,
+    "edge": 0.9423076923076923
+   },
+   "5s": {
+    "adverse": -0.5455465587044535,
+    "edge": 0.8755060728744939
+   }
+  },
+  "max_abs_inventory": 8.0,
+  "max_drawdown": 40.55000000000291,
+  "max_worst_case_exposure": 11,
+  "mean_abs_inventory": 1.4835054981672775,
+  "messages": 13605,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 26.5,
+   "decision_us_p99": 2036.4280000000006,
+   "decision_us_p999": 3797.1912000001053,
+   "decisions": 16649,
+   "events": 80398,
+   "events_per_s": 22311.730998031697,
+   "wall_s": 3.6033958999905735
+  },
+  "pnl": 477.7,
+  "pnl_vs_fundamental": 477.7,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 2918,
+   "reduce_only": 0
+  },
+  "scenario": "toxic",
+  "seed": 5,
+  "sharpe_1h": 25.984254271681102,
+  "strategy": "as",
+  "volume": 494
+ },
+ {
+  "adversary_volume_share": 0.157035175879397,
+  "attribution": {
+   "fees": -39.8,
+   "inventory": -151.5,
+   "residual": -4.190496838418767e-10,
+   "spread_capture": 923.5
+  },
+  "fills": 440,
+  "final_position": 36,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 1.2414071749569884,
+   "fv_beta": [
+    -0.015370156813237078,
+    0.34888055732831075,
+    -0.525981581746712
+   ],
+   "k": 0.4419329968184147,
+   "sigma": 1.7321330860722166
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.2864321608040201,
+    "edge": 0.8737437185929648
+   },
+   "0.5s": {
+    "adverse": -0.3655778894472362,
+    "edge": 0.7945979899497487
+   },
+   "10s": {
+    "adverse": -0.11620603015075377,
+    "edge": 1.0439698492462313
+   },
+   "1s": {
+    "adverse": -0.3756281407035176,
+    "edge": 0.7845477386934674
+   },
+   "30s": {
+    "adverse": -0.28391959798994976,
+    "edge": 0.8762562814070352
+   },
+   "5s": {
+    "adverse": -0.27889447236180903,
+    "edge": 0.8812814070351759
+   }
+  },
+  "max_abs_inventory": 40.0,
+  "max_drawdown": 227.64999999999418,
+  "max_worst_case_exposure": 40,
+  "mean_abs_inventory": 9.924691769410197,
+  "messages": 11707,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 23.3,
+   "decision_us_p99": 2098.1000000000004,
+   "decision_us_p999": 5203.588000000075,
+   "decisions": 14441,
+   "events": 74749,
+   "events_per_s": 22328.17085236406,
+   "wall_s": 3.347743999911472
+  },
+  "pnl": 811.7999999999884,
+  "pnl_vs_fundamental": 812.2272555672098,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 223,
+   "rate": 2064,
+   "reduce_only": 0
+  },
+  "scenario": "toxic",
+  "seed": 0,
+  "sharpe_1h": 13.92481649860365,
+  "strategy": "fixed",
+  "volume": 796
+ },
+ {
+  "adversary_volume_share": 0.2678034102306921,
+  "attribution": {
+   "fees": -49.8499999999998,
+   "inventory": -637.5,
+   "residual": -7.507878763135523e-10,
+   "spread_capture": 1156.5
+  },
+  "fills": 542,
+  "final_position": -15,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 1.397907500660027,
+   "fv_beta": [
+    -0.13696122306579953,
+    -0.17890844405914616,
+    -0.1756672146366031
+   ],
+   "k": 0.3681522409781772,
+   "sigma": 1.7403722078858637
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.3299899699097292,
+    "edge": 0.8299899699097292
+   },
+   "0.5s": {
+    "adverse": -0.44232698094282846,
+    "edge": 0.7176529588766299
+   },
+   "10s": {
+    "adverse": -0.6544633901705116,
+    "edge": 0.5055165496489469
+   },
+   "1s": {
+    "adverse": -0.5722166499498496,
+    "edge": 0.5877632898696088
+   },
+   "30s": {
+    "adverse": -0.7061183550651956,
+    "edge": 0.4538615847542628
+   },
+   "5s": {
+    "adverse": -0.728184553660983,
+    "edge": 0.4317953861584754
+   }
+  },
+  "max_abs_inventory": 40.0,
+  "max_drawdown": 331.1500000001397,
+  "max_worst_case_exposure": 40,
+  "mean_abs_inventory": 11.580806397867377,
+  "messages": 11941,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 23.3,
+   "decision_us_p99": 1966.0429999999985,
+   "decision_us_p999": 4711.509700000124,
+   "decisions": 15094,
+   "events": 76084,
+   "events_per_s": 21618.16407673245,
+   "wall_s": 3.519447800004855
+  },
+  "pnl": 568.8500000000058,
+  "pnl_vs_fundamental": 608.9893426109338,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 171,
+   "rate": 2232,
+   "reduce_only": 0
+  },
+  "scenario": "toxic",
+  "seed": 1,
+  "sharpe_1h": 9.425265579774297,
+  "strategy": "fixed",
+  "volume": 997
+ },
+ {
+  "adversary_volume_share": 0.308839190628328,
+  "attribution": {
+   "fees": -46.949999999999754,
+   "inventory": -297.0,
+   "residual": -1.9090293790213764e-09,
+   "spread_capture": 1101.0
+  },
+  "fills": 511,
+  "final_position": 39,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 1.5501494463794285,
+   "fv_beta": [
+    0.39414997551066705,
+    0.11499419366377811,
+    -0.34430921724840396
+   ],
+   "k": 0.43407162141823996,
+   "sigma": 2.0367131761657946
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.5186548708111172,
+    "edge": 0.6538690908502247
+   },
+   "0.5s": {
+    "adverse": -0.7342917997870074,
+    "edge": 0.4382321618743344
+   },
+   "10s": {
+    "adverse": -0.6430334820190814,
+    "edge": 0.5294904796422605
+   },
+   "1s": {
+    "adverse": -0.789631291847326,
+    "edge": 0.38289266981401593
+   },
+   "30s": {
+    "adverse": -1.1799787007454738,
+    "edge": -0.007454739084132056
+   },
+   "5s": {
+    "adverse": -0.6315357532677888,
+    "edge": 0.5409882083935531
+   }
+  },
+  "max_abs_inventory": 40.0,
+  "max_drawdown": 369.45000000018626,
+  "max_worst_case_exposure": 40,
+  "mean_abs_inventory": 23.721759413528822,
+  "messages": 13680,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 30.9,
+   "decision_us_p99": 1919.988999999996,
+   "decision_us_p999": 6202.423000000041,
+   "decisions": 17382,
+   "events": 86269,
+   "events_per_s": 21317.374662498587,
+   "wall_s": 4.046886699972674
+  },
+  "pnl": 850.9500000000116,
+  "pnl_vs_fundamental": 923.9071586495847,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 4136,
+   "rate": 3364,
+   "reduce_only": 0
+  },
+  "scenario": "toxic",
+  "seed": 2,
+  "sharpe_1h": 5.231597372712722,
+  "strategy": "fixed",
+  "volume": 939
+ },
+ {
+  "adversary_volume_share": 0.4821852731591449,
+  "attribution": {
+   "fees": -63.1499999999996,
+   "inventory": -1976.0,
+   "residual": -1.5479599824175239e-09,
+   "spread_capture": 1507.5
+  },
+  "fills": 605,
+  "final_position": 27,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 2.497165511758795,
+   "fv_beta": [
+    -0.15900946336571725,
+    0.013649472083276881,
+    -0.07041349037598665
+   ],
+   "k": 0.7319746928178525,
+   "sigma": 1.8046459864728215
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.43151227236737927,
+    "edge": 0.7620744259699129
+   },
+   "0.5s": {
+    "adverse": -1.340855106888361,
+    "edge": -0.14726840855106887
+   },
+   "10s": {
+    "adverse": -1.4948535233570863,
+    "edge": -0.3012668250197941
+   },
+   "1s": {
+    "adverse": -1.5146476642913698,
+    "edge": -0.32106096595407757
+   },
+   "30s": {
+    "adverse": -1.3986539984164688,
+    "edge": -0.20506730007917656
+   },
+   "5s": {
+    "adverse": -1.3404592240696753,
+    "edge": -0.1468725257323832
+   }
+  },
+  "max_abs_inventory": 40.0,
+  "max_drawdown": 712.9500000001281,
+  "max_worst_case_exposure": 40,
+  "mean_abs_inventory": 26.467844051982674,
+  "messages": 13347,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 29.8,
+   "decision_us_p99": 1899.0359999999985,
+   "decision_us_p999": 4612.478400000001,
+   "decisions": 17109,
+   "events": 85407,
+   "events_per_s": 21434.42418173451,
+   "wall_s": 3.9845716999843717
+  },
+  "pnl": -405.3499999999767,
+  "pnl_vs_fundamental": -400.10593647358473,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 3549,
+   "rate": 3074,
+   "reduce_only": 0
+  },
+  "scenario": "toxic",
+  "seed": 3,
+  "sharpe_1h": -2.4157195567151035,
+  "strategy": "fixed",
+  "volume": 1263
+ },
+ {
+  "adversary_volume_share": 0.19454329774614473,
+  "attribution": {
+   "fees": -42.14999999999991,
+   "inventory": 105.5,
+   "residual": -1.624584911041893e-09,
+   "spread_capture": 989.0
+  },
+  "fills": 475,
+  "final_position": -1,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 1.4817576376343673,
+   "fv_beta": [
+    0.27203356591576794,
+    -0.23420555587766448,
+    -0.6317345119587788
+   ],
+   "k": 0.5124747698467291,
+   "sigma": 1.6130264603348434
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.30071174377224197,
+    "edge": 0.872479240806643
+   },
+   "0.5s": {
+    "adverse": -0.3398576512455516,
+    "edge": 0.8333333333333334
+   },
+   "10s": {
+    "adverse": -0.099644128113879,
+    "edge": 1.073546856465006
+   },
+   "1s": {
+    "adverse": -0.33629893238434166,
+    "edge": 0.8368920521945433
+   },
+   "30s": {
+    "adverse": 0.04329774614472123,
+    "edge": 1.216488730723606
+   },
+   "5s": {
+    "adverse": -0.1981020166073547,
+    "edge": 0.9750889679715302
+   }
+  },
+  "max_abs_inventory": 40.0,
+  "max_drawdown": 216.75000000020373,
+  "max_worst_case_exposure": 40,
+  "mean_abs_inventory": 16.605131622792403,
+  "messages": 12156,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 24.9,
+   "decision_us_p99": 1930.3559999999998,
+   "decision_us_p999": 5837.071500000233,
+   "decisions": 15212,
+   "events": 77817,
+   "events_per_s": 21600.422631254864,
+   "wall_s": 3.602568400092423
+  },
+  "pnl": 1136.6499999999996,
+  "pnl_vs_fundamental": 1137.1258978544047,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 1143,
+   "rate": 2242,
+   "reduce_only": 0
+  },
+  "scenario": "toxic",
+  "seed": 4,
+  "sharpe_1h": 13.896361730572991,
+  "strategy": "fixed",
+  "volume": 843
+ },
+ {
+  "adversary_volume_share": 0.1937229437229437,
+  "attribution": {
+   "fees": -46.19999999999983,
+   "inventory": -462.0,
+   "residual": -1.5306795830838382e-09,
+   "spread_capture": 1079.0
+  },
+  "fills": 511,
+  "final_position": 22,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 1.6466010744535238,
+   "fv_beta": [
+    -0.05006290562872549,
+    0.021441183696352967,
+    -0.49845674965364417
+   ],
+   "k": 0.5404660040212539,
+   "sigma": 1.6958522244706435
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.32521645021645024,
+    "edge": 0.8425324675324676
+   },
+   "0.5s": {
+    "adverse": -0.44264069264069267,
+    "edge": 0.7251082251082251
+   },
+   "10s": {
+    "adverse": -0.36742424242424243,
+    "edge": 0.8003246753246753
+   },
+   "1s": {
+    "adverse": -0.48647186147186144,
+    "edge": 0.6812770562770563
+   },
+   "30s": {
+    "adverse": -0.3712121212121212,
+    "edge": 0.7965367965367965
+   },
+   "5s": {
+    "adverse": -0.32846320346320346,
+    "edge": 0.8392857142857143
+   }
+  },
+  "max_abs_inventory": 40.0,
+  "max_drawdown": 333.40000000037253,
+  "max_worst_case_exposure": 40,
+  "mean_abs_inventory": 17.660113295568145,
+  "messages": 11989,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 24.7,
+   "decision_us_p99": 2034.7729999999988,
+   "decision_us_p999": 5422.008100000247,
+   "decisions": 15468,
+   "events": 77184,
+   "events_per_s": 21297.1311526266,
+   "wall_s": 3.6241501001641154
+  },
+  "pnl": 663.2000000000116,
+  "pnl_vs_fundamental": 660.071220456186,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 1033,
+   "rate": 2487,
+   "reduce_only": 0
+  },
+  "scenario": "toxic",
+  "seed": 5,
+  "sharpe_1h": 7.670444671918614,
+  "strategy": "fixed",
+  "volume": 924
+ },
+ {
+  "adversary_volume_share": 0.21929824561403508,
+  "attribution": {
+   "fees": -22.800000000000043,
+   "inventory": -297.0,
+   "residual": -7.719336281297728e-11,
+   "spread_capture": 596.0
+  },
+  "fills": 252,
+  "final_position": 2,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 3.355155668791399,
+   "fv_beta": [
+    0.07994530540834394,
+    0.3915934444768707,
+    -0.36284876139687605
+   ],
+   "k": 1.403739177009757,
+   "sigma": 1.7020362608730966
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.4232456140350877,
+    "edge": 0.8837719298245614
+   },
+   "0.5s": {
+    "adverse": -0.5274122807017544,
+    "edge": 0.7796052631578947
+   },
+   "10s": {
+    "adverse": -0.7807017543859649,
+    "edge": 0.5263157894736842
+   },
+   "1s": {
+    "adverse": -0.6842105263157895,
+    "edge": 0.6228070175438597
+   },
+   "30s": {
+    "adverse": -0.7993421052631579,
+    "edge": 0.5076754385964912
+   },
+   "5s": {
+    "adverse": -0.6831140350877193,
+    "edge": 0.6239035087719298
+   }
+  },
+  "max_abs_inventory": 8.0,
+  "max_drawdown": 29.849999999998545,
+  "max_worst_case_exposure": 11,
+  "mean_abs_inventory": 2.33188937020993,
+  "messages": 12173,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 29.7,
+   "decision_us_p99": 2148.671999999998,
+   "decision_us_p999": 3896.960200000095,
+   "decisions": 14179,
+   "events": 73859,
+   "events_per_s": 21849.323886621973,
+   "wall_s": 3.3803791999816895
+  },
+  "pnl": 321.7999999999993,
+  "pnl_vs_fundamental": 322.82373642039965,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 1718,
+   "reduce_only": 0
+  },
+  "scenario": "toxic",
+  "seed": 0,
+  "sharpe_1h": 16.497957356353965,
+  "strategy": "full",
+  "volume": 456
+ },
+ {
+  "adversary_volume_share": 0.1726078799249531,
+  "attribution": {
+   "fees": -26.650000000000077,
+   "inventory": -306.5,
+   "residual": -3.865352482534945e-11,
+   "spread_capture": 705.0
+  },
+  "fills": 300,
+  "final_position": -3,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 3.0329294115105174,
+   "fv_beta": [
+    -0.3617367402935594,
+    -0.11067643146728251,
+    -0.35392377569817607
+   ],
+   "k": 1.21401103999257,
+   "sigma": 1.7253305407607695
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.450281425891182,
+    "edge": 0.8724202626641651
+   },
+   "0.5s": {
+    "adverse": -0.575984990619137,
+    "edge": 0.7467166979362101
+   },
+   "10s": {
+    "adverse": -0.6688555347091932,
+    "edge": 0.6538461538461539
+   },
+   "1s": {
+    "adverse": -0.6472795497185742,
+    "edge": 0.6754221388367729
+   },
+   "30s": {
+    "adverse": -0.41181988742964354,
+    "edge": 0.9108818011257036
+   },
+   "5s": {
+    "adverse": -0.699812382739212,
+    "edge": 0.6228893058161351
+   }
+  },
+  "max_abs_inventory": 9.0,
+  "max_drawdown": 40.400000000001455,
+  "max_worst_case_exposure": 12,
+  "mean_abs_inventory": 2.377207597467511,
+  "messages": 11471,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 29.1,
+   "decision_us_p99": 1951.732000000005,
+   "decision_us_p999": 4236.726000000005,
+   "decisions": 13565,
+   "events": 70517,
+   "events_per_s": 22343.915627515806,
+   "wall_s": 3.1559822000563145
+  },
+  "pnl": 425.15000000000146,
+  "pnl_vs_fundamental": 431.67786852218705,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 1499,
+   "reduce_only": 0
+  },
+  "scenario": "toxic",
+  "seed": 1,
+  "sharpe_1h": 20.761206647419176,
+  "strategy": "full",
+  "volume": 533
+ },
+ {
+  "adversary_volume_share": 0.22033898305084745,
+  "attribution": {
+   "fees": -23.600000000000083,
+   "inventory": -355.5,
+   "residual": -6.707523425575346e-11,
+   "spread_capture": 718.5
+  },
+  "fills": 259,
+  "final_position": 4,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 3.0193466161182227,
+   "fv_beta": [
+    -0.11850471251201779,
+    0.38012835631338227,
+    -0.9573517693631478
+   ],
+   "k": 1.195842794852742,
+   "sigma": 1.7872854503789288
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.5792956908671146,
+    "edge": 0.9429500718447498
+   },
+   "0.5s": {
+    "adverse": -0.6588983050847458,
+    "edge": 0.8633474576271186
+   },
+   "10s": {
+    "adverse": -0.8523739659626506,
+    "edge": 0.6698717967492138
+   },
+   "1s": {
+    "adverse": -0.7086352867862133,
+    "edge": 0.813610475925651
+   },
+   "30s": {
+    "adverse": -0.75,
+    "edge": 0.7722457627118644
+   },
+   "5s": {
+    "adverse": -0.6801358996544646,
+    "edge": 0.8421098630573998
+   }
+  },
+  "max_abs_inventory": 11.0,
+  "max_drawdown": 62.799999999995634,
+  "max_worst_case_exposure": 13,
+  "mean_abs_inventory": 2.1566144618460514,
+  "messages": 11082,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 29.4,
+   "decision_us_p99": 1859.0019999999956,
+   "decision_us_p999": 4291.683000000114,
+   "decisions": 12603,
+   "events": 69897,
+   "events_per_s": 23213.66193656651,
+   "wall_s": 3.011028599925339
+  },
+  "pnl": 386.59999999999854,
+  "pnl_vs_fundamental": 392.08278550252,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 680,
+   "reduce_only": 0
+  },
+  "scenario": "toxic",
+  "seed": 2,
+  "sharpe_1h": 11.88391134455991,
+  "strategy": "full",
+  "volume": 472
+ },
+ {
+  "adversary_volume_share": 0.3572815533980582,
+  "attribution": {
+   "fees": -25.750000000000078,
+   "inventory": -544.0,
+   "residual": 3.524291969370097e-12,
+   "spread_capture": 797.0
+  },
+  "fills": 298,
+  "final_position": 1,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 3.5818565704676466,
+   "fv_beta": [
+    0.02345804595767489,
+    -0.005798951058425024,
+    -0.4018774798169145
+   ],
+   "k": 1.160498432634302,
+   "sigma": 1.762446542617306
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.5475728155339806,
+    "edge": 1.0
+   },
+   "0.5s": {
+    "adverse": -1.003883495145631,
+    "edge": 0.5436893203883495
+   },
+   "10s": {
+    "adverse": -1.029126213592233,
+    "edge": 0.5184466019417475
+   },
+   "1s": {
+    "adverse": -1.1970873786407767,
+    "edge": 0.3504854368932039
+   },
+   "30s": {
+    "adverse": -0.945631067961165,
+    "edge": 0.6019417475728155
+   },
+   "5s": {
+    "adverse": -0.9533980582524272,
+    "edge": 0.5941747572815534
+   }
+  },
+  "max_abs_inventory": 14.0,
+  "max_drawdown": 98.84999999999127,
+  "max_worst_case_exposure": 16,
+  "mean_abs_inventory": 2.737087637454182,
+  "messages": 11957,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 29.7,
+   "decision_us_p99": 1938.7999999999986,
+   "decision_us_p999": 3899.589000000153,
+   "decisions": 13596,
+   "events": 74005,
+   "events_per_s": 22931.908577767455,
+   "wall_s": 3.227162699913606
+  },
+  "pnl": 278.75,
+  "pnl_vs_fundamental": 278.4442245750506,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 1124,
+   "reduce_only": 0
+  },
+  "scenario": "toxic",
+  "seed": 3,
+  "sharpe_1h": 7.703535134860247,
+  "strategy": "full",
+  "volume": 515
+ },
+ {
+  "adversary_volume_share": 0.11778290993071594,
+  "attribution": {
+   "fees": -21.650000000000063,
+   "inventory": -127.5,
+   "residual": -6.775735528208315e-11,
+   "spread_capture": 625.5
+  },
+  "fills": 258,
+  "final_position": -1,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 2.6691294748240693,
+   "fv_beta": [
+    0.4362331976418083,
+    -0.6184461909609562,
+    -0.5300530685231958
+   ],
+   "k": 1.1247360750986901,
+   "sigma": 1.6745211646991454
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.3371824480369515,
+    "edge": 1.1073903002309469
+   },
+   "0.5s": {
+    "adverse": -0.3233256351039261,
+    "edge": 1.1212471131639723
+   },
+   "10s": {
+    "adverse": -0.44341801385681295,
+    "edge": 1.0011547344110854
+   },
+   "1s": {
+    "adverse": -0.38221709006928406,
+    "edge": 1.0623556581986142
+   },
+   "30s": {
+    "adverse": -0.17321016166281755,
+    "edge": 1.2713625866050808
+   },
+   "5s": {
+    "adverse": -0.15935334872979215,
+    "edge": 1.2852193995381063
+   }
+  },
+  "max_abs_inventory": 8.0,
+  "max_drawdown": 21.75,
+  "max_worst_case_exposure": 10,
+  "mean_abs_inventory": 1.9303565478173943,
+  "messages": 12288,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 30.0,
+   "decision_us_p99": 1879.660999999996,
+   "decision_us_p999": 3911.148300000496,
+   "decisions": 14420,
+   "events": 75276,
+   "events_per_s": 22581.3098593196,
+   "wall_s": 3.333553300006315
+  },
+  "pnl": 519.6499999999996,
+  "pnl_vs_fundamental": 520.6258978544047,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 1795,
+   "reduce_only": 0
+  },
+  "scenario": "toxic",
+  "seed": 4,
+  "sharpe_1h": 31.862774963433676,
+  "strategy": "full",
+  "volume": 433
+ },
+ {
+  "adversary_volume_share": 0.17671517671517672,
+  "attribution": {
+   "fees": -24.05000000000004,
+   "inventory": -208.0,
+   "residual": -8.0831341620069e-11,
+   "spread_capture": 705.5
+  },
+  "fills": 261,
+  "final_position": 1,
+  "invariant_violations": 0,
+  "kill_switch": null,
+  "learned": {
+   "A": 3.0389227220888926,
+   "fv_beta": [
+    -0.15216680839246605,
+    -0.13304127560524695,
+    -0.464881414279675
+   ],
+   "k": 1.2052424602630272,
+   "sigma": 1.7073098174108678
+  },
+  "maker_share": 1.0,
+  "markouts": {
+   "0.1s": {
+    "adverse": -0.5124740124740125,
+    "edge": 0.9542619542619543
+   },
+   "0.5s": {
+    "adverse": -0.5239085239085239,
+    "edge": 0.9428274428274428
+   },
+   "10s": {
+    "adverse": -0.2806652806652807,
+    "edge": 1.186070686070686
+   },
+   "1s": {
+    "adverse": -0.4708939708939709,
+    "edge": 0.9958419958419958
+   },
+   "30s": {
+    "adverse": -0.3399168399168399,
+    "edge": 1.1268191268191268
+   },
+   "5s": {
+    "adverse": -0.5665280665280665,
+    "edge": 0.9002079002079002
+   }
+  },
+  "max_abs_inventory": 8.0,
+  "max_drawdown": 41.349999999998545,
+  "max_worst_case_exposure": 11,
+  "mean_abs_inventory": 1.882372542485838,
+  "messages": 10979,
+  "oms_anomalies": 0,
+  "oms_reconciled": true,
+  "perf": {
+   "decision_us_p50": 29.3,
+   "decision_us_p99": 1864.9620000000084,
+   "decision_us_p999": 3035.8484000000367,
+   "decisions": 12723,
+   "events": 68900,
+   "events_per_s": 23559.54658396634,
+   "wall_s": 2.9245044998824596
+  },
+  "pnl": 521.5499999999993,
+  "pnl_vs_fundamental": 521.4077827480069,
+  "risk_blocks": {
+   "band": 0,
+   "exposure": 0,
+   "rate": 1100,
+   "reduce_only": 0
+  },
+  "scenario": "toxic",
+  "seed": 5,
+  "sharpe_1h": 24.339628000808162,
+  "strategy": "full",
+  "volume": 481
+ }
+]

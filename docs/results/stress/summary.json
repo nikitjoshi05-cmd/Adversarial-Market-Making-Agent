@@ -1,0 +1,340 @@
+{
+ "cells": {
+  "flash_crash/as": {
+   "adversary_share": 0.8126126522859611,
+   "adverse_1s": -5.399623271259648,
+   "edge_5s": -2.9128258907007707,
+   "invariant_violations": 0,
+   "inventory_pnl": -3141.875,
+   "kill_switch_runs": 4,
+   "max_drawdown": 2048.837389736117,
+   "mean_abs_inventory": 1.4522659113628789,
+   "n": 4,
+   "oms_reconciled": true,
+   "pnl_ci": [
+    -2103.7000000000003,
+    -1992.35
+   ],
+   "pnl_mean": -2038.275,
+   "scenario": "flash_crash",
+   "sharpe_1h": -7.814410977464424,
+   "spread_capture": 1071.375,
+   "strategy": "as",
+   "volume": 693.5
+  },
+  "flash_crash/fixed": {
+   "adversary_share": 0.8415903541950005,
+   "adverse_1s": -4.18492412652901,
+   "edge_5s": -5.453283313420294,
+   "invariant_violations": 0,
+   "inventory_pnl": -3275.25,
+   "kill_switch_runs": 4,
+   "max_drawdown": 2561.655569860028,
+   "mean_abs_inventory": 3.387537487504165,
+   "n": 4,
+   "oms_reconciled": true,
+   "pnl_ci": [
+    -2776.9500000000003,
+    -2165.75
+   ],
+   "pnl_mean": -2471.3500000000004,
+   "scenario": "flash_crash",
+   "sharpe_1h": -4.898856286707849,
+   "spread_capture": 771.75,
+   "strategy": "fixed",
+   "volume": 803.0
+  },
+  "flash_crash/full": {
+   "adversary_share": 0.85237409479921,
+   "adverse_1s": -12.643826881684053,
+   "edge_5s": -9.701828035511756,
+   "invariant_violations": 0,
+   "inventory_pnl": -987.75,
+   "kill_switch_runs": 1,
+   "max_drawdown": 900.5394491742527,
+   "mean_abs_inventory": 2.9850049983338884,
+   "n": 4,
+   "oms_reconciled": true,
+   "pnl_ci": [
+    -1560.525,
+    -144.95
+   ],
+   "pnl_mean": -780.4124999999998,
+   "scenario": "flash_crash",
+   "sharpe_1h": -4.771237836074886,
+   "spread_capture": 205.375,
+   "strategy": "full",
+   "volume": 53.25
+  },
+  "sniper_swarm/as": {
+   "adversary_share": 0.6473069135130488,
+   "adverse_1s": -4.025727156452415,
+   "edge_5s": -1.8327140410139362,
+   "invariant_violations": 0,
+   "inventory_pnl": -2677.25,
+   "kill_switch_runs": 1,
+   "max_drawdown": 1475.5250000000383,
+   "mean_abs_inventory": 2.3953682105964678,
+   "n": 4,
+   "oms_reconciled": true,
+   "pnl_ci": [
+    -1858.65,
+    -996.5750000000003
+   ],
+   "pnl_mean": -1376.0374999999995,
+   "scenario": "sniper_swarm",
+   "sharpe_1h": -9.549573207138891,
+   "spread_capture": 1266.0,
+   "strategy": "as",
+   "volume": 719.25
+  },
+  "sniper_swarm/fixed": {
+   "adversary_share": 0.6261906435734252,
+   "adverse_1s": -2.5043190409726477,
+   "edge_5s": -1.6686126453727939,
+   "invariant_violations": 0,
+   "inventory_pnl": -2801.75,
+   "kill_switch_runs": 4,
+   "max_drawdown": 2338.3125000000737,
+   "mean_abs_inventory": 9.667860713095635,
+   "n": 4,
+   "oms_reconciled": true,
+   "pnl_ci": [
+    -2383.7749999999996,
+    -1717.4499999999998
+   ],
+   "pnl_mean": -2047.5249999999999,
+   "scenario": "sniper_swarm",
+   "sharpe_1h": -5.946348893341801,
+   "spread_capture": 724.5,
+   "strategy": "fixed",
+   "volume": 753.5
+  },
+  "sniper_swarm/full": {
+   "adversary_share": 0.6849905674605707,
+   "adverse_1s": -7.226038146797771,
+   "edge_5s": -4.653522183282503,
+   "invariant_violations": 0,
+   "inventory_pnl": -767.375,
+   "kill_switch_runs": 0,
+   "max_drawdown": 737.912500000024,
+   "mean_abs_inventory": 5.554315228257248,
+   "n": 4,
+   "oms_reconciled": true,
+   "pnl_ci": [
+    -647.9249999999956,
+    -248.95000000000073
+   ],
+   "pnl_mean": -448.4374999999982,
+   "scenario": "sniper_swarm",
+   "sharpe_1h": -3.6515890391397186,
+   "spread_capture": 312.75,
+   "strategy": "full",
+   "volume": 123.75
+  },
+  "spoof_storm/as": {
+   "adversary_share": 0.7558297913540588,
+   "adverse_1s": -0.9470114933823756,
+   "edge_5s": 0.22021617768470053,
+   "invariant_violations": 0,
+   "inventory_pnl": -757.875,
+   "kill_switch_runs": 0,
+   "max_drawdown": 67.66250000000036,
+   "mean_abs_inventory": 2.7040153282239254,
+   "n": 4,
+   "oms_reconciled": true,
+   "pnl_ci": [
+    181.6874999999998,
+    260.6999999999989
+   ],
+   "pnl_mean": 227.43749999999963,
+   "scenario": "spoof_storm",
+   "sharpe_1h": 8.966012006805457,
+   "spread_capture": 938.25,
+   "strategy": "as",
+   "volume": 941.25
+  },
+  "spoof_storm/fixed": {
+   "adversary_share": 0.725119390132235,
+   "adverse_1s": -0.3346888324772413,
+   "edge_5s": 0.8685264460746014,
+   "invariant_violations": 0,
+   "inventory_pnl": -681.125,
+   "kill_switch_runs": 0,
+   "max_drawdown": 262.03749999990396,
+   "mean_abs_inventory": 21.243418860379872,
+   "n": 4,
+   "oms_reconciled": true,
+   "pnl_ci": [
+    1485.5500000000175,
+    1922.3874999999898
+   ],
+   "pnl_mean": 1683.5875000000015,
+   "scenario": "spoof_storm",
+   "sharpe_1h": 16.543002191309373,
+   "spread_capture": 2268.875,
+   "strategy": "fixed",
+   "volume": 1916.75
+  },
+  "spoof_storm/full": {
+   "adversary_share": 0.6549291319217999,
+   "adverse_1s": -0.4742902549903496,
+   "edge_5s": 1.047364771262004,
+   "invariant_violations": 0,
+   "inventory_pnl": -236.0,
+   "kill_switch_runs": 0,
+   "max_drawdown": 35.762500000006185,
+   "mean_abs_inventory": 2.1487837387537487,
+   "n": 4,
+   "oms_reconciled": true,
+   "pnl_ci": [
+    530.9875000000002,
+    686.5250000000001
+   ],
+   "pnl_mean": 609.7875000000001,
+   "scenario": "spoof_storm",
+   "sharpe_1h": 26.691057817442648,
+   "spread_capture": 817.375,
+   "strategy": "full",
+   "volume": 568.25
+  }
+ },
+ "digest": "43a816992f821a809696e261857c351e986802321e7e5b2fb91be153239d62da",
+ "meta": {
+  "config": "configs/stress.yaml",
+  "horizon_s": 300,
+  "seeds": "5000..5003",
+  "wall_s": 20.952726599993184,
+  "workers": 6
+ },
+ "overall": {
+  "as": {
+   "adverse_1s": -3.4574539736981467,
+   "invariant_violations": 0,
+   "max_drawdown": 1197.341629912052,
+   "n": 12,
+   "pnl_ci": [
+    -1614.163229166667,
+    -472.14083333333264
+   ],
+   "pnl_mean": -1062.2916666666667,
+   "sharpe_1h": -2.799324059265954
+  },
+  "fixed": {
+   "adverse_1s": -2.341310666659633,
+   "invariant_violations": 0,
+   "max_drawdown": 1720.6685232866687,
+   "n": 12,
+   "pnl_ci": [
+    -1990.8792708333337,
+    152.59864583332998
+   ],
+   "pnl_mean": -945.0958333333328,
+   "sharpe_1h": 1.8992656704199078
+  },
+  "full": {
+   "adverse_1s": -6.781385094490724,
+   "invariant_violations": 0,
+   "max_drawdown": 558.0714830580943,
+   "n": 12,
+   "pnl_ci": [
+    -651.5019791666666,
+    206.01604166666678
+   ],
+   "pnl_mean": -206.35416666666598,
+   "sharpe_1h": 6.089410314076015
+  }
+ },
+ "paired": {
+  "flash_crash/full-as": {
+   "baseline": "as",
+   "drawdown_diff_mean": -1148.2979405618644,
+   "n": 4,
+   "pnl_diff_ci": [
+    437.1,
+    1861.5
+   ],
+   "pnl_diff_mean": 1257.8625000000002,
+   "scenario": "flash_crash",
+   "win_rate": 0.75
+  },
+  "flash_crash/full-fixed": {
+   "baseline": "fixed",
+   "drawdown_diff_mean": -1661.1161206857755,
+   "n": 4,
+   "pnl_diff_ci": [
+    1013.0875000000003,
+    2099.2250000000004
+   ],
+   "pnl_diff_mean": 1690.9375000000002,
+   "scenario": "flash_crash",
+   "win_rate": 1.0
+  },
+  "sniper_swarm/full-as": {
+   "baseline": "as",
+   "drawdown_diff_mean": -737.6125000000143,
+   "n": 4,
+   "pnl_diff_ci": [
+    506.17500000000257,
+    1349.025
+   ],
+   "pnl_diff_mean": 927.6000000000013,
+   "scenario": "sniper_swarm",
+   "win_rate": 1.0
+  },
+  "sniper_swarm/full-fixed": {
+   "baseline": "fixed",
+   "drawdown_diff_mean": -1600.4000000000497,
+   "n": 4,
+   "pnl_diff_ci": [
+    1309.4250000000006,
+    1888.7500000000027
+   ],
+   "pnl_diff_mean": 1599.0875000000017,
+   "scenario": "sniper_swarm",
+   "win_rate": 1.0
+  },
+  "spoof_storm/full-as": {
+   "baseline": "as",
+   "drawdown_diff_mean": -31.89999999999418,
+   "n": 4,
+   "pnl_diff_ci": [
+    285.6750000000011,
+    479.02500000000003
+   ],
+   "pnl_diff_mean": 382.3500000000006,
+   "scenario": "spoof_storm",
+   "win_rate": 1.0
+  },
+  "spoof_storm/full-fixed": {
+   "baseline": "fixed",
+   "drawdown_diff_mean": -226.27499999989777,
+   "n": 4,
+   "pnl_diff_ci": [
+    -1391.3999999999896,
+    -860.3750000000175
+   ],
+   "pnl_diff_mean": -1073.8000000000013,
+   "scenario": "spoof_storm",
+   "win_rate": 0.0
+  }
+ },
+ "perf": {
+  "decision_us_p50": 28.4,
+  "decision_us_p99": 1415.7889999999966,
+  "decision_us_p999": 2277.0146500000087,
+  "runs": 36,
+  "sim_events_per_s": 33140.1625572969,
+  "total_events": 4349044
+ },
+ "scenarios": [
+  "flash_crash",
+  "sniper_swarm",
+  "spoof_storm"
+ ],
+ "strategies": [
+  "fixed",
+  "as",
+  "full"
+ ]
+}

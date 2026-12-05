@@ -1,0 +1,522 @@
+{
+ "cells": {
+  "jumpy/as": {
+   "adversary_share": 0.40769750764876084,
+   "adverse_1s": -1.742021891168662,
+   "edge_5s": -0.23537806088405291,
+   "invariant_violations": 0,
+   "inventory_pnl": -1037.7129690272486,
+   "kill_switch_runs": 0,
+   "max_drawdown": 315.7713023606132,
+   "mean_abs_inventory": 2.372875708097301,
+   "n": 6,
+   "oms_reconciled": true,
+   "pnl_ci": [
+    -301.84042894684495,
+    100.23333333333376
+   ],
+   "pnl_mean": -100.77130236058163,
+   "scenario": "jumpy",
+   "sharpe_1h": -0.7952763877791608,
+   "spread_capture": 906.75,
+   "strategy": "as",
+   "volume": 603.8333333333334
+  },
+  "jumpy/fixed": {
+   "adversary_share": 0.5021651143683454,
+   "adverse_1s": -1.644374835628372,
+   "edge_5s": -0.41044316679017684,
+   "invariant_violations": 0,
+   "inventory_pnl": -1809.8981784695764,
+   "kill_switch_runs": 0,
+   "max_drawdown": 1008.0099004200134,
+   "mean_abs_inventory": 25.324669554592916,
+   "n": 6,
+   "oms_reconciled": true,
+   "pnl_ci": [
+    -518.9796902724775,
+    291.0798019843386
+   ],
+   "pnl_mean": -131.33984513624455,
+   "scenario": "jumpy",
+   "sharpe_1h": -0.7263738858286395,
+   "spread_capture": 1610.6666666666667,
+   "strategy": "fixed",
+   "volume": 1357.8333333333333
+  },
+  "jumpy/full": {
+   "adversary_share": 0.4346111657234288,
+   "adverse_1s": -2.3671025001525883,
+   "edge_5s": -0.3088602238260368,
+   "invariant_violations": 0,
+   "inventory_pnl": -448.78472677043646,
+   "kill_switch_runs": 0,
+   "max_drawdown": 179.61806010378373,
+   "mean_abs_inventory": 2.849827835166056,
+   "n": 6,
+   "oms_reconciled": true,
+   "pnl_ci": [
+    -107.06945354087414,
+    119.87500000000061
+   ],
+   "pnl_mean": 7.698606562896505,
+   "scenario": "jumpy",
+   "sharpe_1h": -0.06314597061977494,
+   "spread_capture": 443.75,
+   "strategy": "full",
+   "volume": 254.66666666666666
+  },
+  "regime_switching/as": {
+   "adversary_share": 0.19511439158533475,
+   "adverse_1s": -0.6774164686802342,
+   "edge_5s": 0.6760560418947007,
+   "invariant_violations": 0,
+   "inventory_pnl": -338.5,
+   "kill_switch_runs": 0,
+   "max_drawdown": 48.90833333333952,
+   "mean_abs_inventory": 2.093080084416306,
+   "n": 6,
+   "oms_reconciled": true,
+   "pnl_ci": [
+    388.82791666666674,
+    546.4166666666662
+   ],
+   "pnl_mean": 468.7333333333332,
+   "scenario": "regime_switching",
+   "sharpe_1h": 30.702188682243065,
+   "spread_capture": 778.0833333333334,
+   "strategy": "as",
+   "volume": 583.0
+  },
+  "regime_switching/fixed": {
+   "adversary_share": 0.22511068897243913,
+   "adverse_1s": -0.6081275544933694,
+   "edge_5s": 0.6351632754844762,
+   "invariant_violations": 0,
+   "inventory_pnl": -423.4166666666667,
+   "kill_switch_runs": 0,
+   "max_drawdown": 370.12500000009703,
+   "mean_abs_inventory": 20.26724425191603,
+   "n": 6,
+   "oms_reconciled": true,
+   "pnl_ci": [
+    352.7466666666585,
+    884.6666666666642
+   ],
+   "pnl_mean": 650.3666666666613,
+   "scenario": "regime_switching",
+   "sharpe_1h": 8.162378980201856,
+   "spread_capture": 1029.9166666666667,
+   "strategy": "fixed",
+   "volume": 877.3333333333334
+  },
+  "regime_switching/full": {
+   "adversary_share": 0.16431242339738136,
+   "adverse_1s": -0.6224560362845214,
+   "edge_5s": 0.9283364611223494,
+   "invariant_violations": 0,
+   "inventory_pnl": -201.41666666666666,
+   "kill_switch_runs": 0,
+   "max_drawdown": 41.72499999999369,
+   "mean_abs_inventory": 1.9503498833722093,
+   "n": 6,
+   "oms_reconciled": true,
+   "pnl_ci": [
+    357.5366666666669,
+    550.6345833333338
+   ],
+   "pnl_mean": 458.9833333333336,
+   "scenario": "regime_switching",
+   "sharpe_1h": 27.36326530850278,
+   "spread_capture": 639.25,
+   "strategy": "full",
+   "volume": 423.0
+  },
+  "spoofing/as": {
+   "adversary_share": 0.512514953229951,
+   "adverse_1s": -0.6158836312530269,
+   "edge_5s": 0.7217246534968093,
+   "invariant_violations": 0,
+   "inventory_pnl": -413.0833333333333,
+   "kill_switch_runs": 0,
+   "max_drawdown": 40.72499999999612,
+   "mean_abs_inventory": 2.190603132289237,
+   "n": 6,
+   "oms_reconciled": true,
+   "pnl_ci": [
+    558.7166666666672,
+    656.5810416666661
+   ],
+   "pnl_mean": 608.5749999999999,
+   "scenario": "spoofing",
+   "sharpe_1h": 31.781113923777436,
+   "spread_capture": 982.75,
+   "strategy": "as",
+   "volume": 778.1666666666666
+  },
+  "spoofing/fixed": {
+   "adversary_share": 0.5194102050306753,
+   "adverse_1s": -0.45361193413992035,
+   "edge_5s": 0.794872903787392,
+   "invariant_violations": 0,
+   "inventory_pnl": -305.6666666666667,
+   "kill_switch_runs": 0,
+   "max_drawdown": 330.0000000000485,
+   "mean_abs_inventory": 23.76185715872487,
+   "n": 6,
+   "oms_reconciled": true,
+   "pnl_ci": [
+    976.9916666666801,
+    1715.0166666666616
+   ],
+   "pnl_mean": 1381.675,
+   "scenario": "spoofing",
+   "sharpe_1h": 12.780214892796812,
+   "spread_capture": 1619.5833333333333,
+   "strategy": "fixed",
+   "volume": 1355.1666666666667
+  },
+  "spoofing/full": {
+   "adversary_share": 0.5191715076381386,
+   "adverse_1s": -0.5396638698650748,
+   "edge_5s": 0.9870301977431959,
+   "invariant_violations": 0,
+   "inventory_pnl": -340.0833333333333,
+   "kill_switch_runs": 0,
+   "max_drawdown": 45.6916666666663,
+   "mean_abs_inventory": 2.2165944685104964,
+   "n": 6,
+   "oms_reconciled": true,
+   "pnl_ci": [
+    701.8833333333341,
+    821.1166666666662
+   ],
+   "pnl_mean": 756.208333333334,
+   "scenario": "spoofing",
+   "sharpe_1h": 30.53447482564647,
+   "spread_capture": 1060.1666666666667,
+   "strategy": "full",
+   "volume": 722.5
+  },
+  "stress/as": {
+   "adversary_share": 0.7023305425208286,
+   "adverse_1s": -2.3615719514398936,
+   "edge_5s": -0.8637470201530042,
+   "invariant_violations": 0,
+   "inventory_pnl": -2935.9166666666665,
+   "kill_switch_runs": 1,
+   "max_drawdown": 1209.0999999999606,
+   "mean_abs_inventory": 3.0395979118071756,
+   "n": 6,
+   "oms_reconciled": true,
+   "pnl_ci": [
+    -1673.925,
+    -637.3777083333358
+   ],
+   "pnl_mean": -1143.2250000000004,
+   "scenario": "stress",
+   "sharpe_1h": -8.033272775221812,
+   "spread_capture": 1727.5833333333333,
+   "strategy": "as",
+   "volume": 1310.8333333333333
+  },
+  "stress/fixed": {
+   "adversary_share": 0.7956202004629592,
+   "adverse_1s": -2.3614144614223953,
+   "edge_5s": -0.9315855323027509,
+   "invariant_violations": 0,
+   "inventory_pnl": -4075.5,
+   "kill_switch_runs": 4,
+   "max_drawdown": 2137.466666666511,
+   "mean_abs_inventory": 17.803454404087525,
+   "n": 6,
+   "oms_reconciled": true,
+   "pnl_ci": [
+    -2000.6749999999981,
+    -1321.5749999999882
+   ],
+   "pnl_mean": -1697.316666666661,
+   "scenario": "stress",
+   "sharpe_1h": -4.618541732371706,
+   "spread_capture": 2279.75,
+   "strategy": "fixed",
+   "volume": 2073.3333333333335
+  },
+  "stress/full": {
+   "adversary_share": 0.6753971187352031,
+   "adverse_1s": -3.7280303854035406,
+   "edge_5s": -1.4213950245874087,
+   "invariant_violations": 0,
+   "inventory_pnl": -334.5,
+   "kill_switch_runs": 0,
+   "max_drawdown": 317.3750000000382,
+   "mean_abs_inventory": 3.5812506942130398,
+   "n": 6,
+   "oms_reconciled": true,
+   "pnl_ci": [
+    -209.75833333333352,
+    102.81666666666843
+   ],
+   "pnl_mean": -44.666666666666366,
+   "scenario": "stress",
+   "sharpe_1h": -0.8489172781731594,
+   "spread_capture": 282.1666666666667,
+   "strategy": "full",
+   "volume": 153.33333333333334
+  },
+  "toxic/as": {
+   "adversary_share": 0.2169123507683127,
+   "adverse_1s": -0.7007358214748528,
+   "edge_5s": 0.7273073929138213,
+   "invariant_violations": 0,
+   "inventory_pnl": -378.4166666666667,
+   "kill_switch_runs": 0,
+   "max_drawdown": 61.35000000000946,
+   "mean_abs_inventory": 1.8439964456292346,
+   "n": 6,
+   "oms_reconciled": true,
+   "pnl_ci": [
+    417.1333333333326,
+    498.04666666666634
+   ],
+   "pnl_mean": 457.3916666666662,
+   "scenario": "toxic",
+   "sharpe_1h": 22.32346191716628,
+   "spread_capture": 805.5,
+   "strategy": "as",
+   "volume": 606.1666666666666
+  },
+  "toxic/fixed": {
+   "adversary_share": 0.26735488189444173,
+   "adverse_1s": -0.6791490901080444,
+   "edge_5s": 0.5869278596853443,
+   "invariant_violations": 0,
+   "inventory_pnl": -569.75,
+   "kill_switch_runs": 0,
+   "max_drawdown": 365.2250000001707,
+   "mean_abs_inventory": 17.660057758524932,
+   "n": 6,
+   "oms_reconciled": true,
+   "pnl_ci": [
+    169.25833333334594,
+    926.6083333333294
+   ],
+   "pnl_mean": 604.3500000000067,
+   "scenario": "toxic",
+   "sharpe_1h": 7.955461049477862,
+   "spread_capture": 1126.0833333333333,
+   "strategy": "fixed",
+   "volume": 960.3333333333334
+  },
+  "toxic/full": {
+   "adversary_share": 0.2106707914389644,
+   "adverse_1s": -0.6817206337374347,
+   "edge_5s": 0.8114174557788374,
+   "invariant_violations": 0,
+   "inventory_pnl": -306.4166666666667,
+   "kill_switch_runs": 0,
+   "max_drawdown": 49.16666666666424,
+   "mean_abs_inventory": 2.235921359546818,
+   "n": 6,
+   "oms_reconciled": true,
+   "pnl_ci": [
+    336.22499999999917,
+    482.35833333333295
+   ],
+   "pnl_mean": 408.91666666666634,
+   "scenario": "toxic",
+   "sharpe_1h": 18.841502241239187,
+   "spread_capture": 691.25,
+   "strategy": "full",
+   "volume": 481.6666666666667
+  }
+ },
+ "digest": "28a0793b7c856be2adf21819784ca95919f00e28d5ff28b7c4d8d8361b060fab",
+ "meta": {
+  "config": "configs/default.yaml",
+  "horizon_s": 300,
+  "seeds": "0..5",
+  "wall_s": 53.71712260018103,
+  "workers": 6
+ },
+ "overall": {
+  "as": {
+   "adverse_1s": -1.2195259528033338,
+   "invariant_violations": 0,
+   "max_drawdown": 335.1709271387838,
+   "n": 30,
+   "pnl_ci": [
+    -206.9199166666669,
+    287.5224293730196
+   ],
+   "pnl_mean": 58.14073952788348,
+   "sharpe_1h": 15.195643072037159
+  },
+  "fixed": {
+   "adverse_1s": -1.1493355751584207,
+   "invariant_violations": 0,
+   "max_drawdown": 842.1653134173682,
+   "n": 30,
+   "pnl_ci": [
+    -248.2757734513652,
+    557.1836757743166
+   ],
+   "pnl_mean": 161.5470309727525,
+   "sharpe_1h": 4.7106278608552365
+  },
+  "full": {
+   "adverse_1s": -1.5877946850886315,
+   "invariant_violations": 0,
+   "max_drawdown": 126.71527868742923,
+   "n": 30,
+   "pnl_ci": [
+    209.51917787210905,
+    434.0500129792464
+   ],
+   "pnl_mean": 317.4280546459129,
+   "sharpe_1h": 15.1654358253191
+  }
+ },
+ "paired": {
+  "jumpy/full-as": {
+   "baseline": "as",
+   "drawdown_diff_mean": -136.1532422568295,
+   "n": 6,
+   "pnl_diff_ci": [
+    -3.896757743188099,
+    262.6782422568112
+   ],
+   "pnl_diff_mean": 108.46990892347816,
+   "scenario": "jumpy",
+   "win_rate": 0.8333333333333334
+  },
+  "jumpy/full-fixed": {
+   "baseline": "fixed",
+   "drawdown_diff_mean": -828.3918403162297,
+   "n": 6,
+   "pnl_diff_ci": [
+    -306.20188459333866,
+    627.0140862924852
+   ],
+   "pnl_diff_mean": 139.03845169914106,
+   "scenario": "jumpy",
+   "win_rate": 0.6666666666666666
+  },
+  "regime_switching/full-as": {
+   "baseline": "as",
+   "drawdown_diff_mean": -7.183333333345824,
+   "n": 6,
+   "pnl_diff_ci": [
+    -104.2733333333326,
+    69.3666666666669
+   ],
+   "pnl_diff_mean": -9.74999999999964,
+   "scenario": "regime_switching",
+   "win_rate": 0.6666666666666666
+  },
+  "regime_switching/full-fixed": {
+   "baseline": "fixed",
+   "drawdown_diff_mean": -328.4000000001033,
+   "n": 6,
+   "pnl_diff_ci": [
+    -471.8249999999977,
+    141.95000000000982
+   ],
+   "pnl_diff_mean": -191.38333333332776,
+   "scenario": "regime_switching",
+   "win_rate": 0.3333333333333333
+  },
+  "spoofing/full-as": {
+   "baseline": "as",
+   "drawdown_diff_mean": 4.966666666670183,
+   "n": 6,
+   "pnl_diff_ci": [
+    58.48145833333527,
+    241.3833333333332
+   ],
+   "pnl_diff_mean": 147.63333333333412,
+   "scenario": "spoofing",
+   "win_rate": 0.8333333333333334
+  },
+  "spoofing/full-fixed": {
+   "baseline": "fixed",
+   "drawdown_diff_mean": -284.3083333333822,
+   "n": 6,
+   "pnl_diff_ci": [
+    -948.341666666658,
+    -237.8083333333427
+   ],
+   "pnl_diff_mean": -625.4666666666658,
+   "scenario": "spoofing",
+   "win_rate": 0.16666666666666666
+  },
+  "stress/full-as": {
+   "baseline": "as",
+   "drawdown_diff_mean": -891.7249999999225,
+   "n": 6,
+   "pnl_diff_ci": [
+    640.0839583333341,
+    1634.9500000000016
+   ],
+   "pnl_diff_mean": 1098.558333333334,
+   "scenario": "stress",
+   "win_rate": 1.0
+  },
+  "stress/full-fixed": {
+   "baseline": "fixed",
+   "drawdown_diff_mean": -1820.0916666664732,
+   "n": 6,
+   "pnl_diff_ci": [
+    1301.283333333322,
+    2041.3333333333314
+   ],
+   "pnl_diff_mean": 1652.6499999999944,
+   "scenario": "stress",
+   "win_rate": 1.0
+  },
+  "toxic/full-as": {
+   "baseline": "as",
+   "drawdown_diff_mean": -12.183333333345217,
+   "n": 6,
+   "pnl_diff_ci": [
+    -94.2416666666665,
+    -3.641666666666964
+   ],
+   "pnl_diff_mean": -48.47499999999988,
+   "scenario": "toxic",
+   "win_rate": 0.16666666666666666
+  },
+  "toxic/full-fixed": {
+   "baseline": "fixed",
+   "drawdown_diff_mean": -316.0583333335065,
+   "n": 6,
+   "pnl_diff_ci": [
+    -491.1666666666691,
+    191.31666666665356
+   ],
+   "pnl_diff_mean": -195.43333333334036,
+   "scenario": "toxic",
+   "win_rate": 0.16666666666666666
+  }
+ },
+ "perf": {
+  "decision_us_p50": 29.1,
+  "decision_us_p99": 1859.6679999999978,
+  "decision_us_p999": 3813.6139000000867,
+  "runs": 90,
+  "sim_events_per_s": 22934.421285541954,
+  "total_events": 7759886
+ },
+ "scenarios": [
+  "jumpy",
+  "regime_switching",
+  "spoofing",
+  "stress",
+  "toxic"
+ ],
+ "strategies": [
+  "fixed",
+  "as",
+  "full"
+ ]
+}
